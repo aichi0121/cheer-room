@@ -4134,5 +4134,1900 @@ window.CHEER_SEED=[
       }
     ],
     "youtube": "i3vx9PAptpk"
+  },
+  {
+    "id": "doh-ido",
+    "artist": "都敬秀 D.O.",
+    "title": "별 떨어진다 (I Do)",
+    "album": "Expectation - The 2nd Mini Album",
+    "color": "#f18ab2",
+    "sources": [
+      {
+        "id": "tutorial",
+        "name": "Dayoff supporters 應援法教學",
+        "kind": "tutorial",
+        "youtube": "O0vd6r5hIxw",
+        "sourceUrl": "https://www.youtube.com/watch?v=O0vd6r5hIxw&t=372s",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 375.97,
+            "end": 377.55,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "밝은 빛은 별 뿐인",
+            "phonetic": "帕根 皮詞 別兒 不寧",
+            "translation": "明亮的光只有星星",
+            "romanization": "balgeun bicheun byeol ppunin"
+          },
+          {
+            "time": 377.55,
+            "end": 380.76,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "고요한 오늘 밤",
+            "phonetic": "勾又漢 歐呢 幫",
+            "translation": "在寧靜的今夜",
+            "romanization": "goyohan oneul bam"
+          },
+          {
+            "time": 378.96,
+            "end": 380.26,
+            "type": "fan",
+            "lineId": "c000",
+            "anchorLineId": "l001",
+            "ko": "오늘밤",
+            "phonetic": "歐呢幫",
+            "translation": "今夜",
+            "romanization": "oneul bam"
+          },
+          {
+            "time": 380.76,
+            "end": 385.04,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "잔잔한 풀벌레 소린 멋진 노랫말",
+            "phonetic": "詹詹漢 噗兒波雷 搜林 摸進 NO累馬",
+            "translation": "輕柔的蟲鳴是美妙的歌詞",
+            "romanization": "janjanhan pulbeolle sorin meotjin noraetmal"
+          },
+          {
+            "time": 383.53,
+            "end": 384.67,
+            "type": "fan",
+            "lineId": "c001",
+            "anchorLineId": "l002",
+            "ko": "노랫말",
+            "phonetic": "NO累馬",
+            "translation": "歌詞",
+            "romanization": "noraetmal"
+          },
+          {
+            "time": 385.04,
+            "end": 386.61,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "내 어깨 위로 살짝 기대진",
+            "phonetic": "內 歐給 威樓 撒加 基待進",
+            "translation": "你輕輕靠在我的肩上",
+            "romanization": "nae eokkae wiro saljjak gidaejin"
+          },
+          {
+            "time": 386.61,
+            "end": 389.32,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "너의 온긴 맘을 괜히 들뜨게 해",
+            "phonetic": "諾耶 翁緊 媽們 威尼 特特給 嘿",
+            "translation": "你的溫度讓我無故心情雀躍",
+            "romanization": "neoui ongin mameul gwaenhi deultteuge hae"
+          },
+          {
+            "time": 389.32,
+            "end": 394.24,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "설렘 끝에 번지는 기대감",
+            "phonetic": "搜雷 可得誒 澎基嫩 基待幹",
+            "translation": "心動的盡頭蔓延著期待",
+            "romanization": "seollem kkeute beonjineun gidaegam"
+          },
+          {
+            "time": 394.24,
+            "end": 398.8,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "소원 빌래 별 떨어진다",
+            "phonetic": "搜問 皮雷 別 多樓進打",
+            "translation": "要許願嗎？流星墜落了",
+            "romanization": "sowon billae byeol tteoreojinda"
+          },
+          {
+            "time": 397.03,
+            "end": 398.17,
+            "type": "fan",
+            "lineId": "c002",
+            "anchorLineId": "l006",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 398.8,
+            "end": 403.36,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "잠깐이라 또 놓쳤지만",
+            "phonetic": "江干依拉 多 諾切雞滿",
+            "translation": "只是一瞬間又錯過了",
+            "romanization": "jamkkanira tto nochyeotjiman"
+          },
+          {
+            "time": 401.39,
+            "end": 402.53,
+            "type": "fan",
+            "lineId": "c003",
+            "anchorLineId": "l007",
+            "ko": "사랑해",
+            "phonetic": "撒郎嘿",
+            "translation": "我愛你",
+            "romanization": "saranghae"
+          },
+          {
+            "time": 403.36,
+            "end": 405.92,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "금방 더 떨어지겠지",
+            "phonetic": "小帮 多 多樓基給漏",
+            "translation": "很快還會有流星墜落吧",
+            "romanization": "geumbang deo tteoreojigetji"
+          },
+          {
+            "time": 405.92,
+            "end": 407.88,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "밤이 끝날 때까지",
+            "phonetic": "幫依 可湯兒 待嘜嘧",
+            "translation": "直到夜晚結束",
+            "romanization": "bami kkeutnal ttaekkaji"
+          },
+          {
+            "time": 407.88,
+            "end": 411.8,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "원하는 게 딱 하난데 난",
+            "phonetic": "問哈嫩 給 打 哈南得 南",
+            "translation": "我想要的只有一個",
+            "romanization": "wonhaneun ge ttak hanande nan"
+          },
+          {
+            "time": 411.8,
+            "end": 414.46,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "내 소원 듣게 되면",
+            "phonetic": "內 搜問 特給 最溪",
+            "translation": "當你聽見我的願望",
+            "romanization": "nae sowon deutge doemyeon"
+          },
+          {
+            "time": 414.46,
+            "end": 417,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 417,
+            "end": 419.13,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "웃으며 대답해 줘",
+            "phonetic": "屋素喵 待搭嘿 啊",
+            "translation": "請微笑著回答我",
+            "romanization": "useumyeo daedaphae jwo"
+          },
+          {
+            "time": 419.13,
+            "end": 422.52,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 420.41,
+            "end": 421.47,
+            "type": "fan",
+            "lineId": "c004",
+            "anchorLineId": "l014",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 422.52,
+            "end": 426.8,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "둘이 아닌 우린 어떤 모습일까",
+            "phonetic": "都里 阿寧 屋林 歐多 摸素皮兒咖",
+            "translation": "不再是兩個人的我們會是什麼樣子",
+            "romanization": "duri anin urin eotteon moseubilkka"
+          },
+          {
+            "time": 424.81,
+            "end": 425.96,
+            "type": "fan",
+            "lineId": "c005",
+            "anchorLineId": "l015",
+            "ko": "HO!",
+            "phonetic": "HO!",
+            "translation": "喝！",
+            "romanization": "HO!"
+          },
+          {
+            "time": 426.8,
+            "end": 430.72,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "꼭 하나인 것 같이 서로를 잘 알아",
+            "phonetic": "勾 哈納寧 勾 卡起 搜樓入 求 阿啦",
+            "translation": "彷彿合而為一般了解彼此",
+            "romanization": "kkok hanain geot gachi seororeul jal ara"
+          },
+          {
+            "time": 429.2,
+            "end": 430.41,
+            "type": "fan",
+            "lineId": "c006",
+            "anchorLineId": "l016",
+            "ko": "알아",
+            "phonetic": "阿啦",
+            "translation": "知道",
+            "romanization": "ara"
+          },
+          {
+            "time": 430.72,
+            "end": 435.32,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "수없이 많은 기억들이 똑같을 너와 나",
+            "phonetic": "蘇歐西 馬嫩 基歐得兒 多卡特 諾哇 拿",
+            "translation": "你和我有無數相同的回憶",
+            "romanization": "sueopsi maneun gieokdeuri ttokgateul neowa na"
+          },
+          {
+            "time": 435.32,
+            "end": 440.04,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "상상만 했는데 다 이뤄진 것 같아",
+            "phonetic": "上上滿 很嫩得 打 依樓進 勾 卡塔",
+            "translation": "原本只是想像，卻好像都已成真",
+            "romanization": "sangsangman haenneunde da irwojin geot gata"
+          },
+          {
+            "time": 440.04,
+            "end": 443.09,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "넌 아무거나 마구 빌어도 돼",
+            "phonetic": "嫩 阿目勾諾 馬古 皮樓多 對",
+            "translation": "你可以隨意許下任何願望",
+            "romanization": "neon amugeona magu bireodo dwae"
+          },
+          {
+            "time": 443.09,
+            "end": 445.76,
+            "type": "together",
+            "lineId": "l020",
+            "ko": "내가 전부 듣고 이뤄 줄게",
+            "phonetic": "內噶 丘不 特勾 依樓 居給",
+            "translation": "我會全部聽著並為你實現",
+            "romanization": "naega jeonbu deutgo irwo julge"
+          },
+          {
+            "time": 445.76,
+            "end": 449.93,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "저 별을 갖고 싶다 말하면 따다 줄게",
+            "phonetic": "健 別樓 卡勾 西打 馬喊喵 大大 居給",
+            "translation": "若你說想要那顆星，我就摘來給你",
+            "romanization": "jeo byeoreul gatgo sipda malhamyeon ttada julge"
+          },
+          {
+            "time": 449.93,
+            "end": 451.96,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "맘으로만 혼자 빌어도 돼",
+            "phonetic": "媽樓滿 弘查 皮樓多 對",
+            "translation": "只在心裡獨自許願也可以",
+            "romanization": "mameuroman honja bireodo dwae"
+          },
+          {
+            "time": 451.96,
+            "end": 454.03,
+            "type": "together",
+            "lineId": "l023",
+            "ko": "말해 줄 때까지 기다릴게",
+            "phonetic": "馬雷 居 待嘜嘧 口打里給",
+            "translation": "我會等到你願意說出口",
+            "romanization": "malhae jul ttaekkaji gidarilge"
+          },
+          {
+            "time": 454.03,
+            "end": 456.8,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "네 마음이 눈에 보였음 해",
+            "phonetic": "內 馬恩咦 努嫩 波耶森 嘿",
+            "translation": "希望我能看見你的心",
+            "romanization": "ne maeumi nune boyeosseum hae"
+          },
+          {
+            "time": 456.8,
+            "end": 458.3,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "하늘에 저 별들처럼",
+            "phonetic": "哈呢雷 健 別兒得勞樓",
+            "translation": "就像天空中的那些星星",
+            "romanization": "haneure jeo byeoldeulcheoreom"
+          },
+          {
+            "time": 458.3,
+            "end": 462.8,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "소원 빌래 별 떨어진다",
+            "phonetic": "搜問 皮雷 別 多樓進打",
+            "translation": "要許願嗎？流星墜落了",
+            "romanization": "sowon billae byeol tteoreojinda"
+          },
+          {
+            "time": 461,
+            "end": 462.11,
+            "type": "fan",
+            "lineId": "c007",
+            "anchorLineId": "l026",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 462.8,
+            "end": 467.36,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "잠깐이라 또 놓쳤지만",
+            "phonetic": "江干依拉 多 諾切雞滿",
+            "translation": "只是一瞬間又錯過了",
+            "romanization": "jamkkanira tto nochyeotjiman"
+          },
+          {
+            "time": 465.39,
+            "end": 466.53,
+            "type": "fan",
+            "lineId": "c008",
+            "anchorLineId": "l027",
+            "ko": "사랑해",
+            "phonetic": "撒郎嘿",
+            "translation": "我愛你",
+            "romanization": "saranghae"
+          },
+          {
+            "time": 467.36,
+            "end": 469.9,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "금방 더 떨어지겠지",
+            "phonetic": "小帮 多 多樓基給漏",
+            "translation": "很快還會有流星墜落吧",
+            "romanization": "geumbang deo tteoreojigetji"
+          },
+          {
+            "time": 469.9,
+            "end": 471.91,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "밤이 끝날 때까지",
+            "phonetic": "幫依 可湯兒 待嘜嘧",
+            "translation": "直到夜晚結束",
+            "romanization": "bami kkeutnal ttaekkaji"
+          },
+          {
+            "time": 471.91,
+            "end": 475.8,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "원하는 게 딱 하난데 난",
+            "phonetic": "問哈嫩 給 打 哈南得 南",
+            "translation": "我想要的只有一個",
+            "romanization": "wonhaneun ge ttak hanande nan"
+          },
+          {
+            "time": 475.8,
+            "end": 478.12,
+            "type": "singer",
+            "lineId": "l031",
+            "ko": "내 소원 듣게 되면",
+            "phonetic": "內 搜問 特給 最溪",
+            "translation": "當你聽見我的願望",
+            "romanization": "nae sowon deutge doemyeon"
+          },
+          {
+            "time": 478.12,
+            "end": 480.4,
+            "type": "singer",
+            "lineId": "l032",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 480.4,
+            "end": 482.77,
+            "type": "singer",
+            "lineId": "l033",
+            "ko": "웃으며 대답해 줘",
+            "phonetic": "屋素喵 待搭嘿 啊",
+            "translation": "請微笑著回答我",
+            "romanization": "useumyeo daedaphae jwo"
+          },
+          {
+            "time": 482.77,
+            "end": 485.6,
+            "type": "singer",
+            "lineId": "l034",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 485.6,
+            "end": 487.32,
+            "type": "singer",
+            "lineId": "l035",
+            "ko": "너만 좋다면 좋아 그게 뭐라도",
+            "phonetic": "諾滿 丘打喵 丘啊 可給 摸拉多",
+            "translation": "只要你喜歡，不管是什麼都好",
+            "romanization": "neoman jotamyeon joa geuge mworado"
+          },
+          {
+            "time": 486.25,
+            "end": 486.68,
+            "type": "fan",
+            "lineId": "c009",
+            "anchorLineId": "l035",
+            "ko": "좋아",
+            "phonetic": "丘阿",
+            "translation": "喜歡",
+            "romanization": "joa"
+          },
+          {
+            "time": 487.32,
+            "end": 495.12,
+            "type": "singer",
+            "lineId": "l036",
+            "ko": "네가 간다면 따라가 어딜 간대도",
+            "phonetic": "內噶 干打喵 達拉噶 歐底 干待多",
+            "translation": "只要你要去，無論哪裡我都跟著你",
+            "romanization": "nega gandamyeon ttaraga eodil gandaedo"
+          },
+          {
+            "time": 488.45,
+            "end": 490.31,
+            "type": "fan",
+            "lineId": "c010",
+            "anchorLineId": "l036",
+            "ko": "따라가",
+            "phonetic": "達拉嘎",
+            "translation": "跟著去",
+            "romanization": "ttaraga"
+          },
+          {
+            "time": 495.12,
+            "end": 496.53,
+            "type": "singer",
+            "lineId": "l037",
+            "ko": "오랜 시간 흘러가도",
+            "phonetic": "歐連 西干 喝樓噶多",
+            "translation": "就算漫長時光流逝",
+            "romanization": "oraen sigan heulleogado"
+          },
+          {
+            "time": 496.53,
+            "end": 497.96,
+            "type": "singer",
+            "lineId": "l038",
+            "ko": "함께 있으면 좋겠어",
+            "phonetic": "含給 一森喅 丘給搜",
+            "translation": "也希望能和你在一起",
+            "romanization": "hamkke isseumyeon jokesseo"
+          },
+          {
+            "time": 497.96,
+            "end": 503.88,
+            "type": "singer",
+            "lineId": "l039",
+            "ko": "너는 나 난 네 옆에서",
+            "phonetic": "諾嫩 拿 南 內 耶波搜",
+            "translation": "你是我，我在你身旁",
+            "romanization": "neoneun na nan ne yeopeseo"
+          },
+          {
+            "time": 503.88,
+            "end": 510.48,
+            "type": "singer",
+            "lineId": "l040",
+            "ko": "소원 빌래 별 떨어진다",
+            "phonetic": "搜問 皮雷 別 多樓進打",
+            "translation": "要許願嗎？流星墜落了",
+            "romanization": "sowon billae byeol tteoreojinda"
+          },
+          {
+            "time": 510.48,
+            "end": 514.52,
+            "type": "singer",
+            "lineId": "l041",
+            "ko": "잠깐이라 또 놓쳤지만",
+            "phonetic": "江干依拉 多 諾切雞滿",
+            "translation": "只是一瞬間又錯過了",
+            "romanization": "jamkkanira tto nochyeotjiman"
+          },
+          {
+            "time": 514.52,
+            "end": 516.03,
+            "type": "singer",
+            "lineId": "l042",
+            "ko": "이젠 뭐 상관없겠지",
+            "phonetic": "依漸 摸 上關歐給漏",
+            "translation": "現在應該也沒關係了吧",
+            "romanization": "ijen mwo sanggwaneopgetji"
+          },
+          {
+            "time": 516.03,
+            "end": 517.2,
+            "type": "singer",
+            "lineId": "l043",
+            "ko": "이미 눈치챘으니",
+            "phonetic": "依米 努氣切森尼",
+            "translation": "因為你已經察覺了",
+            "romanization": "imi nunchichaesseuni"
+          },
+          {
+            "time": 517.2,
+            "end": 521.52,
+            "type": "singer",
+            "lineId": "l044",
+            "ko": "원하는 건 너 하나뿐야",
+            "phonetic": "問哈嫩 勾 諾 哈納不尼呀",
+            "translation": "我想要的就只有你",
+            "romanization": "wonhaneun geon neo hanappunya"
+          },
+          {
+            "time": 521.52,
+            "end": 522.76,
+            "type": "singer",
+            "lineId": "l045",
+            "ko": "영원히 함께해 줘",
+            "phonetic": "永遠尼 含給嘿 居",
+            "translation": "請永遠和我在一起",
+            "romanization": "yeongwonhi hamkkehae jwo"
+          },
+          {
+            "time": 522.76,
+            "end": 523.96,
+            "type": "singer",
+            "lineId": "l046",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 523.96,
+            "end": 526.24,
+            "type": "singer",
+            "lineId": "l047",
+            "ko": "웃으며 대답해 줘",
+            "phonetic": "屋素喵 待搭嘿 啊",
+            "translation": "請微笑著回答我",
+            "romanization": "useumyeo daedaphae jwo"
+          },
+          {
+            "time": 526.24,
+            "end": 528.52,
+            "type": "singer",
+            "lineId": "l048",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 528.52,
+            "end": 532.48,
+            "type": "singer",
+            "lineId": "l049",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          }
+        ]
+      },
+      {
+        "id": "original",
+        "name": "官方 Artist Channel 音源",
+        "kind": "original",
+        "youtube": "hmlIigzYYgk",
+        "sourceUrl": "https://www.youtube.com/watch?v=hmlIigzYYgk",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 4.02,
+            "end": 5.42,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "밝은 빛은 별 뿐인",
+            "phonetic": "帕根 皮詞 別兒 不寧",
+            "translation": "明亮的光只有星星",
+            "romanization": "balgeun bicheun byeol ppunin"
+          },
+          {
+            "time": 5.42,
+            "end": 8.26,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "고요한 오늘 밤",
+            "phonetic": "勾又漢 歐呢 幫",
+            "translation": "在寧靜的今夜",
+            "romanization": "goyohan oneul bam"
+          },
+          {
+            "time": 6.67,
+            "end": 7.82,
+            "type": "fan",
+            "lineId": "c000",
+            "anchorLineId": "l001",
+            "ko": "오늘밤",
+            "phonetic": "歐呢幫",
+            "translation": "今夜",
+            "romanization": "oneul bam"
+          },
+          {
+            "time": 8.26,
+            "end": 12.58,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "잔잔한 풀벌레 소린 멋진 노랫말",
+            "phonetic": "詹詹漢 噗兒波雷 搜林 摸進 NO累馬",
+            "translation": "輕柔的蟲鳴是美妙的歌詞",
+            "romanization": "janjanhan pulbeolle sorin meotjin noraetmal"
+          },
+          {
+            "time": 11.06,
+            "end": 12.21,
+            "type": "fan",
+            "lineId": "c001",
+            "anchorLineId": "l002",
+            "ko": "노랫말",
+            "phonetic": "NO累馬",
+            "translation": "歌詞",
+            "romanization": "noraetmal"
+          },
+          {
+            "time": 12.58,
+            "end": 14.52,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "내 어깨 위로 살짝 기대진",
+            "phonetic": "內 歐給 威樓 撒加 基待進",
+            "translation": "你輕輕靠在我的肩上",
+            "romanization": "nae eokkae wiro saljjak gidaejin"
+          },
+          {
+            "time": 14.52,
+            "end": 17.88,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "너의 온긴 맘을 괜히 들뜨게 해",
+            "phonetic": "諾耶 翁緊 媽們 威尼 特特給 嘿",
+            "translation": "你的溫度讓我無故心情雀躍",
+            "romanization": "neoui ongin mameul gwaenhi deultteuge hae"
+          },
+          {
+            "time": 17.88,
+            "end": 21.66,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "설렘 끝에 번지는 기대감",
+            "phonetic": "搜雷 可得誒 澎基嫩 基待幹",
+            "translation": "心動的盡頭蔓延著期待",
+            "romanization": "seollem kkeute beonjineun gidaegam"
+          },
+          {
+            "time": 21.66,
+            "end": 26.24,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "소원 빌래 별 떨어진다",
+            "phonetic": "搜問 皮雷 別 多樓進打",
+            "translation": "要許願嗎？流星墜落了",
+            "romanization": "sowon billae byeol tteoreojinda"
+          },
+          {
+            "time": 24.46,
+            "end": 25.61,
+            "type": "fan",
+            "lineId": "c002",
+            "anchorLineId": "l006",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 26.24,
+            "end": 30.82,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "잠깐이라 또 놓쳤지만",
+            "phonetic": "江干依拉 多 諾切雞滿",
+            "translation": "只是一瞬間又錯過了",
+            "romanization": "jamkkanira tto nochyeotjiman"
+          },
+          {
+            "time": 28.84,
+            "end": 29.99,
+            "type": "fan",
+            "lineId": "c003",
+            "anchorLineId": "l007",
+            "ko": "사랑해",
+            "phonetic": "撒郎嘿",
+            "translation": "我愛你",
+            "romanization": "saranghae"
+          },
+          {
+            "time": 30.82,
+            "end": 33.42,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "금방 더 떨어지겠지",
+            "phonetic": "小帮 多 多樓基給漏",
+            "translation": "很快還會有流星墜落吧",
+            "romanization": "geumbang deo tteoreojigetji"
+          },
+          {
+            "time": 33.42,
+            "end": 35.4,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "밤이 끝날 때까지",
+            "phonetic": "幫依 可湯兒 待嘜嘧",
+            "translation": "直到夜晚結束",
+            "romanization": "bami kkeutnal ttaekkaji"
+          },
+          {
+            "time": 35.4,
+            "end": 39.38,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "원하는 게 딱 하난데 난",
+            "phonetic": "問哈嫩 給 打 哈南得 南",
+            "translation": "我想要的只有一個",
+            "romanization": "wonhaneun ge ttak hanande nan"
+          },
+          {
+            "time": 39.38,
+            "end": 41.72,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "내 소원 듣게 되면",
+            "phonetic": "內 搜問 特給 最溪",
+            "translation": "當你聽見我的願望",
+            "romanization": "nae sowon deutge doemyeon"
+          },
+          {
+            "time": 41.72,
+            "end": 43.96,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 43.96,
+            "end": 46.28,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "웃으며 대답해 줘",
+            "phonetic": "屋素喵 待搭嘿 啊",
+            "translation": "請微笑著回答我",
+            "romanization": "useumyeo daedaphae jwo"
+          },
+          {
+            "time": 46.28,
+            "end": 49.98,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 47.68,
+            "end": 48.83,
+            "type": "fan",
+            "lineId": "c004",
+            "anchorLineId": "l014",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 49.98,
+            "end": 54.27,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "둘이 아닌 우린 어떤 모습일까",
+            "phonetic": "都里 阿寧 屋林 歐多 摸素皮兒咖",
+            "translation": "不再是兩個人的我們會是什麼樣子",
+            "romanization": "duri anin urin eotteon moseubilkka"
+          },
+          {
+            "time": 52.28,
+            "end": 53.43,
+            "type": "fan",
+            "lineId": "c005",
+            "anchorLineId": "l015",
+            "ko": "HO!",
+            "phonetic": "HO!",
+            "translation": "喝！",
+            "romanization": "HO!"
+          },
+          {
+            "time": 54.27,
+            "end": 58.02,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "꼭 하나인 것 같이 서로를 잘 알아",
+            "phonetic": "勾 哈納寧 勾 卡起 搜樓入 求 阿啦",
+            "translation": "彷彿合而為一般了解彼此",
+            "romanization": "kkok hanain geot gachi seororeul jal ara"
+          },
+          {
+            "time": 56.57,
+            "end": 57.72,
+            "type": "fan",
+            "lineId": "c006",
+            "anchorLineId": "l016",
+            "ko": "알아",
+            "phonetic": "阿啦",
+            "translation": "知道",
+            "romanization": "ara"
+          },
+          {
+            "time": 58.02,
+            "end": 62.82,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "수없이 많은 기억들이 똑같을 너와 나",
+            "phonetic": "蘇歐西 馬嫩 基歐得兒 多卡特 諾哇 拿",
+            "translation": "你和我有無數相同的回憶",
+            "romanization": "sueopsi maneun gieokdeuri ttokgateul neowa na"
+          },
+          {
+            "time": 62.82,
+            "end": 67.56,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "상상만 했는데 다 이뤄진 것 같아",
+            "phonetic": "上上滿 很嫩得 打 依樓進 勾 卡塔",
+            "translation": "原本只是想像，卻好像都已成真",
+            "romanization": "sangsangman haenneunde da irwojin geot gata"
+          },
+          {
+            "time": 67.56,
+            "end": 70,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "넌 아무거나 마구 빌어도 돼",
+            "phonetic": "嫩 阿目勾諾 馬古 皮樓多 對",
+            "translation": "你可以隨意許下任何願望",
+            "romanization": "neon amugeona magu bireodo dwae"
+          },
+          {
+            "time": 70,
+            "end": 72.14,
+            "type": "together",
+            "lineId": "l020",
+            "ko": "내가 전부 듣고 이뤄 줄게",
+            "phonetic": "內噶 丘不 特勾 依樓 居給",
+            "translation": "我會全部聽著並為你實現",
+            "romanization": "naega jeonbu deutgo irwo julge"
+          },
+          {
+            "time": 72.14,
+            "end": 76.86,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "저 별을 갖고 싶다 말하면 따다 줄게",
+            "phonetic": "健 別樓 卡勾 西打 馬喊喵 大大 居給",
+            "translation": "若你說想要那顆星，我就摘來給你",
+            "romanization": "jeo byeoreul gatgo sipda malhamyeon ttada julge"
+          },
+          {
+            "time": 76.86,
+            "end": 79.16,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "맘으로만 혼자 빌어도 돼",
+            "phonetic": "媽樓滿 弘查 皮樓多 對",
+            "translation": "只在心裡獨自許願也可以",
+            "romanization": "mameuroman honja bireodo dwae"
+          },
+          {
+            "time": 79.16,
+            "end": 81.38,
+            "type": "together",
+            "lineId": "l023",
+            "ko": "말해 줄 때까지 기다릴게",
+            "phonetic": "馬雷 居 待嘜嘧 口打里給",
+            "translation": "我會等到你願意說出口",
+            "romanization": "malhae jul ttaekkaji gidarilge"
+          },
+          {
+            "time": 81.38,
+            "end": 84.36,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "네 마음이 눈에 보였음 해",
+            "phonetic": "內 馬恩咦 努嫩 波耶森 嘿",
+            "translation": "希望我能看見你的心",
+            "romanization": "ne maeumi nune boyeosseum hae"
+          },
+          {
+            "time": 84.36,
+            "end": 85.58,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "하늘에 저 별들처럼",
+            "phonetic": "哈呢雷 健 別兒得勞樓",
+            "translation": "就像天空中的那些星星",
+            "romanization": "haneure jeo byeoldeulcheoreom"
+          },
+          {
+            "time": 85.58,
+            "end": 90.24,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "소원 빌래 별 떨어진다",
+            "phonetic": "搜問 皮雷 別 多樓進打",
+            "translation": "要許願嗎？流星墜落了",
+            "romanization": "sowon billae byeol tteoreojinda"
+          },
+          {
+            "time": 88.38,
+            "end": 89.53,
+            "type": "fan",
+            "lineId": "c007",
+            "anchorLineId": "l026",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 90.24,
+            "end": 94.82,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "잠깐이라 또 놓쳤지만",
+            "phonetic": "江干依拉 多 諾切雞滿",
+            "translation": "只是一瞬間又錯過了",
+            "romanization": "jamkkanira tto nochyeotjiman"
+          },
+          {
+            "time": 92.84,
+            "end": 93.99,
+            "type": "fan",
+            "lineId": "c008",
+            "anchorLineId": "l027",
+            "ko": "사랑해",
+            "phonetic": "撒郎嘿",
+            "translation": "我愛你",
+            "romanization": "saranghae"
+          },
+          {
+            "time": 94.82,
+            "end": 97.4,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "금방 더 떨어지겠지",
+            "phonetic": "小帮 多 多樓基給漏",
+            "translation": "很快還會有流星墜落吧",
+            "romanization": "geumbang deo tteoreojigetji"
+          },
+          {
+            "time": 97.4,
+            "end": 99.43,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "밤이 끝날 때까지",
+            "phonetic": "幫依 可湯兒 待嘜嘧",
+            "translation": "直到夜晚結束",
+            "romanization": "bami kkeutnal ttaekkaji"
+          },
+          {
+            "time": 99.43,
+            "end": 103.38,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "원하는 게 딱 하난데 난",
+            "phonetic": "問哈嫩 給 打 哈南得 南",
+            "translation": "我想要的只有一個",
+            "romanization": "wonhaneun ge ttak hanande nan"
+          },
+          {
+            "time": 103.38,
+            "end": 105.7,
+            "type": "singer",
+            "lineId": "l031",
+            "ko": "내 소원 듣게 되면",
+            "phonetic": "內 搜問 特給 最溪",
+            "translation": "當你聽見我的願望",
+            "romanization": "nae sowon deutge doemyeon"
+          },
+          {
+            "time": 105.7,
+            "end": 107.98,
+            "type": "singer",
+            "lineId": "l032",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 107.98,
+            "end": 110.3,
+            "type": "singer",
+            "lineId": "l033",
+            "ko": "웃으며 대답해 줘",
+            "phonetic": "屋素喵 待搭嘿 啊",
+            "translation": "請微笑著回答我",
+            "romanization": "useumyeo daedaphae jwo"
+          },
+          {
+            "time": 110.3,
+            "end": 113.08,
+            "type": "singer",
+            "lineId": "l034",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 113.08,
+            "end": 117.72,
+            "type": "singer",
+            "lineId": "l035",
+            "ko": "너만 좋다면 좋아 그게 뭐라도",
+            "phonetic": "諾滿 丘打喵 丘啊 可給 摸拉多",
+            "translation": "只要你喜歡，不管是什麼都好",
+            "romanization": "neoman jotamyeon joa geuge mworado"
+          },
+          {
+            "time": 114.83,
+            "end": 115.98,
+            "type": "fan",
+            "lineId": "c009",
+            "anchorLineId": "l035",
+            "ko": "좋아",
+            "phonetic": "丘阿",
+            "translation": "喜歡",
+            "romanization": "joa"
+          },
+          {
+            "time": 117.72,
+            "end": 122.54,
+            "type": "singer",
+            "lineId": "l036",
+            "ko": "네가 간다면 따라가 어딜 간대도",
+            "phonetic": "內噶 干打喵 達拉噶 歐底 干待多",
+            "translation": "只要你要去，無論哪裡我都跟著你",
+            "romanization": "nega gandamyeon ttaraga eodil gandaedo"
+          },
+          {
+            "time": 118.42,
+            "end": 119.57,
+            "type": "fan",
+            "lineId": "c010",
+            "anchorLineId": "l036",
+            "ko": "따라가",
+            "phonetic": "達拉嘎",
+            "translation": "跟著去",
+            "romanization": "ttaraga"
+          },
+          {
+            "time": 122.54,
+            "end": 124.84,
+            "type": "singer",
+            "lineId": "l037",
+            "ko": "오랜 시간 흘러가도",
+            "phonetic": "歐連 西干 喝樓噶多",
+            "translation": "就算漫長時光流逝",
+            "romanization": "oraen sigan heulleogado"
+          },
+          {
+            "time": 124.84,
+            "end": 127.16,
+            "type": "singer",
+            "lineId": "l038",
+            "ko": "함께 있으면 좋겠어",
+            "phonetic": "含給 一森喅 丘給搜",
+            "translation": "也希望能和你在一起",
+            "romanization": "hamkke isseumyeon jokesseo"
+          },
+          {
+            "time": 127.16,
+            "end": 131.4,
+            "type": "singer",
+            "lineId": "l039",
+            "ko": "너는 나 난 네 옆에서",
+            "phonetic": "諾嫩 拿 南 內 耶波搜",
+            "translation": "你是我，我在你身旁",
+            "romanization": "neoneun na nan ne yeopeseo"
+          },
+          {
+            "time": 131.4,
+            "end": 135.94,
+            "type": "singer",
+            "lineId": "l040",
+            "ko": "소원 빌래 별 떨어진다",
+            "phonetic": "搜問 皮雷 別 多樓進打",
+            "translation": "要許願嗎？流星墜落了",
+            "romanization": "sowon billae byeol tteoreojinda"
+          },
+          {
+            "time": 135.94,
+            "end": 140.56,
+            "type": "singer",
+            "lineId": "l041",
+            "ko": "잠깐이라 또 놓쳤지만",
+            "phonetic": "江干依拉 多 諾切雞滿",
+            "translation": "只是一瞬間又錯過了",
+            "romanization": "jamkkanira tto nochyeotjiman"
+          },
+          {
+            "time": 140.56,
+            "end": 143.14,
+            "type": "singer",
+            "lineId": "l042",
+            "ko": "이젠 뭐 상관없겠지",
+            "phonetic": "依漸 摸 上關歐給漏",
+            "translation": "現在應該也沒關係了吧",
+            "romanization": "ijen mwo sanggwaneopgetji"
+          },
+          {
+            "time": 143.14,
+            "end": 145.14,
+            "type": "singer",
+            "lineId": "l043",
+            "ko": "이미 눈치챘으니",
+            "phonetic": "依米 努氣切森尼",
+            "translation": "因為你已經察覺了",
+            "romanization": "imi nunchichaesseuni"
+          },
+          {
+            "time": 145.14,
+            "end": 149.12,
+            "type": "singer",
+            "lineId": "l044",
+            "ko": "원하는 건 너 하나뿐야",
+            "phonetic": "問哈嫩 勾 諾 哈納不尼呀",
+            "translation": "我想要的就只有你",
+            "romanization": "wonhaneun geon neo hanappunya"
+          },
+          {
+            "time": 149.12,
+            "end": 151.44,
+            "type": "singer",
+            "lineId": "l045",
+            "ko": "영원히 함께해 줘",
+            "phonetic": "永遠尼 含給嘿 居",
+            "translation": "請永遠和我在一起",
+            "romanization": "yeongwonhi hamkkehae jwo"
+          },
+          {
+            "time": 151.44,
+            "end": 153.7,
+            "type": "singer",
+            "lineId": "l046",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 153.7,
+            "end": 156,
+            "type": "singer",
+            "lineId": "l047",
+            "ko": "웃으며 대답해 줘",
+            "phonetic": "屋素喵 待搭嘿 啊",
+            "translation": "請微笑著回答我",
+            "romanization": "useumyeo daedaphae jwo"
+          },
+          {
+            "time": 156,
+            "end": 158.3,
+            "type": "singer",
+            "lineId": "l048",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          },
+          {
+            "time": 158.3,
+            "end": 162.3,
+            "type": "singer",
+            "lineId": "l049",
+            "ko": "I do, I do",
+            "phonetic": "I do, I do",
+            "translation": "I do, I do",
+            "romanization": "I do, I do"
+          }
+        ]
+      }
+    ],
+    "activeSource": "tutorial",
+    "lines": [
+      {
+        "time": 375.97,
+        "end": 377.55,
+        "type": "singer",
+        "lineId": "l000",
+        "ko": "밝은 빛은 별 뿐인",
+        "phonetic": "帕根 皮詞 別兒 不寧",
+        "translation": "明亮的光只有星星",
+        "romanization": "balgeun bicheun byeol ppunin"
+      },
+      {
+        "time": 377.55,
+        "end": 380.76,
+        "type": "singer",
+        "lineId": "l001",
+        "ko": "고요한 오늘 밤",
+        "phonetic": "勾又漢 歐呢 幫",
+        "translation": "在寧靜的今夜",
+        "romanization": "goyohan oneul bam"
+      },
+      {
+        "time": 378.96,
+        "end": 380.26,
+        "type": "fan",
+        "lineId": "c000",
+        "anchorLineId": "l001",
+        "ko": "오늘밤",
+        "phonetic": "歐呢幫",
+        "translation": "今夜",
+        "romanization": "oneul bam"
+      },
+      {
+        "time": 380.76,
+        "end": 385.04,
+        "type": "singer",
+        "lineId": "l002",
+        "ko": "잔잔한 풀벌레 소린 멋진 노랫말",
+        "phonetic": "詹詹漢 噗兒波雷 搜林 摸進 NO累馬",
+        "translation": "輕柔的蟲鳴是美妙的歌詞",
+        "romanization": "janjanhan pulbeolle sorin meotjin noraetmal"
+      },
+      {
+        "time": 383.53,
+        "end": 384.67,
+        "type": "fan",
+        "lineId": "c001",
+        "anchorLineId": "l002",
+        "ko": "노랫말",
+        "phonetic": "NO累馬",
+        "translation": "歌詞",
+        "romanization": "noraetmal"
+      },
+      {
+        "time": 385.04,
+        "end": 386.61,
+        "type": "singer",
+        "lineId": "l003",
+        "ko": "내 어깨 위로 살짝 기대진",
+        "phonetic": "內 歐給 威樓 撒加 基待進",
+        "translation": "你輕輕靠在我的肩上",
+        "romanization": "nae eokkae wiro saljjak gidaejin"
+      },
+      {
+        "time": 386.61,
+        "end": 389.32,
+        "type": "singer",
+        "lineId": "l004",
+        "ko": "너의 온긴 맘을 괜히 들뜨게 해",
+        "phonetic": "諾耶 翁緊 媽們 威尼 特特給 嘿",
+        "translation": "你的溫度讓我無故心情雀躍",
+        "romanization": "neoui ongin mameul gwaenhi deultteuge hae"
+      },
+      {
+        "time": 389.32,
+        "end": 394.24,
+        "type": "singer",
+        "lineId": "l005",
+        "ko": "설렘 끝에 번지는 기대감",
+        "phonetic": "搜雷 可得誒 澎基嫩 基待幹",
+        "translation": "心動的盡頭蔓延著期待",
+        "romanization": "seollem kkeute beonjineun gidaegam"
+      },
+      {
+        "time": 394.24,
+        "end": 398.8,
+        "type": "singer",
+        "lineId": "l006",
+        "ko": "소원 빌래 별 떨어진다",
+        "phonetic": "搜問 皮雷 別 多樓進打",
+        "translation": "要許願嗎？流星墜落了",
+        "romanization": "sowon billae byeol tteoreojinda"
+      },
+      {
+        "time": 397.03,
+        "end": 398.17,
+        "type": "fan",
+        "lineId": "c002",
+        "anchorLineId": "l006",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 398.8,
+        "end": 403.36,
+        "type": "singer",
+        "lineId": "l007",
+        "ko": "잠깐이라 또 놓쳤지만",
+        "phonetic": "江干依拉 多 諾切雞滿",
+        "translation": "只是一瞬間又錯過了",
+        "romanization": "jamkkanira tto nochyeotjiman"
+      },
+      {
+        "time": 401.39,
+        "end": 402.53,
+        "type": "fan",
+        "lineId": "c003",
+        "anchorLineId": "l007",
+        "ko": "사랑해",
+        "phonetic": "撒郎嘿",
+        "translation": "我愛你",
+        "romanization": "saranghae"
+      },
+      {
+        "time": 403.36,
+        "end": 405.92,
+        "type": "singer",
+        "lineId": "l008",
+        "ko": "금방 더 떨어지겠지",
+        "phonetic": "小帮 多 多樓基給漏",
+        "translation": "很快還會有流星墜落吧",
+        "romanization": "geumbang deo tteoreojigetji"
+      },
+      {
+        "time": 405.92,
+        "end": 407.88,
+        "type": "singer",
+        "lineId": "l009",
+        "ko": "밤이 끝날 때까지",
+        "phonetic": "幫依 可湯兒 待嘜嘧",
+        "translation": "直到夜晚結束",
+        "romanization": "bami kkeutnal ttaekkaji"
+      },
+      {
+        "time": 407.88,
+        "end": 411.8,
+        "type": "singer",
+        "lineId": "l010",
+        "ko": "원하는 게 딱 하난데 난",
+        "phonetic": "問哈嫩 給 打 哈南得 南",
+        "translation": "我想要的只有一個",
+        "romanization": "wonhaneun ge ttak hanande nan"
+      },
+      {
+        "time": 411.8,
+        "end": 414.46,
+        "type": "singer",
+        "lineId": "l011",
+        "ko": "내 소원 듣게 되면",
+        "phonetic": "內 搜問 特給 最溪",
+        "translation": "當你聽見我的願望",
+        "romanization": "nae sowon deutge doemyeon"
+      },
+      {
+        "time": 414.46,
+        "end": 417,
+        "type": "singer",
+        "lineId": "l012",
+        "ko": "I do, I do",
+        "phonetic": "I do, I do",
+        "translation": "I do, I do",
+        "romanization": "I do, I do"
+      },
+      {
+        "time": 417,
+        "end": 419.13,
+        "type": "singer",
+        "lineId": "l013",
+        "ko": "웃으며 대답해 줘",
+        "phonetic": "屋素喵 待搭嘿 啊",
+        "translation": "請微笑著回答我",
+        "romanization": "useumyeo daedaphae jwo"
+      },
+      {
+        "time": 419.13,
+        "end": 422.52,
+        "type": "singer",
+        "lineId": "l014",
+        "ko": "I do, I do",
+        "phonetic": "I do, I do",
+        "translation": "I do, I do",
+        "romanization": "I do, I do"
+      },
+      {
+        "time": 420.41,
+        "end": 421.47,
+        "type": "fan",
+        "lineId": "c004",
+        "anchorLineId": "l014",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 422.52,
+        "end": 426.8,
+        "type": "singer",
+        "lineId": "l015",
+        "ko": "둘이 아닌 우린 어떤 모습일까",
+        "phonetic": "都里 阿寧 屋林 歐多 摸素皮兒咖",
+        "translation": "不再是兩個人的我們會是什麼樣子",
+        "romanization": "duri anin urin eotteon moseubilkka"
+      },
+      {
+        "time": 424.81,
+        "end": 425.96,
+        "type": "fan",
+        "lineId": "c005",
+        "anchorLineId": "l015",
+        "ko": "HO!",
+        "phonetic": "HO!",
+        "translation": "喝！",
+        "romanization": "HO!"
+      },
+      {
+        "time": 426.8,
+        "end": 430.72,
+        "type": "singer",
+        "lineId": "l016",
+        "ko": "꼭 하나인 것 같이 서로를 잘 알아",
+        "phonetic": "勾 哈納寧 勾 卡起 搜樓入 求 阿啦",
+        "translation": "彷彿合而為一般了解彼此",
+        "romanization": "kkok hanain geot gachi seororeul jal ara"
+      },
+      {
+        "time": 429.2,
+        "end": 430.41,
+        "type": "fan",
+        "lineId": "c006",
+        "anchorLineId": "l016",
+        "ko": "알아",
+        "phonetic": "阿啦",
+        "translation": "知道",
+        "romanization": "ara"
+      },
+      {
+        "time": 430.72,
+        "end": 435.32,
+        "type": "singer",
+        "lineId": "l017",
+        "ko": "수없이 많은 기억들이 똑같을 너와 나",
+        "phonetic": "蘇歐西 馬嫩 基歐得兒 多卡特 諾哇 拿",
+        "translation": "你和我有無數相同的回憶",
+        "romanization": "sueopsi maneun gieokdeuri ttokgateul neowa na"
+      },
+      {
+        "time": 435.32,
+        "end": 440.04,
+        "type": "singer",
+        "lineId": "l018",
+        "ko": "상상만 했는데 다 이뤄진 것 같아",
+        "phonetic": "上上滿 很嫩得 打 依樓進 勾 卡塔",
+        "translation": "原本只是想像，卻好像都已成真",
+        "romanization": "sangsangman haenneunde da irwojin geot gata"
+      },
+      {
+        "time": 440.04,
+        "end": 443.09,
+        "type": "singer",
+        "lineId": "l019",
+        "ko": "넌 아무거나 마구 빌어도 돼",
+        "phonetic": "嫩 阿目勾諾 馬古 皮樓多 對",
+        "translation": "你可以隨意許下任何願望",
+        "romanization": "neon amugeona magu bireodo dwae"
+      },
+      {
+        "time": 443.09,
+        "end": 445.76,
+        "type": "together",
+        "lineId": "l020",
+        "ko": "내가 전부 듣고 이뤄 줄게",
+        "phonetic": "內噶 丘不 特勾 依樓 居給",
+        "translation": "我會全部聽著並為你實現",
+        "romanization": "naega jeonbu deutgo irwo julge"
+      },
+      {
+        "time": 445.76,
+        "end": 449.93,
+        "type": "singer",
+        "lineId": "l021",
+        "ko": "저 별을 갖고 싶다 말하면 따다 줄게",
+        "phonetic": "健 別樓 卡勾 西打 馬喊喵 大大 居給",
+        "translation": "若你說想要那顆星，我就摘來給你",
+        "romanization": "jeo byeoreul gatgo sipda malhamyeon ttada julge"
+      },
+      {
+        "time": 449.93,
+        "end": 451.96,
+        "type": "singer",
+        "lineId": "l022",
+        "ko": "맘으로만 혼자 빌어도 돼",
+        "phonetic": "媽樓滿 弘查 皮樓多 對",
+        "translation": "只在心裡獨自許願也可以",
+        "romanization": "mameuroman honja bireodo dwae"
+      },
+      {
+        "time": 451.96,
+        "end": 454.03,
+        "type": "together",
+        "lineId": "l023",
+        "ko": "말해 줄 때까지 기다릴게",
+        "phonetic": "馬雷 居 待嘜嘧 口打里給",
+        "translation": "我會等到你願意說出口",
+        "romanization": "malhae jul ttaekkaji gidarilge"
+      },
+      {
+        "time": 454.03,
+        "end": 456.8,
+        "type": "singer",
+        "lineId": "l024",
+        "ko": "네 마음이 눈에 보였음 해",
+        "phonetic": "內 馬恩咦 努嫩 波耶森 嘿",
+        "translation": "希望我能看見你的心",
+        "romanization": "ne maeumi nune boyeosseum hae"
+      },
+      {
+        "time": 456.8,
+        "end": 458.3,
+        "type": "singer",
+        "lineId": "l025",
+        "ko": "하늘에 저 별들처럼",
+        "phonetic": "哈呢雷 健 別兒得勞樓",
+        "translation": "就像天空中的那些星星",
+        "romanization": "haneure jeo byeoldeulcheoreom"
+      },
+      {
+        "time": 458.3,
+        "end": 462.8,
+        "type": "singer",
+        "lineId": "l026",
+        "ko": "소원 빌래 별 떨어진다",
+        "phonetic": "搜問 皮雷 別 多樓進打",
+        "translation": "要許願嗎？流星墜落了",
+        "romanization": "sowon billae byeol tteoreojinda"
+      },
+      {
+        "time": 461,
+        "end": 462.11,
+        "type": "fan",
+        "lineId": "c007",
+        "anchorLineId": "l026",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 462.8,
+        "end": 467.36,
+        "type": "singer",
+        "lineId": "l027",
+        "ko": "잠깐이라 또 놓쳤지만",
+        "phonetic": "江干依拉 多 諾切雞滿",
+        "translation": "只是一瞬間又錯過了",
+        "romanization": "jamkkanira tto nochyeotjiman"
+      },
+      {
+        "time": 465.39,
+        "end": 466.53,
+        "type": "fan",
+        "lineId": "c008",
+        "anchorLineId": "l027",
+        "ko": "사랑해",
+        "phonetic": "撒郎嘿",
+        "translation": "我愛你",
+        "romanization": "saranghae"
+      },
+      {
+        "time": 467.36,
+        "end": 469.9,
+        "type": "singer",
+        "lineId": "l028",
+        "ko": "금방 더 떨어지겠지",
+        "phonetic": "小帮 多 多樓基給漏",
+        "translation": "很快還會有流星墜落吧",
+        "romanization": "geumbang deo tteoreojigetji"
+      },
+      {
+        "time": 469.9,
+        "end": 471.91,
+        "type": "singer",
+        "lineId": "l029",
+        "ko": "밤이 끝날 때까지",
+        "phonetic": "幫依 可湯兒 待嘜嘧",
+        "translation": "直到夜晚結束",
+        "romanization": "bami kkeutnal ttaekkaji"
+      },
+      {
+        "time": 471.91,
+        "end": 475.8,
+        "type": "singer",
+        "lineId": "l030",
+        "ko": "원하는 게 딱 하난데 난",
+        "phonetic": "問哈嫩 給 打 哈南得 南",
+        "translation": "我想要的只有一個",
+        "romanization": "wonhaneun ge ttak hanande nan"
+      },
+      {
+        "time": 475.8,
+        "end": 478.12,
+        "type": "singer",
+        "lineId": "l031",
+        "ko": "내 소원 듣게 되면",
+        "phonetic": "內 搜問 特給 最溪",
+        "translation": "當你聽見我的願望",
+        "romanization": "nae sowon deutge doemyeon"
+      },
+      {
+        "time": 478.12,
+        "end": 480.4,
+        "type": "singer",
+        "lineId": "l032",
+        "ko": "I do, I do",
+        "phonetic": "I do, I do",
+        "translation": "I do, I do",
+        "romanization": "I do, I do"
+      },
+      {
+        "time": 480.4,
+        "end": 482.77,
+        "type": "singer",
+        "lineId": "l033",
+        "ko": "웃으며 대답해 줘",
+        "phonetic": "屋素喵 待搭嘿 啊",
+        "translation": "請微笑著回答我",
+        "romanization": "useumyeo daedaphae jwo"
+      },
+      {
+        "time": 482.77,
+        "end": 485.6,
+        "type": "singer",
+        "lineId": "l034",
+        "ko": "I do, I do",
+        "phonetic": "I do, I do",
+        "translation": "I do, I do",
+        "romanization": "I do, I do"
+      },
+      {
+        "time": 485.6,
+        "end": 487.32,
+        "type": "singer",
+        "lineId": "l035",
+        "ko": "너만 좋다면 좋아 그게 뭐라도",
+        "phonetic": "諾滿 丘打喵 丘啊 可給 摸拉多",
+        "translation": "只要你喜歡，不管是什麼都好",
+        "romanization": "neoman jotamyeon joa geuge mworado"
+      },
+      {
+        "time": 486.25,
+        "end": 486.68,
+        "type": "fan",
+        "lineId": "c009",
+        "anchorLineId": "l035",
+        "ko": "좋아",
+        "phonetic": "丘阿",
+        "translation": "喜歡",
+        "romanization": "joa"
+      },
+      {
+        "time": 487.32,
+        "end": 495.12,
+        "type": "singer",
+        "lineId": "l036",
+        "ko": "네가 간다면 따라가 어딜 간대도",
+        "phonetic": "內噶 干打喵 達拉噶 歐底 干待多",
+        "translation": "只要你要去，無論哪裡我都跟著你",
+        "romanization": "nega gandamyeon ttaraga eodil gandaedo"
+      },
+      {
+        "time": 488.45,
+        "end": 490.31,
+        "type": "fan",
+        "lineId": "c010",
+        "anchorLineId": "l036",
+        "ko": "따라가",
+        "phonetic": "達拉嘎",
+        "translation": "跟著去",
+        "romanization": "ttaraga"
+      },
+      {
+        "time": 495.12,
+        "end": 496.53,
+        "type": "singer",
+        "lineId": "l037",
+        "ko": "오랜 시간 흘러가도",
+        "phonetic": "歐連 西干 喝樓噶多",
+        "translation": "就算漫長時光流逝",
+        "romanization": "oraen sigan heulleogado"
+      },
+      {
+        "time": 496.53,
+        "end": 497.96,
+        "type": "singer",
+        "lineId": "l038",
+        "ko": "함께 있으면 좋겠어",
+        "phonetic": "含給 一森喅 丘給搜",
+        "translation": "也希望能和你在一起",
+        "romanization": "hamkke isseumyeon jokesseo"
+      },
+      {
+        "time": 497.96,
+        "end": 503.88,
+        "type": "singer",
+        "lineId": "l039",
+        "ko": "너는 나 난 네 옆에서",
+        "phonetic": "諾嫩 拿 南 內 耶波搜",
+        "translation": "你是我，我在你身旁",
+        "romanization": "neoneun na nan ne yeopeseo"
+      },
+      {
+        "time": 503.88,
+        "end": 510.48,
+        "type": "singer",
+        "lineId": "l040",
+        "ko": "소원 빌래 별 떨어진다",
+        "phonetic": "搜問 皮雷 別 多樓進打",
+        "translation": "要許願嗎？流星墜落了",
+        "romanization": "sowon billae byeol tteoreojinda"
+      },
+      {
+        "time": 510.48,
+        "end": 514.52,
+        "type": "singer",
+        "lineId": "l041",
+        "ko": "잠깐이라 또 놓쳤지만",
+        "phonetic": "江干依拉 多 諾切雞滿",
+        "translation": "只是一瞬間又錯過了",
+        "romanization": "jamkkanira tto nochyeotjiman"
+      },
+      {
+        "time": 514.52,
+        "end": 516.03,
+        "type": "singer",
+        "lineId": "l042",
+        "ko": "이젠 뭐 상관없겠지",
+        "phonetic": "依漸 摸 上關歐給漏",
+        "translation": "現在應該也沒關係了吧",
+        "romanization": "ijen mwo sanggwaneopgetji"
+      },
+      {
+        "time": 516.03,
+        "end": 517.2,
+        "type": "singer",
+        "lineId": "l043",
+        "ko": "이미 눈치챘으니",
+        "phonetic": "依米 努氣切森尼",
+        "translation": "因為你已經察覺了",
+        "romanization": "imi nunchichaesseuni"
+      },
+      {
+        "time": 517.2,
+        "end": 521.52,
+        "type": "singer",
+        "lineId": "l044",
+        "ko": "원하는 건 너 하나뿐야",
+        "phonetic": "問哈嫩 勾 諾 哈納不尼呀",
+        "translation": "我想要的就只有你",
+        "romanization": "wonhaneun geon neo hanappunya"
+      },
+      {
+        "time": 521.52,
+        "end": 522.76,
+        "type": "singer",
+        "lineId": "l045",
+        "ko": "영원히 함께해 줘",
+        "phonetic": "永遠尼 含給嘿 居",
+        "translation": "請永遠和我在一起",
+        "romanization": "yeongwonhi hamkkehae jwo"
+      },
+      {
+        "time": 522.76,
+        "end": 523.96,
+        "type": "singer",
+        "lineId": "l046",
+        "ko": "I do, I do",
+        "phonetic": "I do, I do",
+        "translation": "I do, I do",
+        "romanization": "I do, I do"
+      },
+      {
+        "time": 523.96,
+        "end": 526.24,
+        "type": "singer",
+        "lineId": "l047",
+        "ko": "웃으며 대답해 줘",
+        "phonetic": "屋素喵 待搭嘿 啊",
+        "translation": "請微笑著回答我",
+        "romanization": "useumyeo daedaphae jwo"
+      },
+      {
+        "time": 526.24,
+        "end": 528.52,
+        "type": "singer",
+        "lineId": "l048",
+        "ko": "I do, I do",
+        "phonetic": "I do, I do",
+        "translation": "I do, I do",
+        "romanization": "I do, I do"
+      },
+      {
+        "time": 528.52,
+        "end": 532.48,
+        "type": "singer",
+        "lineId": "l049",
+        "ko": "I do, I do",
+        "phonetic": "I do, I do",
+        "translation": "I do, I do",
+        "romanization": "I do, I do"
+      }
+    ]
   }
 ];
