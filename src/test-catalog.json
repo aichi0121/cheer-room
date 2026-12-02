@@ -1,0 +1,1 @@
+[{"id":"catalog-a","artist":"自創團體","album":"測試專輯一","title":"測試歌曲甲","lines":[{"time":0,"type":"fan","ko":"自創應援","phonetic":"測試空耳"}]},{"id":"catalog-b","artist":"自創團體","album":"測試專輯二","title":"測試歌曲乙","lines":[{"time":0,"type":"singer","ko":"自創歌詞"}]},{"id":"catalog-c","artist":"自創歌手","album":"測試專輯三","title":"測試歌曲丙","lines":[{"time":0,"type":"singer","ko":"自創歌詞"}]}]
