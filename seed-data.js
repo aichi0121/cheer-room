@@ -4690,25 +4690,3075 @@ window.CHEER_SEED=[
     "id": "concert-13-do-you-remember",
     "artist": "都敬秀 D.O.",
     "title": "Do you remember?",
-    "album": "演唱會歌單",
+    "album": "The 1st full album [BLISS]",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "tutorial",
+        "name": "Doh it ! 台灣應援團隊教學",
+        "kind": "tutorial",
+        "youtube": "KVqmipNtTP0",
+        "sourceUrl": "https://www.youtube.com/watch?v=KVqmipNtTP0&list=PLsvluZSUl1Hy7CGODM0XOKEhoaF_2TT9a",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 10,
+            "end": 11.92,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "따분했던 Party",
+            "phonetic": "打本內東 Party",
+            "translation": "令人厭倦的派對",
+            "romanization": "ttabunhaetdeon Party"
+          },
+          {
+            "time": 12.02,
+            "end": 14.54,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "거울 속 내게 \"Am I happy?\"",
+            "phonetic": "勾屋 搜 內給 \"Am I happy?\"",
+            "translation": "問鏡中的自己「我快樂嗎？」",
+            "romanization": "geoul sok naege \"Am I happy?\""
+          },
+          {
+            "time": 14.64,
+            "end": 17.52,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "표정에 쓰인 답은 \"No no\"",
+            "phonetic": "飄瓊欸 素因 搭本 \"No no\"",
+            "translation": "寫在表情上的答案是「不，不」",
+            "romanization": "pyojeonge sseuin dabeun \"No no\""
+          },
+          {
+            "time": 17.62,
+            "end": 19.84,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "Let's go back in, back in 돌아갈래",
+            "phonetic": "Let's go back in, back in 偷拉嘎雷",
+            "translation": "回到過去，我要回去",
+            "romanization": "Let's go back in, back in doragallae"
+          },
+          {
+            "time": 19.94,
+            "end": 22.37,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "익숙한 놀이터",
+            "phonetic": "一蘇看 諾里偷",
+            "translation": "熟悉的遊樂場",
+            "romanization": "iksukhan noriteo"
+          },
+          {
+            "time": 22.47,
+            "end": 25.18,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "창문 너머 보이면",
+            "phonetic": "昌門 諾摸 波一喵",
+            "translation": "從窗外望見時",
+            "romanization": "changmun neomeo boimyeon"
+          },
+          {
+            "time": 24.01,
+            "end": 25.11,
+            "type": "fan",
+            "lineId": "c000",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 25.28,
+            "end": 27.85,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "어쩐지 번져가는 웃음",
+            "phonetic": "歐啾基 波叫嘎嫩 屋森",
+            "translation": "不知不覺漾開的笑容",
+            "romanization": "eojjeonji beonjyeoganeun useum"
+          },
+          {
+            "time": 27.95,
+            "end": 30.54,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "낯설고 익숙한 이 기분",
+            "phonetic": "那搜勾 一蘇看 依 基本",
+            "translation": "這份陌生又熟悉的感覺",
+            "romanization": "natseolgo iksukhan i gibun"
+          },
+          {
+            "time": 30.64,
+            "end": 32.76,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "툭하면 넘어져",
+            "phonetic": "吐卡喵 諾摸啾",
+            "translation": "動不動就跌倒",
+            "romanization": "tukhamyeon neomeojyeo"
+          },
+          {
+            "time": 31.51,
+            "end": 32.66,
+            "type": "fan",
+            "lineId": "c001",
+            "ko": "조심해",
+            "phonetic": "邱心嘿",
+            "translation": "小心",
+            "romanization": "josimhae"
+          },
+          {
+            "time": 32.86,
+            "end": 35.85,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "매일 다치기 바빴던",
+            "phonetic": "梅一兒 打七基 帕巴東",
+            "translation": "每天都忙著受傷",
+            "romanization": "maeil dachigi bappatdeon"
+          },
+          {
+            "time": 35.95,
+            "end": 39.18,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "그때가 지금보다 왠지",
+            "phonetic": "可待嘎 基更波打 溫基",
+            "translation": "不知為何，那時比現在",
+            "romanization": "geuttaega jigeumboda waenji"
+          },
+          {
+            "time": 38.21,
+            "end": 39.11,
+            "type": "fan",
+            "lineId": "c002",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 39.28,
+            "end": 42.19,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "마음은 더 강했어",
+            "phonetic": "馬恩嫩 偷 康嘿搜",
+            "translation": "內心反而更加堅強",
+            "romanization": "maeumeun deo ganghaesseo"
+          },
+          {
+            "time": 40.46,
+            "end": 42.01,
+            "type": "fan",
+            "lineId": "c003",
+            "ko": "Hey! Hey!",
+            "phonetic": "Hey! Hey!",
+            "translation": "嘿！嘿！",
+            "romanization": "Hey! Hey!"
+          },
+          {
+            "time": 42.29,
+            "end": 44.84,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "엉망이 된 Situation",
+            "phonetic": "翁忙依 對 Situation",
+            "translation": "變得一團糟的處境",
+            "romanization": "eongmangi doen Situation"
+          },
+          {
+            "time": 44.94,
+            "end": 47.26,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "가슴이 답답한 기분",
+            "phonetic": "卡斯米 搭搭潘 基本",
+            "translation": "胸口鬱悶的感覺",
+            "romanization": "gaseumi dapdaphan gibun"
+          },
+          {
+            "time": 47.36,
+            "end": 51.02,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "어디든 훌쩍 떠나고 싶을 때",
+            "phonetic": "歐迪登 忽啾 偷那勾 西噴 待",
+            "translation": "想要隨意離開、去任何地方的時候",
+            "romanization": "eodideun huljjeok tteonago sipeul ttae"
+          },
+          {
+            "time": 49.66,
+            "end": 50.91,
+            "type": "fan",
+            "lineId": "c004",
+            "ko": "어디가",
+            "phonetic": "歐弟嘎",
+            "translation": "去哪裡",
+            "romanization": "eodiga"
+          },
+          {
+            "time": 51.12,
+            "end": 52.52,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "Do you remember?",
+            "phonetic": "Do you remember?",
+            "translation": "你還記得嗎？",
+            "romanization": "Do you remember?"
+          },
+          {
+            "time": 52.62,
+            "end": 55.2,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "내일 걱정 따윈 몰랐던",
+            "phonetic": "內一兒 勾瓊 搭溫 某拉凍",
+            "translation": "那時不懂得擔心明天",
+            "romanization": "naeil geokjeong ttawin mollatdeon",
+            "segments": [
+              {
+                "text": "내일 걱정 따윈 ",
+                "cheer": false
+              },
+              {
+                "text": "몰랐던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 55.3,
+            "end": 57.82,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "종일 온 동네를 뛰놀던",
+            "phonetic": "宗一兒 翁 東內冷 丟弄凍",
+            "translation": "整天跑遍整個街區玩耍",
+            "romanization": "jongil on dongnereul ttwinoldeon",
+            "segments": [
+              {
+                "text": "종일 온 동네를 ",
+                "cheer": false
+              },
+              {
+                "text": "뛰놀던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 57.92,
+            "end": 60.16,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "철이 없던 Childhood",
+            "phonetic": "秋里 歐東 Childhood",
+            "translation": "不懂事的童年",
+            "romanization": "cheori eopdeon Childhood"
+          },
+          {
+            "time": 58.71,
+            "end": 59.91,
+            "type": "fan",
+            "lineId": "c005",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 60.26,
+            "end": 63.2,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "Let's go back in, back in 그리워 가끔",
+            "phonetic": "Let's go back in, back in 可里我 卡更",
+            "translation": "偶爾會想念，回到那時",
+            "romanization": "Let's go back in, back in geuriwo gakkeum",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 그리워 가끔",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 63.3,
+            "end": 65.87,
+            "type": "singer",
+            "lineId": "l020",
+            "ko": "떠나 빌딩 숲의 밖으로",
+            "phonetic": "偷那 比兒丁 蘇配 爸葛肉",
+            "translation": "離開，到高樓森林之外",
+            "romanization": "tteona bilding supui bakkeuro",
+            "segments": [
+              {
+                "text": "떠나 빌딩 숲의 ",
+                "cheer": false
+              },
+              {
+                "text": "밖으로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 65.97,
+            "end": 68.55,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "그저 발이 닿는 그대로",
+            "phonetic": "可啾 帕里 當嫩 ㄎday肉",
+            "translation": "只管照著雙腳所到之處",
+            "romanization": "geujeo bari danneun geudaero",
+            "segments": [
+              {
+                "text": "그저 발이 닿는 ",
+                "cheer": false
+              },
+              {
+                "text": "그대로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 68.65,
+            "end": 70.86,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "느껴보는 자유",
+            "phonetic": "呢叫波嫩 加由",
+            "translation": "感受這份自由",
+            "romanization": "neukkyeoboneun jayu"
+          },
+          {
+            "time": 69.51,
+            "end": 70.76,
+            "type": "fan",
+            "lineId": "c006",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 70.96,
+            "end": 75.52,
+            "type": "singer",
+            "lineId": "l023",
+            "ko": "Let's go back in, back in, back in 돌아갈래",
+            "phonetic": "Let's go back in, back in, back in 偷拉嘎雷",
+            "translation": "一次次回到過去，我要回去",
+            "romanization": "Let's go back in, back in, back in doragallae",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 돌아갈래",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 75.62,
+            "end": 78.18,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 76.61,
+            "end": 77.96,
+            "type": "fan",
+            "lineId": "c007",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 78.28,
+            "end": 81.68,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 79.31,
+            "end": 80.71,
+            "type": "fan",
+            "lineId": "c008",
+            "ko": "같이가",
+            "phonetic": "卡起咖",
+            "translation": "一起走",
+            "romanization": "gachi ga"
+          },
+          {
+            "time": 81.78,
+            "end": 84.49,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "Go back in, back in, back in",
+            "phonetic": "Go back in, back in, back in",
+            "translation": "一次次回到過去",
+            "romanization": "Go back in, back in, back in"
+          },
+          {
+            "time": 84.59,
+            "end": 87.52,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "잠깐 고개를 들어",
+            "phonetic": "江干 勾給冷 特肉",
+            "translation": "暫時抬起頭來",
+            "romanization": "jamkkan gogaereul deureo",
+            "segments": [
+              {
+                "text": "잠깐 고개를 ",
+                "cheer": false
+              },
+              {
+                "text": "들어",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 87.62,
+            "end": 89.9,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "파란 하늘을 보면",
+            "phonetic": "帕藍 哈呢冷 PO ㄇㄧㄡˋ",
+            "translation": "望著蔚藍天空",
+            "romanization": "paran haneureul bomyeon",
+            "segments": [
+              {
+                "text": "파란 하늘을 ",
+                "cheer": false
+              },
+              {
+                "text": "보면",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 90,
+            "end": 92.18,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "잊고 있던 My view",
+            "phonetic": "一勾 一東 My view",
+            "translation": "曾被遺忘的視野",
+            "romanization": "itgo itdeon My view"
+          },
+          {
+            "time": 90.66,
+            "end": 92.01,
+            "type": "fan",
+            "lineId": "c009",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 92.28,
+            "end": 95.5,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "되찾은 듯한 기분",
+            "phonetic": "對擦曾 特坦 基本",
+            "translation": "彷彿重新找回的感覺",
+            "romanization": "doechajeun deuthan gibun"
+          },
+          {
+            "time": 93.16,
+            "end": 94.91,
+            "type": "fan",
+            "lineId": "c010",
+            "ko": "Hey! Hey!",
+            "phonetic": "Hey! Hey!",
+            "translation": "嘿！嘿！",
+            "romanization": "Hey! Hey!"
+          },
+          {
+            "time": 95.6,
+            "end": 98.21,
+            "type": "singer",
+            "lineId": "l031",
+            "ko": "꿈꾸는 게 당연했던",
+            "phonetic": "滾古嫩 給 當永內東",
+            "translation": "曾經做夢是理所當然的",
+            "romanization": "kkumkkuneun ge dangyeonhaetdeon"
+          },
+          {
+            "time": 98.31,
+            "end": 100.55,
+            "type": "singer",
+            "lineId": "l032",
+            "ko": "어느 날 나처럼 문득",
+            "phonetic": "歐嫩 那兒 拿秋龍 門得",
+            "translation": "某天像我一樣忽然",
+            "romanization": "eoneu nal nacheoreom mundeuk"
+          },
+          {
+            "time": 100.65,
+            "end": 104.38,
+            "type": "singer",
+            "lineId": "l033",
+            "ko": "원하는 대로 하고만 싶을 때",
+            "phonetic": "問哈嫩 待樓 哈勾滿 西噴 待",
+            "translation": "只想隨心所欲去做的時候",
+            "romanization": "wonhaneun daero hagoman sipeul ttae"
+          },
+          {
+            "time": 102.51,
+            "end": 104.11,
+            "type": "fan",
+            "lineId": "c011",
+            "ko": "다 같이",
+            "phonetic": "塔卡七",
+            "translation": "大家一起",
+            "romanization": "da gachi"
+          },
+          {
+            "time": 104.48,
+            "end": 105.86,
+            "type": "singer",
+            "lineId": "l034",
+            "ko": "Do you remember?",
+            "phonetic": "Do you remember?",
+            "translation": "你還記得嗎？",
+            "romanization": "Do you remember?"
+          },
+          {
+            "time": 105.96,
+            "end": 108.52,
+            "type": "singer",
+            "lineId": "l035",
+            "ko": "내일 걱정 따윈 몰랐던",
+            "phonetic": "內一兒 勾瓊 搭溫 某拉凍",
+            "translation": "那時不懂得擔心明天",
+            "romanization": "naeil geokjeong ttawin mollatdeon",
+            "segments": [
+              {
+                "text": "내일 걱정 따윈 ",
+                "cheer": false
+              },
+              {
+                "text": "몰랐던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 108.62,
+            "end": 111.17,
+            "type": "singer",
+            "lineId": "l036",
+            "ko": "종일 온 동네를 뛰놀던",
+            "phonetic": "宗一兒 翁 東內冷 丟弄凍",
+            "translation": "整天跑遍整個街區玩耍",
+            "romanization": "jongil on dongnereul ttwinoldeon",
+            "segments": [
+              {
+                "text": "종일 온 동네를 ",
+                "cheer": false
+              },
+              {
+                "text": "뛰놀던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 111.27,
+            "end": 113.52,
+            "type": "singer",
+            "lineId": "l037",
+            "ko": "철이 없던 Childhood",
+            "phonetic": "秋里 歐東 Childhood",
+            "translation": "不懂事的童年",
+            "romanization": "cheori eopdeon Childhood"
+          },
+          {
+            "time": 112.11,
+            "end": 113.31,
+            "type": "fan",
+            "lineId": "c012",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 113.62,
+            "end": 116.58,
+            "type": "singer",
+            "lineId": "l038",
+            "ko": "Let's go back in, back in 그리워 가끔",
+            "phonetic": "Let's go back in, back in 可里我 卡更",
+            "translation": "偶爾會想念，回到那時",
+            "romanization": "Let's go back in, back in geuriwo gakkeum",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 그리워 가끔",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 116.68,
+            "end": 119.25,
+            "type": "singer",
+            "lineId": "l039",
+            "ko": "떠나 빌딩 숲의 밖으로",
+            "phonetic": "偷那 比兒丁 蘇配 爸葛肉",
+            "translation": "離開，到高樓森林之外",
+            "romanization": "tteona bilding supui bakkeuro",
+            "segments": [
+              {
+                "text": "떠나 빌딩 숲의 ",
+                "cheer": false
+              },
+              {
+                "text": "밖으로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 119.35,
+            "end": 121.87,
+            "type": "singer",
+            "lineId": "l040",
+            "ko": "그저 발이 닿는 그대로",
+            "phonetic": "可啾 帕里 當嫩 ㄎday肉",
+            "translation": "只管照著雙腳所到之處",
+            "romanization": "geujeo bari danneun geudaero",
+            "segments": [
+              {
+                "text": "그저 발이 닿는 ",
+                "cheer": false
+              },
+              {
+                "text": "그대로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 121.97,
+            "end": 124.2,
+            "type": "singer",
+            "lineId": "l041",
+            "ko": "느껴보는 자유",
+            "phonetic": "呢叫波嫩 加由",
+            "translation": "感受這份自由",
+            "romanization": "neukkyeoboneun jayu"
+          },
+          {
+            "time": 122.81,
+            "end": 124.01,
+            "type": "fan",
+            "lineId": "c013",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 124.3,
+            "end": 128.85,
+            "type": "singer",
+            "lineId": "l042",
+            "ko": "Let's go back in, back in, back in 돌아갈래",
+            "phonetic": "Let's go back in, back in, back in 偷拉嘎雷",
+            "translation": "一次次回到過去，我要回去",
+            "romanization": "Let's go back in, back in, back in doragallae",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 돌아갈래",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 128.95,
+            "end": 131.48,
+            "type": "singer",
+            "lineId": "l043",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 129.81,
+            "end": 131.21,
+            "type": "fan",
+            "lineId": "c014",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 131.58,
+            "end": 135.02,
+            "type": "singer",
+            "lineId": "l044",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 132.66,
+            "end": 134.21,
+            "type": "fan",
+            "lineId": "c015",
+            "ko": "같이 가",
+            "phonetic": "卡起咖",
+            "translation": "一起走",
+            "romanization": "gachi ga"
+          },
+          {
+            "time": 135.12,
+            "end": 137.2,
+            "type": "singer",
+            "lineId": "l045",
+            "ko": "Go back in, back in, back in",
+            "phonetic": "Go back in, back in, back in",
+            "translation": "一次次回到過去",
+            "romanization": "Go back in, back in, back in"
+          },
+          {
+            "time": 137.3,
+            "end": 142.54,
+            "type": "singer",
+            "lineId": "l046",
+            "ko": "어릴 적 그 때로",
+            "phonetic": "歐里兒 啾 可 待樓",
+            "translation": "回到年幼的那時候",
+            "romanization": "eoril jeok geu ttaero"
+          },
+          {
+            "time": 142.64,
+            "end": 149.85,
+            "type": "singer",
+            "lineId": "l047",
+            "ko": "돌아간 듯 I'm just wavy",
+            "phonetic": "偷拉干 特 I'm just wavy",
+            "translation": "彷彿已回到過去，我自在隨性",
+            "romanization": "doragan deut I'm just wavy"
+          },
+          {
+            "time": 149.95,
+            "end": 151.91,
+            "type": "singer",
+            "lineId": "l048",
+            "ko": "따분했던 Party",
+            "phonetic": "打本內東 Party",
+            "translation": "令人厭倦的派對",
+            "romanization": "ttabunhaetdeon Party"
+          },
+          {
+            "time": 150.81,
+            "end": 151.81,
+            "type": "fan",
+            "lineId": "c016",
+            "ko": "Party",
+            "phonetic": "Party",
+            "translation": "派對",
+            "romanization": "Party"
+          },
+          {
+            "time": 152.01,
+            "end": 154.56,
+            "type": "singer",
+            "lineId": "l049",
+            "ko": "거울 속 내게 \"Am I happy?\"",
+            "phonetic": "勾屋 搜 內給 \"Am I happy?\"",
+            "translation": "問鏡中的自己「我快樂嗎？」",
+            "romanization": "geoul sok naege \"Am I happy?\""
+          },
+          {
+            "time": 153.21,
+            "end": 154.31,
+            "type": "fan",
+            "lineId": "c017",
+            "ko": "Happy",
+            "phonetic": "Happy",
+            "translation": "快樂",
+            "romanization": "Happy"
+          },
+          {
+            "time": 154.66,
+            "end": 157.52,
+            "type": "singer",
+            "lineId": "l050",
+            "ko": "표정에 쓰인 답은 \"No no\"",
+            "phonetic": "飄瓊欸 素因 搭本 \"No no\"",
+            "translation": "寫在表情上的答案是「不，不」",
+            "romanization": "pyojeonge sseuin dabeun \"No no\""
+          },
+          {
+            "time": 155.81,
+            "end": 157.21,
+            "type": "fan",
+            "lineId": "c018",
+            "ko": "No no",
+            "phonetic": "No no",
+            "translation": "不，不",
+            "romanization": "No no"
+          },
+          {
+            "time": 157.62,
+            "end": 160.54,
+            "type": "singer",
+            "lineId": "l051",
+            "ko": "Let's go back in, back in 그리운 My youth",
+            "phonetic": "Let's go back in, back in 可里溫 My youth",
+            "translation": "回到令人懷念的青春",
+            "romanization": "Let's go back in, back in geuriun My youth",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 그리운 My youth",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 160.64,
+            "end": 163.2,
+            "type": "singer",
+            "lineId": "l052",
+            "ko": "희미해진 기억 되돌려",
+            "phonetic": "西米嘿進 基歐 退偷肉",
+            "translation": "倒轉逐漸模糊的記憶",
+            "romanization": "huimihaejin gieok doedollyeo",
+            "segments": [
+              {
+                "text": "희미해진 기억 ",
+                "cheer": false
+              },
+              {
+                "text": "되돌려",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 163.3,
+            "end": 165.85,
+            "type": "singer",
+            "lineId": "l053",
+            "ko": "덧씌우듯 채워 오늘로",
+            "phonetic": "偷西屋特 切我 歐呢肉",
+            "translation": "像覆寫一般，以今天填滿",
+            "romanization": "deotssui deut chaewo oneullo",
+            "segments": [
+              {
+                "text": "덧씌우듯 채워 ",
+                "cheer": false
+              },
+              {
+                "text": "오늘로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 165.95,
+            "end": 168.2,
+            "type": "singer",
+            "lineId": "l054",
+            "ko": "즐겨보는 자유",
+            "phonetic": "啾兒叫波嫩 加由",
+            "translation": "享受這份自由",
+            "romanization": "jeulgyeoboneun jayu"
+          },
+          {
+            "time": 166.76,
+            "end": 168.01,
+            "type": "fan",
+            "lineId": "c019",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 168.3,
+            "end": 172.82,
+            "type": "singer",
+            "lineId": "l055",
+            "ko": "Let's go back in, back in, back in 놀아볼래",
+            "phonetic": "Let's go back in, back in, back in 諾拉波雷",
+            "translation": "一次次回到過去，去玩吧",
+            "romanization": "Let's go back in, back in, back in norabollae",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 놀아볼래",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 172.92,
+            "end": 175.49,
+            "type": "singer",
+            "lineId": "l056",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 173.81,
+            "end": 175.21,
+            "type": "fan",
+            "lineId": "c020",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 175.59,
+            "end": 179.02,
+            "type": "singer",
+            "lineId": "l057",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 176.56,
+            "end": 178.66,
+            "type": "fan",
+            "lineId": "c021",
+            "ko": "尖叫聲！！",
+            "phonetic": "尖叫聲！！",
+            "translation": "尖叫聲！",
+            "romanization": "hamseong"
+          },
+          {
+            "time": 179.12,
+            "end": 181.66,
+            "type": "singer",
+            "lineId": "l058",
+            "ko": "Go back in, back in, back in",
+            "phonetic": "Go back in, back in, back in",
+            "translation": "一次次回到過去",
+            "romanization": "Go back in, back in, back in"
+          }
+        ]
+      },
+      {
+        "id": "original",
+        "name": "官方 Artist Channel 音源",
+        "kind": "original",
+        "youtube": "FCMEBFQ3JX4",
+        "sourceUrl": "https://www.youtube.com/watch?v=FCMEBFQ3JX4",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 0.54,
+            "end": 2.46,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "따분했던 Party",
+            "phonetic": "打本內東 Party",
+            "translation": "令人厭倦的派對",
+            "romanization": "ttabunhaetdeon Party"
+          },
+          {
+            "time": 2.56,
+            "end": 5.08,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "거울 속 내게 \"Am I happy?\"",
+            "phonetic": "勾屋 搜 內給 \"Am I happy?\"",
+            "translation": "問鏡中的自己「我快樂嗎？」",
+            "romanization": "geoul sok naege \"Am I happy?\""
+          },
+          {
+            "time": 5.18,
+            "end": 8.06,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "표정에 쓰인 답은 \"No no\"",
+            "phonetic": "飄瓊欸 素因 搭本 \"No no\"",
+            "translation": "寫在表情上的答案是「不，不」",
+            "romanization": "pyojeonge sseuin dabeun \"No no\""
+          },
+          {
+            "time": 8.16,
+            "end": 10.38,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "Let's go back in, back in 돌아갈래",
+            "phonetic": "Let's go back in, back in 偷拉嘎雷",
+            "translation": "回到過去，我要回去",
+            "romanization": "Let's go back in, back in doragallae"
+          },
+          {
+            "time": 10.48,
+            "end": 12.91,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "익숙한 놀이터",
+            "phonetic": "一蘇看 諾里偷",
+            "translation": "熟悉的遊樂場",
+            "romanization": "iksukhan noriteo"
+          },
+          {
+            "time": 13.01,
+            "end": 15.72,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "창문 너머 보이면",
+            "phonetic": "昌門 諾摸 波一喵",
+            "translation": "從窗外望見時",
+            "romanization": "changmun neomeo boimyeon"
+          },
+          {
+            "time": 14.55,
+            "end": 15.65,
+            "type": "fan",
+            "lineId": "c000",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 15.82,
+            "end": 18.39,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "어쩐지 번져가는 웃음",
+            "phonetic": "歐啾基 波叫嘎嫩 屋森",
+            "translation": "不知不覺漾開的笑容",
+            "romanization": "eojjeonji beonjyeoganeun useum"
+          },
+          {
+            "time": 18.49,
+            "end": 21.08,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "낯설고 익숙한 이 기분",
+            "phonetic": "那搜勾 一蘇看 依 基本",
+            "translation": "這份陌生又熟悉的感覺",
+            "romanization": "natseolgo iksukhan i gibun"
+          },
+          {
+            "time": 21.18,
+            "end": 23.3,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "툭하면 넘어져",
+            "phonetic": "吐卡喵 諾摸啾",
+            "translation": "動不動就跌倒",
+            "romanization": "tukhamyeon neomeojyeo"
+          },
+          {
+            "time": 22.05,
+            "end": 23.2,
+            "type": "fan",
+            "lineId": "c001",
+            "ko": "조심해",
+            "phonetic": "邱心嘿",
+            "translation": "小心",
+            "romanization": "josimhae"
+          },
+          {
+            "time": 23.4,
+            "end": 26.39,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "매일 다치기 바빴던",
+            "phonetic": "梅一兒 打七基 帕巴東",
+            "translation": "每天都忙著受傷",
+            "romanization": "maeil dachigi bappatdeon"
+          },
+          {
+            "time": 26.49,
+            "end": 29.72,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "그때가 지금보다 왠지",
+            "phonetic": "可待嘎 基更波打 溫基",
+            "translation": "不知為何，那時比現在",
+            "romanization": "geuttaega jigeumboda waenji"
+          },
+          {
+            "time": 28.75,
+            "end": 29.65,
+            "type": "fan",
+            "lineId": "c002",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 29.82,
+            "end": 32.73,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "마음은 더 강했어",
+            "phonetic": "馬恩嫩 偷 康嘿搜",
+            "translation": "內心反而更加堅強",
+            "romanization": "maeumeun deo ganghaesseo"
+          },
+          {
+            "time": 31,
+            "end": 32.55,
+            "type": "fan",
+            "lineId": "c003",
+            "ko": "Hey! Hey!",
+            "phonetic": "Hey! Hey!",
+            "translation": "嘿！嘿！",
+            "romanization": "Hey! Hey!"
+          },
+          {
+            "time": 32.83,
+            "end": 35.38,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "엉망이 된 Situation",
+            "phonetic": "翁忙依 對 Situation",
+            "translation": "變得一團糟的處境",
+            "romanization": "eongmangi doen Situation"
+          },
+          {
+            "time": 35.48,
+            "end": 37.8,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "가슴이 답답한 기분",
+            "phonetic": "卡斯米 搭搭潘 基本",
+            "translation": "胸口鬱悶的感覺",
+            "romanization": "gaseumi dapdaphan gibun"
+          },
+          {
+            "time": 37.9,
+            "end": 41.56,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "어디든 훌쩍 떠나고 싶을 때",
+            "phonetic": "歐迪登 忽啾 偷那勾 西噴 待",
+            "translation": "想要隨意離開、去任何地方的時候",
+            "romanization": "eodideun huljjeok tteonago sipeul ttae"
+          },
+          {
+            "time": 40.2,
+            "end": 41.45,
+            "type": "fan",
+            "lineId": "c004",
+            "ko": "어디가",
+            "phonetic": "歐弟嘎",
+            "translation": "去哪裡",
+            "romanization": "eodiga"
+          },
+          {
+            "time": 41.66,
+            "end": 43.06,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "Do you remember?",
+            "phonetic": "Do you remember?",
+            "translation": "你還記得嗎？",
+            "romanization": "Do you remember?"
+          },
+          {
+            "time": 43.16,
+            "end": 45.74,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "내일 걱정 따윈 몰랐던",
+            "phonetic": "內一兒 勾瓊 搭溫 某拉凍",
+            "translation": "那時不懂得擔心明天",
+            "romanization": "naeil geokjeong ttawin mollatdeon",
+            "segments": [
+              {
+                "text": "내일 걱정 따윈 ",
+                "cheer": false
+              },
+              {
+                "text": "몰랐던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 45.84,
+            "end": 48.36,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "종일 온 동네를 뛰놀던",
+            "phonetic": "宗一兒 翁 東內冷 丟弄凍",
+            "translation": "整天跑遍整個街區玩耍",
+            "romanization": "jongil on dongnereul ttwinoldeon",
+            "segments": [
+              {
+                "text": "종일 온 동네를 ",
+                "cheer": false
+              },
+              {
+                "text": "뛰놀던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 48.46,
+            "end": 50.7,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "철이 없던 Childhood",
+            "phonetic": "秋里 歐東 Childhood",
+            "translation": "不懂事的童年",
+            "romanization": "cheori eopdeon Childhood"
+          },
+          {
+            "time": 49.25,
+            "end": 50.45,
+            "type": "fan",
+            "lineId": "c005",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 50.8,
+            "end": 53.74,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "Let's go back in, back in 그리워 가끔",
+            "phonetic": "Let's go back in, back in 可里我 卡更",
+            "translation": "偶爾會想念，回到那時",
+            "romanization": "Let's go back in, back in geuriwo gakkeum",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 그리워 가끔",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 53.84,
+            "end": 56.41,
+            "type": "singer",
+            "lineId": "l020",
+            "ko": "떠나 빌딩 숲의 밖으로",
+            "phonetic": "偷那 比兒丁 蘇配 爸葛肉",
+            "translation": "離開，到高樓森林之外",
+            "romanization": "tteona bilding supui bakkeuro",
+            "segments": [
+              {
+                "text": "떠나 빌딩 숲의 ",
+                "cheer": false
+              },
+              {
+                "text": "밖으로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 56.51,
+            "end": 59.09,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "그저 발이 닿는 그대로",
+            "phonetic": "可啾 帕里 當嫩 ㄎday肉",
+            "translation": "只管照著雙腳所到之處",
+            "romanization": "geujeo bari danneun geudaero",
+            "segments": [
+              {
+                "text": "그저 발이 닿는 ",
+                "cheer": false
+              },
+              {
+                "text": "그대로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 59.19,
+            "end": 61.4,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "느껴보는 자유",
+            "phonetic": "呢叫波嫩 加由",
+            "translation": "感受這份自由",
+            "romanization": "neukkyeoboneun jayu"
+          },
+          {
+            "time": 60.05,
+            "end": 61.3,
+            "type": "fan",
+            "lineId": "c006",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 61.5,
+            "end": 66.06,
+            "type": "singer",
+            "lineId": "l023",
+            "ko": "Let's go back in, back in, back in 돌아갈래",
+            "phonetic": "Let's go back in, back in, back in 偷拉嘎雷",
+            "translation": "一次次回到過去，我要回去",
+            "romanization": "Let's go back in, back in, back in doragallae",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 돌아갈래",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 66.16,
+            "end": 68.72,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 67.15,
+            "end": 68.5,
+            "type": "fan",
+            "lineId": "c007",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 68.82,
+            "end": 72.22,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 69.85,
+            "end": 71.25,
+            "type": "fan",
+            "lineId": "c008",
+            "ko": "같이가",
+            "phonetic": "卡起咖",
+            "translation": "一起走",
+            "romanization": "gachi ga"
+          },
+          {
+            "time": 72.32,
+            "end": 75.03,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "Go back in, back in, back in",
+            "phonetic": "Go back in, back in, back in",
+            "translation": "一次次回到過去",
+            "romanization": "Go back in, back in, back in"
+          },
+          {
+            "time": 75.13,
+            "end": 78.06,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "잠깐 고개를 들어",
+            "phonetic": "江干 勾給冷 特肉",
+            "translation": "暫時抬起頭來",
+            "romanization": "jamkkan gogaereul deureo",
+            "segments": [
+              {
+                "text": "잠깐 고개를 ",
+                "cheer": false
+              },
+              {
+                "text": "들어",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 78.16,
+            "end": 80.44,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "파란 하늘을 보면",
+            "phonetic": "帕藍 哈呢冷 PO ㄇㄧㄡˋ",
+            "translation": "望著蔚藍天空",
+            "romanization": "paran haneureul bomyeon",
+            "segments": [
+              {
+                "text": "파란 하늘을 ",
+                "cheer": false
+              },
+              {
+                "text": "보면",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 80.54,
+            "end": 82.72,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "잊고 있던 My view",
+            "phonetic": "一勾 一東 My view",
+            "translation": "曾被遺忘的視野",
+            "romanization": "itgo itdeon My view"
+          },
+          {
+            "time": 81.2,
+            "end": 82.55,
+            "type": "fan",
+            "lineId": "c009",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 82.82,
+            "end": 86.04,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "되찾은 듯한 기분",
+            "phonetic": "對擦曾 特坦 基本",
+            "translation": "彷彿重新找回的感覺",
+            "romanization": "doechajeun deuthan gibun"
+          },
+          {
+            "time": 83.7,
+            "end": 85.45,
+            "type": "fan",
+            "lineId": "c010",
+            "ko": "Hey! Hey!",
+            "phonetic": "Hey! Hey!",
+            "translation": "嘿！嘿！",
+            "romanization": "Hey! Hey!"
+          },
+          {
+            "time": 86.14,
+            "end": 88.75,
+            "type": "singer",
+            "lineId": "l031",
+            "ko": "꿈꾸는 게 당연했던",
+            "phonetic": "滾古嫩 給 當永內東",
+            "translation": "曾經做夢是理所當然的",
+            "romanization": "kkumkkuneun ge dangyeonhaetdeon"
+          },
+          {
+            "time": 88.85,
+            "end": 91.09,
+            "type": "singer",
+            "lineId": "l032",
+            "ko": "어느 날 나처럼 문득",
+            "phonetic": "歐嫩 那兒 拿秋龍 門得",
+            "translation": "某天像我一樣忽然",
+            "romanization": "eoneu nal nacheoreom mundeuk"
+          },
+          {
+            "time": 91.19,
+            "end": 94.92,
+            "type": "singer",
+            "lineId": "l033",
+            "ko": "원하는 대로 하고만 싶을 때",
+            "phonetic": "問哈嫩 待樓 哈勾滿 西噴 待",
+            "translation": "只想隨心所欲去做的時候",
+            "romanization": "wonhaneun daero hagoman sipeul ttae"
+          },
+          {
+            "time": 93.05,
+            "end": 94.65,
+            "type": "fan",
+            "lineId": "c011",
+            "ko": "다 같이",
+            "phonetic": "塔卡七",
+            "translation": "大家一起",
+            "romanization": "da gachi"
+          },
+          {
+            "time": 95.02,
+            "end": 96.4,
+            "type": "singer",
+            "lineId": "l034",
+            "ko": "Do you remember?",
+            "phonetic": "Do you remember?",
+            "translation": "你還記得嗎？",
+            "romanization": "Do you remember?"
+          },
+          {
+            "time": 96.5,
+            "end": 99.06,
+            "type": "singer",
+            "lineId": "l035",
+            "ko": "내일 걱정 따윈 몰랐던",
+            "phonetic": "內一兒 勾瓊 搭溫 某拉凍",
+            "translation": "那時不懂得擔心明天",
+            "romanization": "naeil geokjeong ttawin mollatdeon",
+            "segments": [
+              {
+                "text": "내일 걱정 따윈 ",
+                "cheer": false
+              },
+              {
+                "text": "몰랐던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 99.16,
+            "end": 101.71,
+            "type": "singer",
+            "lineId": "l036",
+            "ko": "종일 온 동네를 뛰놀던",
+            "phonetic": "宗一兒 翁 東內冷 丟弄凍",
+            "translation": "整天跑遍整個街區玩耍",
+            "romanization": "jongil on dongnereul ttwinoldeon",
+            "segments": [
+              {
+                "text": "종일 온 동네를 ",
+                "cheer": false
+              },
+              {
+                "text": "뛰놀던",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 101.81,
+            "end": 104.06,
+            "type": "singer",
+            "lineId": "l037",
+            "ko": "철이 없던 Childhood",
+            "phonetic": "秋里 歐東 Childhood",
+            "translation": "不懂事的童年",
+            "romanization": "cheori eopdeon Childhood"
+          },
+          {
+            "time": 102.65,
+            "end": 103.85,
+            "type": "fan",
+            "lineId": "c012",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 104.16,
+            "end": 107.12,
+            "type": "singer",
+            "lineId": "l038",
+            "ko": "Let's go back in, back in 그리워 가끔",
+            "phonetic": "Let's go back in, back in 可里我 卡更",
+            "translation": "偶爾會想念，回到那時",
+            "romanization": "Let's go back in, back in geuriwo gakkeum",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 그리워 가끔",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 107.22,
+            "end": 109.79,
+            "type": "singer",
+            "lineId": "l039",
+            "ko": "떠나 빌딩 숲의 밖으로",
+            "phonetic": "偷那 比兒丁 蘇配 爸葛肉",
+            "translation": "離開，到高樓森林之外",
+            "romanization": "tteona bilding supui bakkeuro",
+            "segments": [
+              {
+                "text": "떠나 빌딩 숲의 ",
+                "cheer": false
+              },
+              {
+                "text": "밖으로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 109.89,
+            "end": 112.41,
+            "type": "singer",
+            "lineId": "l040",
+            "ko": "그저 발이 닿는 그대로",
+            "phonetic": "可啾 帕里 當嫩 ㄎday肉",
+            "translation": "只管照著雙腳所到之處",
+            "romanization": "geujeo bari danneun geudaero",
+            "segments": [
+              {
+                "text": "그저 발이 닿는 ",
+                "cheer": false
+              },
+              {
+                "text": "그대로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 112.51,
+            "end": 114.74,
+            "type": "singer",
+            "lineId": "l041",
+            "ko": "느껴보는 자유",
+            "phonetic": "呢叫波嫩 加由",
+            "translation": "感受這份自由",
+            "romanization": "neukkyeoboneun jayu"
+          },
+          {
+            "time": 113.35,
+            "end": 114.55,
+            "type": "fan",
+            "lineId": "c013",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 114.84,
+            "end": 119.39,
+            "type": "singer",
+            "lineId": "l042",
+            "ko": "Let's go back in, back in, back in 돌아갈래",
+            "phonetic": "Let's go back in, back in, back in 偷拉嘎雷",
+            "translation": "一次次回到過去，我要回去",
+            "romanization": "Let's go back in, back in, back in doragallae",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 돌아갈래",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 119.49,
+            "end": 122.02,
+            "type": "singer",
+            "lineId": "l043",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 120.35,
+            "end": 121.75,
+            "type": "fan",
+            "lineId": "c014",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 122.12,
+            "end": 125.56,
+            "type": "singer",
+            "lineId": "l044",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 123.2,
+            "end": 124.75,
+            "type": "fan",
+            "lineId": "c015",
+            "ko": "같이 가",
+            "phonetic": "卡起咖",
+            "translation": "一起走",
+            "romanization": "gachi ga"
+          },
+          {
+            "time": 125.66,
+            "end": 127.74,
+            "type": "singer",
+            "lineId": "l045",
+            "ko": "Go back in, back in, back in",
+            "phonetic": "Go back in, back in, back in",
+            "translation": "一次次回到過去",
+            "romanization": "Go back in, back in, back in"
+          },
+          {
+            "time": 127.84,
+            "end": 133.08,
+            "type": "singer",
+            "lineId": "l046",
+            "ko": "어릴 적 그 때로",
+            "phonetic": "歐里兒 啾 可 待樓",
+            "translation": "回到年幼的那時候",
+            "romanization": "eoril jeok geu ttaero"
+          },
+          {
+            "time": 133.18,
+            "end": 140.39,
+            "type": "singer",
+            "lineId": "l047",
+            "ko": "돌아간 듯 I'm just wavy",
+            "phonetic": "偷拉干 特 I'm just wavy",
+            "translation": "彷彿已回到過去，我自在隨性",
+            "romanization": "doragan deut I'm just wavy"
+          },
+          {
+            "time": 140.49,
+            "end": 142.45,
+            "type": "singer",
+            "lineId": "l048",
+            "ko": "따분했던 Party",
+            "phonetic": "打本內東 Party",
+            "translation": "令人厭倦的派對",
+            "romanization": "ttabunhaetdeon Party"
+          },
+          {
+            "time": 141.35,
+            "end": 142.35,
+            "type": "fan",
+            "lineId": "c016",
+            "ko": "Party",
+            "phonetic": "Party",
+            "translation": "派對",
+            "romanization": "Party"
+          },
+          {
+            "time": 142.55,
+            "end": 145.1,
+            "type": "singer",
+            "lineId": "l049",
+            "ko": "거울 속 내게 \"Am I happy?\"",
+            "phonetic": "勾屋 搜 內給 \"Am I happy?\"",
+            "translation": "問鏡中的自己「我快樂嗎？」",
+            "romanization": "geoul sok naege \"Am I happy?\""
+          },
+          {
+            "time": 143.75,
+            "end": 144.85,
+            "type": "fan",
+            "lineId": "c017",
+            "ko": "Happy",
+            "phonetic": "Happy",
+            "translation": "快樂",
+            "romanization": "Happy"
+          },
+          {
+            "time": 145.2,
+            "end": 148.06,
+            "type": "singer",
+            "lineId": "l050",
+            "ko": "표정에 쓰인 답은 \"No no\"",
+            "phonetic": "飄瓊欸 素因 搭本 \"No no\"",
+            "translation": "寫在表情上的答案是「不，不」",
+            "romanization": "pyojeonge sseuin dabeun \"No no\""
+          },
+          {
+            "time": 146.35,
+            "end": 147.75,
+            "type": "fan",
+            "lineId": "c018",
+            "ko": "No no",
+            "phonetic": "No no",
+            "translation": "不，不",
+            "romanization": "No no"
+          },
+          {
+            "time": 148.16,
+            "end": 151.08,
+            "type": "singer",
+            "lineId": "l051",
+            "ko": "Let's go back in, back in 그리운 My youth",
+            "phonetic": "Let's go back in, back in 可里溫 My youth",
+            "translation": "回到令人懷念的青春",
+            "romanization": "Let's go back in, back in geuriun My youth",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 그리운 My youth",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 151.18,
+            "end": 153.74,
+            "type": "singer",
+            "lineId": "l052",
+            "ko": "희미해진 기억 되돌려",
+            "phonetic": "西米嘿進 基歐 退偷肉",
+            "translation": "倒轉逐漸模糊的記憶",
+            "romanization": "huimihaejin gieok doedollyeo",
+            "segments": [
+              {
+                "text": "희미해진 기억 ",
+                "cheer": false
+              },
+              {
+                "text": "되돌려",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 153.84,
+            "end": 156.39,
+            "type": "singer",
+            "lineId": "l053",
+            "ko": "덧씌우듯 채워 오늘로",
+            "phonetic": "偷西屋特 切我 歐呢肉",
+            "translation": "像覆寫一般，以今天填滿",
+            "romanization": "deotssui deut chaewo oneullo",
+            "segments": [
+              {
+                "text": "덧씌우듯 채워 ",
+                "cheer": false
+              },
+              {
+                "text": "오늘로",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 156.49,
+            "end": 158.74,
+            "type": "singer",
+            "lineId": "l054",
+            "ko": "즐겨보는 자유",
+            "phonetic": "啾兒叫波嫩 加由",
+            "translation": "享受這份自由",
+            "romanization": "jeulgyeoboneun jayu"
+          },
+          {
+            "time": 157.3,
+            "end": 158.55,
+            "type": "fan",
+            "lineId": "c019",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!"
+          },
+          {
+            "time": 158.84,
+            "end": 163.36,
+            "type": "singer",
+            "lineId": "l055",
+            "ko": "Let's go back in, back in, back in 놀아볼래",
+            "phonetic": "Let's go back in, back in, back in 諾拉波雷",
+            "translation": "一次次回到過去，去玩吧",
+            "romanization": "Let's go back in, back in, back in norabollae",
+            "segments": [
+              {
+                "text": "Let's go ",
+                "cheer": false
+              },
+              {
+                "text": "back in, back in, back in",
+                "cheer": true
+              },
+              {
+                "text": " 놀아볼래",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 163.46,
+            "end": 166.03,
+            "type": "singer",
+            "lineId": "l056",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 164.35,
+            "end": 165.75,
+            "type": "fan",
+            "lineId": "c020",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 166.13,
+            "end": 169.56,
+            "type": "singer",
+            "lineId": "l057",
+            "ko": "Just going back",
+            "phonetic": "Just going back",
+            "translation": "就這樣回去",
+            "romanization": "Just going back"
+          },
+          {
+            "time": 167.1,
+            "end": 169.2,
+            "type": "fan",
+            "lineId": "c021",
+            "ko": "尖叫聲！！",
+            "phonetic": "尖叫聲！！",
+            "translation": "尖叫聲！",
+            "romanization": "hamseong"
+          },
+          {
+            "time": 169.66,
+            "end": 172.2,
+            "type": "singer",
+            "lineId": "l058",
+            "ko": "Go back in, back in, back in",
+            "phonetic": "Go back in, back in, back in",
+            "translation": "一次次回到過去",
+            "romanization": "Go back in, back in, back in"
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "tutorial",
+    "lines": [
+      {
+        "time": 10,
+        "end": 11.92,
+        "type": "singer",
+        "lineId": "l000",
+        "ko": "따분했던 Party",
+        "phonetic": "打本內東 Party",
+        "translation": "令人厭倦的派對",
+        "romanization": "ttabunhaetdeon Party"
+      },
+      {
+        "time": 12.02,
+        "end": 14.54,
+        "type": "singer",
+        "lineId": "l001",
+        "ko": "거울 속 내게 \"Am I happy?\"",
+        "phonetic": "勾屋 搜 內給 \"Am I happy?\"",
+        "translation": "問鏡中的自己「我快樂嗎？」",
+        "romanization": "geoul sok naege \"Am I happy?\""
+      },
+      {
+        "time": 14.64,
+        "end": 17.52,
+        "type": "singer",
+        "lineId": "l002",
+        "ko": "표정에 쓰인 답은 \"No no\"",
+        "phonetic": "飄瓊欸 素因 搭本 \"No no\"",
+        "translation": "寫在表情上的答案是「不，不」",
+        "romanization": "pyojeonge sseuin dabeun \"No no\""
+      },
+      {
+        "time": 17.62,
+        "end": 19.84,
+        "type": "singer",
+        "lineId": "l003",
+        "ko": "Let's go back in, back in 돌아갈래",
+        "phonetic": "Let's go back in, back in 偷拉嘎雷",
+        "translation": "回到過去，我要回去",
+        "romanization": "Let's go back in, back in doragallae"
+      },
+      {
+        "time": 19.94,
+        "end": 22.37,
+        "type": "singer",
+        "lineId": "l004",
+        "ko": "익숙한 놀이터",
+        "phonetic": "一蘇看 諾里偷",
+        "translation": "熟悉的遊樂場",
+        "romanization": "iksukhan noriteo"
+      },
+      {
+        "time": 22.47,
+        "end": 25.18,
+        "type": "singer",
+        "lineId": "l005",
+        "ko": "창문 너머 보이면",
+        "phonetic": "昌門 諾摸 波一喵",
+        "translation": "從窗外望見時",
+        "romanization": "changmun neomeo boimyeon"
+      },
+      {
+        "time": 24.01,
+        "end": 25.11,
+        "type": "fan",
+        "lineId": "c000",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 25.28,
+        "end": 27.85,
+        "type": "singer",
+        "lineId": "l006",
+        "ko": "어쩐지 번져가는 웃음",
+        "phonetic": "歐啾基 波叫嘎嫩 屋森",
+        "translation": "不知不覺漾開的笑容",
+        "romanization": "eojjeonji beonjyeoganeun useum"
+      },
+      {
+        "time": 27.95,
+        "end": 30.54,
+        "type": "singer",
+        "lineId": "l007",
+        "ko": "낯설고 익숙한 이 기분",
+        "phonetic": "那搜勾 一蘇看 依 基本",
+        "translation": "這份陌生又熟悉的感覺",
+        "romanization": "natseolgo iksukhan i gibun"
+      },
+      {
+        "time": 30.64,
+        "end": 32.76,
+        "type": "singer",
+        "lineId": "l008",
+        "ko": "툭하면 넘어져",
+        "phonetic": "吐卡喵 諾摸啾",
+        "translation": "動不動就跌倒",
+        "romanization": "tukhamyeon neomeojyeo"
+      },
+      {
+        "time": 31.51,
+        "end": 32.66,
+        "type": "fan",
+        "lineId": "c001",
+        "ko": "조심해",
+        "phonetic": "邱心嘿",
+        "translation": "小心",
+        "romanization": "josimhae"
+      },
+      {
+        "time": 32.86,
+        "end": 35.85,
+        "type": "singer",
+        "lineId": "l009",
+        "ko": "매일 다치기 바빴던",
+        "phonetic": "梅一兒 打七基 帕巴東",
+        "translation": "每天都忙著受傷",
+        "romanization": "maeil dachigi bappatdeon"
+      },
+      {
+        "time": 35.95,
+        "end": 39.18,
+        "type": "singer",
+        "lineId": "l010",
+        "ko": "그때가 지금보다 왠지",
+        "phonetic": "可待嘎 基更波打 溫基",
+        "translation": "不知為何，那時比現在",
+        "romanization": "geuttaega jigeumboda waenji"
+      },
+      {
+        "time": 38.21,
+        "end": 39.11,
+        "type": "fan",
+        "lineId": "c002",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!"
+      },
+      {
+        "time": 39.28,
+        "end": 42.19,
+        "type": "singer",
+        "lineId": "l011",
+        "ko": "마음은 더 강했어",
+        "phonetic": "馬恩嫩 偷 康嘿搜",
+        "translation": "內心反而更加堅強",
+        "romanization": "maeumeun deo ganghaesseo"
+      },
+      {
+        "time": 40.46,
+        "end": 42.01,
+        "type": "fan",
+        "lineId": "c003",
+        "ko": "Hey! Hey!",
+        "phonetic": "Hey! Hey!",
+        "translation": "嘿！嘿！",
+        "romanization": "Hey! Hey!"
+      },
+      {
+        "time": 42.29,
+        "end": 44.84,
+        "type": "singer",
+        "lineId": "l012",
+        "ko": "엉망이 된 Situation",
+        "phonetic": "翁忙依 對 Situation",
+        "translation": "變得一團糟的處境",
+        "romanization": "eongmangi doen Situation"
+      },
+      {
+        "time": 44.94,
+        "end": 47.26,
+        "type": "singer",
+        "lineId": "l013",
+        "ko": "가슴이 답답한 기분",
+        "phonetic": "卡斯米 搭搭潘 基本",
+        "translation": "胸口鬱悶的感覺",
+        "romanization": "gaseumi dapdaphan gibun"
+      },
+      {
+        "time": 47.36,
+        "end": 51.02,
+        "type": "singer",
+        "lineId": "l014",
+        "ko": "어디든 훌쩍 떠나고 싶을 때",
+        "phonetic": "歐迪登 忽啾 偷那勾 西噴 待",
+        "translation": "想要隨意離開、去任何地方的時候",
+        "romanization": "eodideun huljjeok tteonago sipeul ttae"
+      },
+      {
+        "time": 49.66,
+        "end": 50.91,
+        "type": "fan",
+        "lineId": "c004",
+        "ko": "어디가",
+        "phonetic": "歐弟嘎",
+        "translation": "去哪裡",
+        "romanization": "eodiga"
+      },
+      {
+        "time": 51.12,
+        "end": 52.52,
+        "type": "singer",
+        "lineId": "l015",
+        "ko": "Do you remember?",
+        "phonetic": "Do you remember?",
+        "translation": "你還記得嗎？",
+        "romanization": "Do you remember?"
+      },
+      {
+        "time": 52.62,
+        "end": 55.2,
+        "type": "singer",
+        "lineId": "l016",
+        "ko": "내일 걱정 따윈 몰랐던",
+        "phonetic": "內一兒 勾瓊 搭溫 某拉凍",
+        "translation": "那時不懂得擔心明天",
+        "romanization": "naeil geokjeong ttawin mollatdeon",
+        "segments": [
+          {
+            "text": "내일 걱정 따윈 ",
+            "cheer": false
+          },
+          {
+            "text": "몰랐던",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 55.3,
+        "end": 57.82,
+        "type": "singer",
+        "lineId": "l017",
+        "ko": "종일 온 동네를 뛰놀던",
+        "phonetic": "宗一兒 翁 東內冷 丟弄凍",
+        "translation": "整天跑遍整個街區玩耍",
+        "romanization": "jongil on dongnereul ttwinoldeon",
+        "segments": [
+          {
+            "text": "종일 온 동네를 ",
+            "cheer": false
+          },
+          {
+            "text": "뛰놀던",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 57.92,
+        "end": 60.16,
+        "type": "singer",
+        "lineId": "l018",
+        "ko": "철이 없던 Childhood",
+        "phonetic": "秋里 歐東 Childhood",
+        "translation": "不懂事的童年",
+        "romanization": "cheori eopdeon Childhood"
+      },
+      {
+        "time": 58.71,
+        "end": 59.91,
+        "type": "fan",
+        "lineId": "c005",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!"
+      },
+      {
+        "time": 60.26,
+        "end": 63.2,
+        "type": "singer",
+        "lineId": "l019",
+        "ko": "Let's go back in, back in 그리워 가끔",
+        "phonetic": "Let's go back in, back in 可里我 卡更",
+        "translation": "偶爾會想念，回到那時",
+        "romanization": "Let's go back in, back in geuriwo gakkeum",
+        "segments": [
+          {
+            "text": "Let's go ",
+            "cheer": false
+          },
+          {
+            "text": "back in, back in",
+            "cheer": true
+          },
+          {
+            "text": " 그리워 가끔",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 63.3,
+        "end": 65.87,
+        "type": "singer",
+        "lineId": "l020",
+        "ko": "떠나 빌딩 숲의 밖으로",
+        "phonetic": "偷那 比兒丁 蘇配 爸葛肉",
+        "translation": "離開，到高樓森林之外",
+        "romanization": "tteona bilding supui bakkeuro",
+        "segments": [
+          {
+            "text": "떠나 빌딩 숲의 ",
+            "cheer": false
+          },
+          {
+            "text": "밖으로",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 65.97,
+        "end": 68.55,
+        "type": "singer",
+        "lineId": "l021",
+        "ko": "그저 발이 닿는 그대로",
+        "phonetic": "可啾 帕里 當嫩 ㄎday肉",
+        "translation": "只管照著雙腳所到之處",
+        "romanization": "geujeo bari danneun geudaero",
+        "segments": [
+          {
+            "text": "그저 발이 닿는 ",
+            "cheer": false
+          },
+          {
+            "text": "그대로",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 68.65,
+        "end": 70.86,
+        "type": "singer",
+        "lineId": "l022",
+        "ko": "느껴보는 자유",
+        "phonetic": "呢叫波嫩 加由",
+        "translation": "感受這份自由",
+        "romanization": "neukkyeoboneun jayu"
+      },
+      {
+        "time": 69.51,
+        "end": 70.76,
+        "type": "fan",
+        "lineId": "c006",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!"
+      },
+      {
+        "time": 70.96,
+        "end": 75.52,
+        "type": "singer",
+        "lineId": "l023",
+        "ko": "Let's go back in, back in, back in 돌아갈래",
+        "phonetic": "Let's go back in, back in, back in 偷拉嘎雷",
+        "translation": "一次次回到過去，我要回去",
+        "romanization": "Let's go back in, back in, back in doragallae",
+        "segments": [
+          {
+            "text": "Let's go ",
+            "cheer": false
+          },
+          {
+            "text": "back in, back in, back in",
+            "cheer": true
+          },
+          {
+            "text": " 돌아갈래",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 75.62,
+        "end": 78.18,
+        "type": "singer",
+        "lineId": "l024",
+        "ko": "Just going back",
+        "phonetic": "Just going back",
+        "translation": "就這樣回去",
+        "romanization": "Just going back"
+      },
+      {
+        "time": 76.61,
+        "end": 77.96,
+        "type": "fan",
+        "lineId": "c007",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 78.28,
+        "end": 81.68,
+        "type": "singer",
+        "lineId": "l025",
+        "ko": "Just going back",
+        "phonetic": "Just going back",
+        "translation": "就這樣回去",
+        "romanization": "Just going back"
+      },
+      {
+        "time": 79.31,
+        "end": 80.71,
+        "type": "fan",
+        "lineId": "c008",
+        "ko": "같이가",
+        "phonetic": "卡起咖",
+        "translation": "一起走",
+        "romanization": "gachi ga"
+      },
+      {
+        "time": 81.78,
+        "end": 84.49,
+        "type": "singer",
+        "lineId": "l026",
+        "ko": "Go back in, back in, back in",
+        "phonetic": "Go back in, back in, back in",
+        "translation": "一次次回到過去",
+        "romanization": "Go back in, back in, back in"
+      },
+      {
+        "time": 84.59,
+        "end": 87.52,
+        "type": "singer",
+        "lineId": "l027",
+        "ko": "잠깐 고개를 들어",
+        "phonetic": "江干 勾給冷 特肉",
+        "translation": "暫時抬起頭來",
+        "romanization": "jamkkan gogaereul deureo",
+        "segments": [
+          {
+            "text": "잠깐 고개를 ",
+            "cheer": false
+          },
+          {
+            "text": "들어",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 87.62,
+        "end": 89.9,
+        "type": "singer",
+        "lineId": "l028",
+        "ko": "파란 하늘을 보면",
+        "phonetic": "帕藍 哈呢冷 PO ㄇㄧㄡˋ",
+        "translation": "望著蔚藍天空",
+        "romanization": "paran haneureul bomyeon",
+        "segments": [
+          {
+            "text": "파란 하늘을 ",
+            "cheer": false
+          },
+          {
+            "text": "보면",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 90,
+        "end": 92.18,
+        "type": "singer",
+        "lineId": "l029",
+        "ko": "잊고 있던 My view",
+        "phonetic": "一勾 一東 My view",
+        "translation": "曾被遺忘的視野",
+        "romanization": "itgo itdeon My view"
+      },
+      {
+        "time": 90.66,
+        "end": 92.01,
+        "type": "fan",
+        "lineId": "c009",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!"
+      },
+      {
+        "time": 92.28,
+        "end": 95.5,
+        "type": "singer",
+        "lineId": "l030",
+        "ko": "되찾은 듯한 기분",
+        "phonetic": "對擦曾 特坦 基本",
+        "translation": "彷彿重新找回的感覺",
+        "romanization": "doechajeun deuthan gibun"
+      },
+      {
+        "time": 93.16,
+        "end": 94.91,
+        "type": "fan",
+        "lineId": "c010",
+        "ko": "Hey! Hey!",
+        "phonetic": "Hey! Hey!",
+        "translation": "嘿！嘿！",
+        "romanization": "Hey! Hey!"
+      },
+      {
+        "time": 95.6,
+        "end": 98.21,
+        "type": "singer",
+        "lineId": "l031",
+        "ko": "꿈꾸는 게 당연했던",
+        "phonetic": "滾古嫩 給 當永內東",
+        "translation": "曾經做夢是理所當然的",
+        "romanization": "kkumkkuneun ge dangyeonhaetdeon"
+      },
+      {
+        "time": 98.31,
+        "end": 100.55,
+        "type": "singer",
+        "lineId": "l032",
+        "ko": "어느 날 나처럼 문득",
+        "phonetic": "歐嫩 那兒 拿秋龍 門得",
+        "translation": "某天像我一樣忽然",
+        "romanization": "eoneu nal nacheoreom mundeuk"
+      },
+      {
+        "time": 100.65,
+        "end": 104.38,
+        "type": "singer",
+        "lineId": "l033",
+        "ko": "원하는 대로 하고만 싶을 때",
+        "phonetic": "問哈嫩 待樓 哈勾滿 西噴 待",
+        "translation": "只想隨心所欲去做的時候",
+        "romanization": "wonhaneun daero hagoman sipeul ttae"
+      },
+      {
+        "time": 102.51,
+        "end": 104.11,
+        "type": "fan",
+        "lineId": "c011",
+        "ko": "다 같이",
+        "phonetic": "塔卡七",
+        "translation": "大家一起",
+        "romanization": "da gachi"
+      },
+      {
+        "time": 104.48,
+        "end": 105.86,
+        "type": "singer",
+        "lineId": "l034",
+        "ko": "Do you remember?",
+        "phonetic": "Do you remember?",
+        "translation": "你還記得嗎？",
+        "romanization": "Do you remember?"
+      },
+      {
+        "time": 105.96,
+        "end": 108.52,
+        "type": "singer",
+        "lineId": "l035",
+        "ko": "내일 걱정 따윈 몰랐던",
+        "phonetic": "內一兒 勾瓊 搭溫 某拉凍",
+        "translation": "那時不懂得擔心明天",
+        "romanization": "naeil geokjeong ttawin mollatdeon",
+        "segments": [
+          {
+            "text": "내일 걱정 따윈 ",
+            "cheer": false
+          },
+          {
+            "text": "몰랐던",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 108.62,
+        "end": 111.17,
+        "type": "singer",
+        "lineId": "l036",
+        "ko": "종일 온 동네를 뛰놀던",
+        "phonetic": "宗一兒 翁 東內冷 丟弄凍",
+        "translation": "整天跑遍整個街區玩耍",
+        "romanization": "jongil on dongnereul ttwinoldeon",
+        "segments": [
+          {
+            "text": "종일 온 동네를 ",
+            "cheer": false
+          },
+          {
+            "text": "뛰놀던",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 111.27,
+        "end": 113.52,
+        "type": "singer",
+        "lineId": "l037",
+        "ko": "철이 없던 Childhood",
+        "phonetic": "秋里 歐東 Childhood",
+        "translation": "不懂事的童年",
+        "romanization": "cheori eopdeon Childhood"
+      },
+      {
+        "time": 112.11,
+        "end": 113.31,
+        "type": "fan",
+        "lineId": "c012",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!"
+      },
+      {
+        "time": 113.62,
+        "end": 116.58,
+        "type": "singer",
+        "lineId": "l038",
+        "ko": "Let's go back in, back in 그리워 가끔",
+        "phonetic": "Let's go back in, back in 可里我 卡更",
+        "translation": "偶爾會想念，回到那時",
+        "romanization": "Let's go back in, back in geuriwo gakkeum",
+        "segments": [
+          {
+            "text": "Let's go ",
+            "cheer": false
+          },
+          {
+            "text": "back in, back in",
+            "cheer": true
+          },
+          {
+            "text": " 그리워 가끔",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 116.68,
+        "end": 119.25,
+        "type": "singer",
+        "lineId": "l039",
+        "ko": "떠나 빌딩 숲의 밖으로",
+        "phonetic": "偷那 比兒丁 蘇配 爸葛肉",
+        "translation": "離開，到高樓森林之外",
+        "romanization": "tteona bilding supui bakkeuro",
+        "segments": [
+          {
+            "text": "떠나 빌딩 숲의 ",
+            "cheer": false
+          },
+          {
+            "text": "밖으로",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 119.35,
+        "end": 121.87,
+        "type": "singer",
+        "lineId": "l040",
+        "ko": "그저 발이 닿는 그대로",
+        "phonetic": "可啾 帕里 當嫩 ㄎday肉",
+        "translation": "只管照著雙腳所到之處",
+        "romanization": "geujeo bari danneun geudaero",
+        "segments": [
+          {
+            "text": "그저 발이 닿는 ",
+            "cheer": false
+          },
+          {
+            "text": "그대로",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 121.97,
+        "end": 124.2,
+        "type": "singer",
+        "lineId": "l041",
+        "ko": "느껴보는 자유",
+        "phonetic": "呢叫波嫩 加由",
+        "translation": "感受這份自由",
+        "romanization": "neukkyeoboneun jayu"
+      },
+      {
+        "time": 122.81,
+        "end": 124.01,
+        "type": "fan",
+        "lineId": "c013",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!"
+      },
+      {
+        "time": 124.3,
+        "end": 128.85,
+        "type": "singer",
+        "lineId": "l042",
+        "ko": "Let's go back in, back in, back in 돌아갈래",
+        "phonetic": "Let's go back in, back in, back in 偷拉嘎雷",
+        "translation": "一次次回到過去，我要回去",
+        "romanization": "Let's go back in, back in, back in doragallae",
+        "segments": [
+          {
+            "text": "Let's go ",
+            "cheer": false
+          },
+          {
+            "text": "back in, back in, back in",
+            "cheer": true
+          },
+          {
+            "text": " 돌아갈래",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 128.95,
+        "end": 131.48,
+        "type": "singer",
+        "lineId": "l043",
+        "ko": "Just going back",
+        "phonetic": "Just going back",
+        "translation": "就這樣回去",
+        "romanization": "Just going back"
+      },
+      {
+        "time": 129.81,
+        "end": 131.21,
+        "type": "fan",
+        "lineId": "c014",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 131.58,
+        "end": 135.02,
+        "type": "singer",
+        "lineId": "l044",
+        "ko": "Just going back",
+        "phonetic": "Just going back",
+        "translation": "就這樣回去",
+        "romanization": "Just going back"
+      },
+      {
+        "time": 132.66,
+        "end": 134.21,
+        "type": "fan",
+        "lineId": "c015",
+        "ko": "같이 가",
+        "phonetic": "卡起咖",
+        "translation": "一起走",
+        "romanization": "gachi ga"
+      },
+      {
+        "time": 135.12,
+        "end": 137.2,
+        "type": "singer",
+        "lineId": "l045",
+        "ko": "Go back in, back in, back in",
+        "phonetic": "Go back in, back in, back in",
+        "translation": "一次次回到過去",
+        "romanization": "Go back in, back in, back in"
+      },
+      {
+        "time": 137.3,
+        "end": 142.54,
+        "type": "singer",
+        "lineId": "l046",
+        "ko": "어릴 적 그 때로",
+        "phonetic": "歐里兒 啾 可 待樓",
+        "translation": "回到年幼的那時候",
+        "romanization": "eoril jeok geu ttaero"
+      },
+      {
+        "time": 142.64,
+        "end": 149.85,
+        "type": "singer",
+        "lineId": "l047",
+        "ko": "돌아간 듯 I'm just wavy",
+        "phonetic": "偷拉干 特 I'm just wavy",
+        "translation": "彷彿已回到過去，我自在隨性",
+        "romanization": "doragan deut I'm just wavy"
+      },
+      {
+        "time": 149.95,
+        "end": 151.91,
+        "type": "singer",
+        "lineId": "l048",
+        "ko": "따분했던 Party",
+        "phonetic": "打本內東 Party",
+        "translation": "令人厭倦的派對",
+        "romanization": "ttabunhaetdeon Party"
+      },
+      {
+        "time": 150.81,
+        "end": 151.81,
+        "type": "fan",
+        "lineId": "c016",
+        "ko": "Party",
+        "phonetic": "Party",
+        "translation": "派對",
+        "romanization": "Party"
+      },
+      {
+        "time": 152.01,
+        "end": 154.56,
+        "type": "singer",
+        "lineId": "l049",
+        "ko": "거울 속 내게 \"Am I happy?\"",
+        "phonetic": "勾屋 搜 內給 \"Am I happy?\"",
+        "translation": "問鏡中的自己「我快樂嗎？」",
+        "romanization": "geoul sok naege \"Am I happy?\""
+      },
+      {
+        "time": 153.21,
+        "end": 154.31,
+        "type": "fan",
+        "lineId": "c017",
+        "ko": "Happy",
+        "phonetic": "Happy",
+        "translation": "快樂",
+        "romanization": "Happy"
+      },
+      {
+        "time": 154.66,
+        "end": 157.52,
+        "type": "singer",
+        "lineId": "l050",
+        "ko": "표정에 쓰인 답은 \"No no\"",
+        "phonetic": "飄瓊欸 素因 搭本 \"No no\"",
+        "translation": "寫在表情上的答案是「不，不」",
+        "romanization": "pyojeonge sseuin dabeun \"No no\""
+      },
+      {
+        "time": 155.81,
+        "end": 157.21,
+        "type": "fan",
+        "lineId": "c018",
+        "ko": "No no",
+        "phonetic": "No no",
+        "translation": "不，不",
+        "romanization": "No no"
+      },
+      {
+        "time": 157.62,
+        "end": 160.54,
+        "type": "singer",
+        "lineId": "l051",
+        "ko": "Let's go back in, back in 그리운 My youth",
+        "phonetic": "Let's go back in, back in 可里溫 My youth",
+        "translation": "回到令人懷念的青春",
+        "romanization": "Let's go back in, back in geuriun My youth",
+        "segments": [
+          {
+            "text": "Let's go ",
+            "cheer": false
+          },
+          {
+            "text": "back in, back in",
+            "cheer": true
+          },
+          {
+            "text": " 그리운 My youth",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 160.64,
+        "end": 163.2,
+        "type": "singer",
+        "lineId": "l052",
+        "ko": "희미해진 기억 되돌려",
+        "phonetic": "西米嘿進 基歐 退偷肉",
+        "translation": "倒轉逐漸模糊的記憶",
+        "romanization": "huimihaejin gieok doedollyeo",
+        "segments": [
+          {
+            "text": "희미해진 기억 ",
+            "cheer": false
+          },
+          {
+            "text": "되돌려",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 163.3,
+        "end": 165.85,
+        "type": "singer",
+        "lineId": "l053",
+        "ko": "덧씌우듯 채워 오늘로",
+        "phonetic": "偷西屋特 切我 歐呢肉",
+        "translation": "像覆寫一般，以今天填滿",
+        "romanization": "deotssui deut chaewo oneullo",
+        "segments": [
+          {
+            "text": "덧씌우듯 채워 ",
+            "cheer": false
+          },
+          {
+            "text": "오늘로",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 165.95,
+        "end": 168.2,
+        "type": "singer",
+        "lineId": "l054",
+        "ko": "즐겨보는 자유",
+        "phonetic": "啾兒叫波嫩 加由",
+        "translation": "享受這份自由",
+        "romanization": "jeulgyeoboneun jayu"
+      },
+      {
+        "time": 166.76,
+        "end": 168.01,
+        "type": "fan",
+        "lineId": "c019",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!"
+      },
+      {
+        "time": 168.3,
+        "end": 172.82,
+        "type": "singer",
+        "lineId": "l055",
+        "ko": "Let's go back in, back in, back in 놀아볼래",
+        "phonetic": "Let's go back in, back in, back in 諾拉波雷",
+        "translation": "一次次回到過去，去玩吧",
+        "romanization": "Let's go back in, back in, back in norabollae",
+        "segments": [
+          {
+            "text": "Let's go ",
+            "cheer": false
+          },
+          {
+            "text": "back in, back in, back in",
+            "cheer": true
+          },
+          {
+            "text": " 놀아볼래",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 172.92,
+        "end": 175.49,
+        "type": "singer",
+        "lineId": "l056",
+        "ko": "Just going back",
+        "phonetic": "Just going back",
+        "translation": "就這樣回去",
+        "romanization": "Just going back"
+      },
+      {
+        "time": 173.81,
+        "end": 175.21,
+        "type": "fan",
+        "lineId": "c020",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 175.59,
+        "end": 179.02,
+        "type": "singer",
+        "lineId": "l057",
+        "ko": "Just going back",
+        "phonetic": "Just going back",
+        "translation": "就這樣回去",
+        "romanization": "Just going back"
+      },
+      {
+        "time": 176.56,
+        "end": 178.66,
+        "type": "fan",
+        "lineId": "c021",
+        "ko": "尖叫聲！！",
+        "phonetic": "尖叫聲！！",
+        "translation": "尖叫聲！",
+        "romanization": "hamseong"
+      },
+      {
+        "time": 179.12,
+        "end": 181.66,
+        "type": "singer",
+        "lineId": "l058",
+        "ko": "Go back in, back in, back in",
+        "phonetic": "Go back in, back in, back in",
+        "translation": "一次次回到過去",
+        "romanization": "Go back in, back in, back in"
+      }
+    ]
   },
   {
     "id": "concert-14-somebody",
