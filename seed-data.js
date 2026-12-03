@@ -1190,15 +1190,15 @@ window.CHEER_SEED=[
     "sources": [
       {
         "id": "tutorial",
-        "name": "Dayoff supporters 應援法教學",
+        "name": "Doh it ! 台灣應援團隊應援教學",
         "kind": "tutorial",
-        "youtube": "O0vd6r5hIxw",
-        "sourceUrl": "https://www.youtube.com/watch?v=O0vd6r5hIxw&t=372s",
+        "youtube": "Zihzn02ySCM",
+        "sourceUrl": "https://www.youtube.com/watch?v=Zihzn02ySCM&list=PLsvluZSUl1Hy7CGODM0XOKEhoaF_2TT9a",
         "offset": 0,
         "lines": [
           {
-            "time": 375.97,
-            "end": 377.55,
+            "time": 11,
+            "end": 12.58,
             "type": "singer",
             "lineId": "l000",
             "ko": "밝은 빛은 별 뿐인",
@@ -1207,8 +1207,8 @@ window.CHEER_SEED=[
             "romanization": "balgeun bicheun byeol ppunin"
           },
           {
-            "time": 377.55,
-            "end": 380.76,
+            "time": 12.58,
+            "end": 15.79,
             "type": "singer",
             "lineId": "l001",
             "ko": "고요한 오늘 밤",
@@ -1217,8 +1217,8 @@ window.CHEER_SEED=[
             "romanization": "goyohan oneul bam"
           },
           {
-            "time": 378.96,
-            "end": 380.26,
+            "time": 13.99,
+            "end": 15.29,
             "type": "fan",
             "lineId": "c000",
             "anchorLineId": "l001",
@@ -1228,8 +1228,8 @@ window.CHEER_SEED=[
             "romanization": "oneul bam"
           },
           {
-            "time": 380.76,
-            "end": 385.04,
+            "time": 15.79,
+            "end": 20.07,
             "type": "singer",
             "lineId": "l002",
             "ko": "잔잔한 풀벌레 소린 멋진 노랫말",
@@ -1238,8 +1238,8 @@ window.CHEER_SEED=[
             "romanization": "janjanhan pulbeolle sorin meotjin noraetmal"
           },
           {
-            "time": 383.53,
-            "end": 384.67,
+            "time": 18.56,
+            "end": 19.7,
             "type": "fan",
             "lineId": "c001",
             "anchorLineId": "l002",
@@ -1249,8 +1249,8 @@ window.CHEER_SEED=[
             "romanization": "noraetmal"
           },
           {
-            "time": 385.04,
-            "end": 386.61,
+            "time": 20.07,
+            "end": 21.64,
             "type": "singer",
             "lineId": "l003",
             "ko": "내 어깨 위로 살짝 기대진",
@@ -1259,8 +1259,8 @@ window.CHEER_SEED=[
             "romanization": "nae eokkae wiro saljjak gidaejin"
           },
           {
-            "time": 386.61,
-            "end": 389.32,
+            "time": 21.64,
+            "end": 24.35,
             "type": "singer",
             "lineId": "l004",
             "ko": "너의 온긴 맘을 괜히 들뜨게 해",
@@ -1269,8 +1269,8 @@ window.CHEER_SEED=[
             "romanization": "neoui ongin mameul gwaenhi deultteuge hae"
           },
           {
-            "time": 389.32,
-            "end": 394.24,
+            "time": 24.35,
+            "end": 29.27,
             "type": "singer",
             "lineId": "l005",
             "ko": "설렘 끝에 번지는 기대감",
@@ -1279,8 +1279,8 @@ window.CHEER_SEED=[
             "romanization": "seollem kkeute beonjineun gidaegam"
           },
           {
-            "time": 394.24,
-            "end": 398.8,
+            "time": 29.27,
+            "end": 33.83,
             "type": "singer",
             "lineId": "l006",
             "ko": "소원 빌래 별 떨어진다",
@@ -1289,8 +1289,8 @@ window.CHEER_SEED=[
             "romanization": "sowon billae byeol tteoreojinda"
           },
           {
-            "time": 397.03,
-            "end": 398.17,
+            "time": 32.06,
+            "end": 33.2,
             "type": "fan",
             "lineId": "c002",
             "anchorLineId": "l006",
@@ -1300,8 +1300,8 @@ window.CHEER_SEED=[
             "romanization": "Do Kyung-soo"
           },
           {
-            "time": 398.8,
-            "end": 403.36,
+            "time": 33.83,
+            "end": 38.39,
             "type": "singer",
             "lineId": "l007",
             "ko": "잠깐이라 또 놓쳤지만",
@@ -1310,8 +1310,8 @@ window.CHEER_SEED=[
             "romanization": "jamkkanira tto nochyeotjiman"
           },
           {
-            "time": 401.39,
-            "end": 402.53,
+            "time": 36.42,
+            "end": 37.56,
             "type": "fan",
             "lineId": "c003",
             "anchorLineId": "l007",
@@ -1321,8 +1321,8 @@ window.CHEER_SEED=[
             "romanization": "saranghae"
           },
           {
-            "time": 403.36,
-            "end": 405.92,
+            "time": 38.39,
+            "end": 40.95,
             "type": "singer",
             "lineId": "l008",
             "ko": "금방 더 떨어지겠지",
@@ -1331,8 +1331,8 @@ window.CHEER_SEED=[
             "romanization": "geumbang deo tteoreojigetji"
           },
           {
-            "time": 405.92,
-            "end": 407.88,
+            "time": 40.95,
+            "end": 42.91,
             "type": "singer",
             "lineId": "l009",
             "ko": "밤이 끝날 때까지",
@@ -1341,8 +1341,8 @@ window.CHEER_SEED=[
             "romanization": "bami kkeutnal ttaekkaji"
           },
           {
-            "time": 407.88,
-            "end": 411.8,
+            "time": 42.91,
+            "end": 46.83,
             "type": "singer",
             "lineId": "l010",
             "ko": "원하는 게 딱 하난데 난",
@@ -1351,8 +1351,8 @@ window.CHEER_SEED=[
             "romanization": "wonhaneun ge ttak hanande nan"
           },
           {
-            "time": 411.8,
-            "end": 414.46,
+            "time": 46.83,
+            "end": 49.49,
             "type": "singer",
             "lineId": "l011",
             "ko": "내 소원 듣게 되면",
@@ -1361,8 +1361,8 @@ window.CHEER_SEED=[
             "romanization": "nae sowon deutge doemyeon"
           },
           {
-            "time": 414.46,
-            "end": 417,
+            "time": 49.49,
+            "end": 52.03,
             "type": "singer",
             "lineId": "l012",
             "ko": "I do, I do",
@@ -1371,8 +1371,8 @@ window.CHEER_SEED=[
             "romanization": "I do, I do"
           },
           {
-            "time": 417,
-            "end": 419.13,
+            "time": 52.03,
+            "end": 54.16,
             "type": "singer",
             "lineId": "l013",
             "ko": "웃으며 대답해 줘",
@@ -1381,8 +1381,8 @@ window.CHEER_SEED=[
             "romanization": "useumyeo daedaphae jwo"
           },
           {
-            "time": 419.13,
-            "end": 422.52,
+            "time": 54.16,
+            "end": 57.55,
             "type": "singer",
             "lineId": "l014",
             "ko": "I do, I do",
@@ -1391,8 +1391,8 @@ window.CHEER_SEED=[
             "romanization": "I do, I do"
           },
           {
-            "time": 420.41,
-            "end": 421.47,
+            "time": 55.44,
+            "end": 56.5,
             "type": "fan",
             "lineId": "c004",
             "anchorLineId": "l014",
@@ -1402,8 +1402,8 @@ window.CHEER_SEED=[
             "romanization": "Do Kyung-soo"
           },
           {
-            "time": 422.52,
-            "end": 426.8,
+            "time": 57.55,
+            "end": 61.83,
             "type": "singer",
             "lineId": "l015",
             "ko": "둘이 아닌 우린 어떤 모습일까",
@@ -1412,8 +1412,8 @@ window.CHEER_SEED=[
             "romanization": "duri anin urin eotteon moseubilkka"
           },
           {
-            "time": 424.81,
-            "end": 425.96,
+            "time": 59.84,
+            "end": 60.99,
             "type": "fan",
             "lineId": "c005",
             "anchorLineId": "l015",
@@ -1423,8 +1423,8 @@ window.CHEER_SEED=[
             "romanization": "HO!"
           },
           {
-            "time": 426.8,
-            "end": 430.72,
+            "time": 61.83,
+            "end": 65.75,
             "type": "singer",
             "lineId": "l016",
             "ko": "꼭 하나인 것 같이 서로를 잘 알아",
@@ -1433,8 +1433,8 @@ window.CHEER_SEED=[
             "romanization": "kkok hanain geot gachi seororeul jal ara"
           },
           {
-            "time": 429.2,
-            "end": 430.41,
+            "time": 64.23,
+            "end": 65.44,
             "type": "fan",
             "lineId": "c006",
             "anchorLineId": "l016",
@@ -1444,8 +1444,8 @@ window.CHEER_SEED=[
             "romanization": "ara"
           },
           {
-            "time": 430.72,
-            "end": 435.32,
+            "time": 65.75,
+            "end": 70.35,
             "type": "singer",
             "lineId": "l017",
             "ko": "수없이 많은 기억들이 똑같을 너와 나",
@@ -1454,8 +1454,8 @@ window.CHEER_SEED=[
             "romanization": "sueopsi maneun gieokdeuri ttokgateul neowa na"
           },
           {
-            "time": 435.32,
-            "end": 440.04,
+            "time": 70.35,
+            "end": 75.07,
             "type": "singer",
             "lineId": "l018",
             "ko": "상상만 했는데 다 이뤄진 것 같아",
@@ -1464,8 +1464,8 @@ window.CHEER_SEED=[
             "romanization": "sangsangman haenneunde da irwojin geot gata"
           },
           {
-            "time": 440.04,
-            "end": 443.09,
+            "time": 75.07,
+            "end": 78.12,
             "type": "singer",
             "lineId": "l019",
             "ko": "넌 아무거나 마구 빌어도 돼",
@@ -1474,8 +1474,8 @@ window.CHEER_SEED=[
             "romanization": "neon amugeona magu bireodo dwae"
           },
           {
-            "time": 443.09,
-            "end": 445.76,
+            "time": 78.12,
+            "end": 80.79,
             "type": "together",
             "lineId": "l020",
             "ko": "내가 전부 듣고 이뤄 줄게",
@@ -1484,8 +1484,8 @@ window.CHEER_SEED=[
             "romanization": "naega jeonbu deutgo irwo julge"
           },
           {
-            "time": 445.76,
-            "end": 449.93,
+            "time": 80.79,
+            "end": 84.96,
             "type": "singer",
             "lineId": "l021",
             "ko": "저 별을 갖고 싶다 말하면 따다 줄게",
@@ -1494,8 +1494,8 @@ window.CHEER_SEED=[
             "romanization": "jeo byeoreul gatgo sipda malhamyeon ttada julge"
           },
           {
-            "time": 449.93,
-            "end": 451.96,
+            "time": 84.96,
+            "end": 86.99,
             "type": "singer",
             "lineId": "l022",
             "ko": "맘으로만 혼자 빌어도 돼",
@@ -1504,8 +1504,8 @@ window.CHEER_SEED=[
             "romanization": "mameuroman honja bireodo dwae"
           },
           {
-            "time": 451.96,
-            "end": 454.03,
+            "time": 86.99,
+            "end": 89.06,
             "type": "together",
             "lineId": "l023",
             "ko": "말해 줄 때까지 기다릴게",
@@ -1514,8 +1514,8 @@ window.CHEER_SEED=[
             "romanization": "malhae jul ttaekkaji gidarilge"
           },
           {
-            "time": 454.03,
-            "end": 456.8,
+            "time": 89.06,
+            "end": 91.83,
             "type": "singer",
             "lineId": "l024",
             "ko": "네 마음이 눈에 보였음 해",
@@ -1524,8 +1524,8 @@ window.CHEER_SEED=[
             "romanization": "ne maeumi nune boyeosseum hae"
           },
           {
-            "time": 456.8,
-            "end": 458.3,
+            "time": 91.83,
+            "end": 93.33,
             "type": "singer",
             "lineId": "l025",
             "ko": "하늘에 저 별들처럼",
@@ -1534,8 +1534,8 @@ window.CHEER_SEED=[
             "romanization": "haneure jeo byeoldeulcheoreom"
           },
           {
-            "time": 458.3,
-            "end": 462.8,
+            "time": 93.33,
+            "end": 97.83,
             "type": "singer",
             "lineId": "l026",
             "ko": "소원 빌래 별 떨어진다",
@@ -1544,8 +1544,8 @@ window.CHEER_SEED=[
             "romanization": "sowon billae byeol tteoreojinda"
           },
           {
-            "time": 461,
-            "end": 462.11,
+            "time": 96.03,
+            "end": 97.14,
             "type": "fan",
             "lineId": "c007",
             "anchorLineId": "l026",
@@ -1555,8 +1555,8 @@ window.CHEER_SEED=[
             "romanization": "Do Kyung-soo"
           },
           {
-            "time": 462.8,
-            "end": 467.36,
+            "time": 97.83,
+            "end": 102.39,
             "type": "singer",
             "lineId": "l027",
             "ko": "잠깐이라 또 놓쳤지만",
@@ -1565,8 +1565,8 @@ window.CHEER_SEED=[
             "romanization": "jamkkanira tto nochyeotjiman"
           },
           {
-            "time": 465.39,
-            "end": 466.53,
+            "time": 100.42,
+            "end": 101.56,
             "type": "fan",
             "lineId": "c008",
             "anchorLineId": "l027",
@@ -1576,8 +1576,8 @@ window.CHEER_SEED=[
             "romanization": "saranghae"
           },
           {
-            "time": 467.36,
-            "end": 469.9,
+            "time": 102.39,
+            "end": 104.93,
             "type": "singer",
             "lineId": "l028",
             "ko": "금방 더 떨어지겠지",
@@ -1586,8 +1586,8 @@ window.CHEER_SEED=[
             "romanization": "geumbang deo tteoreojigetji"
           },
           {
-            "time": 469.9,
-            "end": 471.91,
+            "time": 104.93,
+            "end": 106.94,
             "type": "singer",
             "lineId": "l029",
             "ko": "밤이 끝날 때까지",
@@ -1596,8 +1596,8 @@ window.CHEER_SEED=[
             "romanization": "bami kkeutnal ttaekkaji"
           },
           {
-            "time": 471.91,
-            "end": 475.8,
+            "time": 106.94,
+            "end": 110.83,
             "type": "singer",
             "lineId": "l030",
             "ko": "원하는 게 딱 하난데 난",
@@ -1606,8 +1606,8 @@ window.CHEER_SEED=[
             "romanization": "wonhaneun ge ttak hanande nan"
           },
           {
-            "time": 475.8,
-            "end": 478.12,
+            "time": 110.83,
+            "end": 113.15,
             "type": "singer",
             "lineId": "l031",
             "ko": "내 소원 듣게 되면",
@@ -1616,8 +1616,8 @@ window.CHEER_SEED=[
             "romanization": "nae sowon deutge doemyeon"
           },
           {
-            "time": 478.12,
-            "end": 480.4,
+            "time": 113.15,
+            "end": 115.43,
             "type": "singer",
             "lineId": "l032",
             "ko": "I do, I do",
@@ -1626,8 +1626,8 @@ window.CHEER_SEED=[
             "romanization": "I do, I do"
           },
           {
-            "time": 480.4,
-            "end": 482.77,
+            "time": 115.43,
+            "end": 117.8,
             "type": "singer",
             "lineId": "l033",
             "ko": "웃으며 대답해 줘",
@@ -1636,8 +1636,8 @@ window.CHEER_SEED=[
             "romanization": "useumyeo daedaphae jwo"
           },
           {
-            "time": 482.77,
-            "end": 485.6,
+            "time": 117.8,
+            "end": 120.63,
             "type": "singer",
             "lineId": "l034",
             "ko": "I do, I do",
@@ -1646,8 +1646,8 @@ window.CHEER_SEED=[
             "romanization": "I do, I do"
           },
           {
-            "time": 485.6,
-            "end": 487.32,
+            "time": 120.63,
+            "end": 122.35,
             "type": "singer",
             "lineId": "l035",
             "ko": "너만 좋다면 좋아 그게 뭐라도",
@@ -1656,8 +1656,8 @@ window.CHEER_SEED=[
             "romanization": "neoman jotamyeon joa geuge mworado"
           },
           {
-            "time": 486.25,
-            "end": 486.68,
+            "time": 121.28,
+            "end": 121.71,
             "type": "fan",
             "lineId": "c009",
             "anchorLineId": "l035",
@@ -1667,8 +1667,8 @@ window.CHEER_SEED=[
             "romanization": "joa"
           },
           {
-            "time": 487.32,
-            "end": 495.12,
+            "time": 122.35,
+            "end": 130.15,
             "type": "singer",
             "lineId": "l036",
             "ko": "네가 간다면 따라가 어딜 간대도",
@@ -1677,8 +1677,8 @@ window.CHEER_SEED=[
             "romanization": "nega gandamyeon ttaraga eodil gandaedo"
           },
           {
-            "time": 488.45,
-            "end": 490.31,
+            "time": 123.48,
+            "end": 125.34,
             "type": "fan",
             "lineId": "c010",
             "anchorLineId": "l036",
@@ -1688,8 +1688,8 @@ window.CHEER_SEED=[
             "romanization": "ttaraga"
           },
           {
-            "time": 495.12,
-            "end": 496.53,
+            "time": 130.15,
+            "end": 131.56,
             "type": "singer",
             "lineId": "l037",
             "ko": "오랜 시간 흘러가도",
@@ -1698,8 +1698,8 @@ window.CHEER_SEED=[
             "romanization": "oraen sigan heulleogado"
           },
           {
-            "time": 496.53,
-            "end": 497.96,
+            "time": 131.56,
+            "end": 132.99,
             "type": "singer",
             "lineId": "l038",
             "ko": "함께 있으면 좋겠어",
@@ -1708,8 +1708,8 @@ window.CHEER_SEED=[
             "romanization": "hamkke isseumyeon jokesseo"
           },
           {
-            "time": 497.96,
-            "end": 503.88,
+            "time": 132.99,
+            "end": 138.91,
             "type": "singer",
             "lineId": "l039",
             "ko": "너는 나 난 네 옆에서",
@@ -1718,8 +1718,8 @@ window.CHEER_SEED=[
             "romanization": "neoneun na nan ne yeopeseo"
           },
           {
-            "time": 503.88,
-            "end": 510.48,
+            "time": 138.91,
+            "end": 145.51,
             "type": "singer",
             "lineId": "l040",
             "ko": "소원 빌래 별 떨어진다",
@@ -1728,8 +1728,8 @@ window.CHEER_SEED=[
             "romanization": "sowon billae byeol tteoreojinda"
           },
           {
-            "time": 510.48,
-            "end": 514.52,
+            "time": 145.51,
+            "end": 149.55,
             "type": "singer",
             "lineId": "l041",
             "ko": "잠깐이라 또 놓쳤지만",
@@ -1738,8 +1738,8 @@ window.CHEER_SEED=[
             "romanization": "jamkkanira tto nochyeotjiman"
           },
           {
-            "time": 514.52,
-            "end": 516.03,
+            "time": 149.55,
+            "end": 151.06,
             "type": "singer",
             "lineId": "l042",
             "ko": "이젠 뭐 상관없겠지",
@@ -1748,8 +1748,8 @@ window.CHEER_SEED=[
             "romanization": "ijen mwo sanggwaneopgetji"
           },
           {
-            "time": 516.03,
-            "end": 517.2,
+            "time": 151.06,
+            "end": 152.23,
             "type": "singer",
             "lineId": "l043",
             "ko": "이미 눈치챘으니",
@@ -1758,8 +1758,8 @@ window.CHEER_SEED=[
             "romanization": "imi nunchichaesseuni"
           },
           {
-            "time": 517.2,
-            "end": 521.52,
+            "time": 152.23,
+            "end": 156.55,
             "type": "singer",
             "lineId": "l044",
             "ko": "원하는 건 너 하나뿐야",
@@ -1768,8 +1768,8 @@ window.CHEER_SEED=[
             "romanization": "wonhaneun geon neo hanappunya"
           },
           {
-            "time": 521.52,
-            "end": 522.76,
+            "time": 156.55,
+            "end": 157.79,
             "type": "singer",
             "lineId": "l045",
             "ko": "영원히 함께해 줘",
@@ -1778,8 +1778,8 @@ window.CHEER_SEED=[
             "romanization": "yeongwonhi hamkkehae jwo"
           },
           {
-            "time": 522.76,
-            "end": 523.96,
+            "time": 157.79,
+            "end": 158.99,
             "type": "singer",
             "lineId": "l046",
             "ko": "I do, I do",
@@ -1788,8 +1788,8 @@ window.CHEER_SEED=[
             "romanization": "I do, I do"
           },
           {
-            "time": 523.96,
-            "end": 526.24,
+            "time": 158.99,
+            "end": 161.27,
             "type": "singer",
             "lineId": "l047",
             "ko": "웃으며 대답해 줘",
@@ -1798,8 +1798,8 @@ window.CHEER_SEED=[
             "romanization": "useumyeo daedaphae jwo"
           },
           {
-            "time": 526.24,
-            "end": 528.52,
+            "time": 161.27,
+            "end": 163.55,
             "type": "singer",
             "lineId": "l048",
             "ko": "I do, I do",
@@ -1808,8 +1808,8 @@ window.CHEER_SEED=[
             "romanization": "I do, I do"
           },
           {
-            "time": 528.52,
-            "end": 532.48,
+            "time": 163.55,
+            "end": 167.51,
             "type": "singer",
             "lineId": "l049",
             "ko": "I do, I do",
@@ -3085,15 +3085,15 @@ window.CHEER_SEED=[
     "sources": [
       {
         "id": "tutorial",
-        "name": "Dayoff supporters 應援法教學",
+        "name": "Doh it ! 台灣應援團隊應援教學",
         "kind": "tutorial",
-        "youtube": "O0vd6r5hIxw",
-        "sourceUrl": "https://www.youtube.com/watch?v=O0vd6r5hIxw",
+        "youtube": "BKM7qR1EolI",
+        "sourceUrl": "https://www.youtube.com/watch?v=BKM7qR1EolI&list=PLsvluZSUl1Hy7CGODM0XOKEhoaF_2TT9a",
         "offset": 0,
         "lines": [
           {
-            "time": 2,
-            "end": 5.9,
+            "time": 8.6,
+            "end": 12.5,
             "type": "fan",
             "lineId": "c000",
             "ko": "도.경.수 사.랑.해",
@@ -3102,8 +3102,8 @@ window.CHEER_SEED=[
             "romanization": "Do. Gyeong. Su. Sa. Rang. Hae."
           },
           {
-            "time": 7.42,
-            "end": 13.67,
+            "time": 14.02,
+            "end": 20.27,
             "type": "singer",
             "lineId": "l000",
             "ko": "먼지 없는 파란 하늘 위로",
@@ -3112,8 +3112,8 @@ window.CHEER_SEED=[
             "romanization": "meonji eomneun paran haneul wiro"
           },
           {
-            "time": 11.15,
-            "end": 13.25,
+            "time": 17.75,
+            "end": 19.85,
             "type": "fan",
             "lineId": "c001",
             "ko": "ah yeah yeah yeah",
@@ -3122,8 +3122,8 @@ window.CHEER_SEED=[
             "romanization": "ah yeah yeah yeah"
           },
           {
-            "time": 13.79,
-            "end": 20.07,
+            "time": 20.39,
+            "end": 26.67,
             "type": "singer",
             "lineId": "l001",
             "ko": "바람 따라가는 구름처럼",
@@ -3132,8 +3132,8 @@ window.CHEER_SEED=[
             "romanization": "baram ttaraganeun gureumcheoreom"
           },
           {
-            "time": 17.55,
-            "end": 19.7,
+            "time": 24.15,
+            "end": 26.3,
             "type": "fan",
             "lineId": "c002",
             "ko": "ah yeah yeah yeah",
@@ -3142,8 +3142,8 @@ window.CHEER_SEED=[
             "romanization": "ah yeah yeah yeah"
           },
           {
-            "time": 20.19,
-            "end": 23.28,
+            "time": 26.79,
+            "end": 29.88,
             "type": "singer",
             "lineId": "l002",
             "ko": "멀리 가지 말아요",
@@ -3152,8 +3152,8 @@ window.CHEER_SEED=[
             "romanization": "meolli gaji marayo"
           },
           {
-            "time": 21.85,
-            "end": 23.2,
+            "time": 28.45,
+            "end": 29.8,
             "type": "fan",
             "lineId": "c003",
             "ko": "도경수",
@@ -3162,8 +3162,8 @@ window.CHEER_SEED=[
             "romanization": "Do Kyung-soo"
           },
           {
-            "time": 23.4,
-            "end": 25.29,
+            "time": 30,
+            "end": 31.89,
             "type": "singer",
             "lineId": "l003",
             "ko": "그대로 머물러줘",
@@ -3172,8 +3172,8 @@ window.CHEER_SEED=[
             "romanization": "geudaero meomulleo jwo"
           },
           {
-            "time": 25.41,
-            "end": 32.89,
+            "time": 32.01,
+            "end": 39.49,
             "type": "singer",
             "lineId": "l004",
             "ko": "My baby 내 맘에 매일",
@@ -3182,8 +3182,8 @@ window.CHEER_SEED=[
             "romanization": "My baby nae mame maeil"
           },
           {
-            "time": 29.15,
-            "end": 31.3,
+            "time": 35.75,
+            "end": 37.9,
             "type": "fan",
             "lineId": "c004",
             "ko": "ah yeah yeah yeah",
@@ -3192,8 +3192,8 @@ window.CHEER_SEED=[
             "romanization": "ah yeah yeah yeah"
           },
           {
-            "time": 33.01,
-            "end": 39.31,
+            "time": 39.61,
+            "end": 45.91,
             "type": "singer",
             "lineId": "l005",
             "ko": "봄날 같은 그댄 예뻐요",
@@ -3202,8 +3202,8 @@ window.CHEER_SEED=[
             "romanization": "bomnal gateun geudaen yeppeoyo"
           },
           {
-            "time": 37.75,
-            "end": 39.25,
+            "time": 44.35,
+            "end": 45.85,
             "type": "fan",
             "lineId": "c005",
             "ko": "좋아요",
@@ -3212,8 +3212,8 @@ window.CHEER_SEED=[
             "romanization": "joayo"
           },
           {
-            "time": 39.43,
-            "end": 45.51,
+            "time": 46.03,
+            "end": 52.11,
             "type": "singer",
             "lineId": "l006",
             "ko": "어떡하면 내게 올까요",
@@ -3222,8 +3222,8 @@ window.CHEER_SEED=[
             "romanization": "eotteokhamyeon naege olkkayo"
           },
           {
-            "time": 43.75,
-            "end": 45.4,
+            "time": 50.35,
+            "end": 52,
             "type": "fan",
             "lineId": "c006",
             "ko": "이러는",
@@ -3232,8 +3232,8 @@ window.CHEER_SEED=[
             "romanization": "ireoneun"
           },
           {
-            "time": 45.63,
-            "end": 48.47,
+            "time": 52.23,
+            "end": 55.07,
             "type": "singer",
             "lineId": "l007",
             "ko": "내 모습이 쑥스럽고",
@@ -3242,8 +3242,8 @@ window.CHEER_SEED=[
             "romanization": "nae moseubi ssukseureopgo"
           },
           {
-            "time": 48.59,
-            "end": 52.08,
+            "time": 55.19,
+            "end": 58.68,
             "type": "singer",
             "lineId": "l008",
             "ko": "간지러워도 어쩔 수 없죠",
@@ -3252,8 +3252,8 @@ window.CHEER_SEED=[
             "romanization": "ganjireowodo eojjeol su eopjyo"
           },
           {
-            "time": 52.2,
-            "end": 55.22,
+            "time": 58.8,
+            "end": 61.82,
             "type": "singer",
             "lineId": "l009",
             "ko": "그댈 사랑해요 baby",
@@ -3262,8 +3262,8 @@ window.CHEER_SEED=[
             "romanization": "geudael saranghaeyo baby"
           },
           {
-            "time": 55.34,
-            "end": 61.67,
+            "time": 61.94,
+            "end": 68.27,
             "type": "singer",
             "lineId": "l010",
             "ko": "눈뜨면 생각나는 사람이",
@@ -3272,8 +3272,8 @@ window.CHEER_SEED=[
             "romanization": "nuntteumyeon saenggangnaneun sarami"
           },
           {
-            "time": 59.55,
-            "end": 61.3,
+            "time": 66.15,
+            "end": 67.9,
             "type": "fan",
             "lineId": "c007",
             "ko": "ah yeah yeah yeah",
@@ -3282,8 +3282,8 @@ window.CHEER_SEED=[
             "romanization": "ah yeah yeah yeah"
           },
           {
-            "time": 61.79,
-            "end": 68.07,
+            "time": 68.39,
+            "end": 74.67,
             "type": "singer",
             "lineId": "l011",
             "ko": "그대란 걸 그대는 알까요",
@@ -3292,8 +3292,8 @@ window.CHEER_SEED=[
             "romanization": "geudaeran geol geudaeneun alkkayo"
           },
           {
-            "time": 65.95,
-            "end": 67.75,
+            "time": 72.55,
+            "end": 74.35,
             "type": "fan",
             "lineId": "c008",
             "ko": "ah yeah yeah yeah",
@@ -3302,8 +3302,8 @@ window.CHEER_SEED=[
             "romanization": "ah yeah yeah yeah"
           },
           {
-            "time": 68.19,
-            "end": 71.22,
+            "time": 74.79,
+            "end": 77.82,
             "type": "singer",
             "lineId": "l012",
             "ko": "모른 체하지 마요",
@@ -3312,8 +3312,8 @@ window.CHEER_SEED=[
             "romanization": "moreun chehaji mayo"
           },
           {
-            "time": 69.9,
-            "end": 71.1,
+            "time": 76.5,
+            "end": 77.7,
             "type": "fan",
             "lineId": "c009",
             "ko": "도경수",
@@ -3322,8 +3322,8 @@ window.CHEER_SEED=[
             "romanization": "Do Kyung-soo"
           },
           {
-            "time": 71.34,
-            "end": 73.26,
+            "time": 77.94,
+            "end": 79.86,
             "type": "singer",
             "lineId": "l013",
             "ko": "다 알고 있잖아요",
@@ -3332,8 +3332,8 @@ window.CHEER_SEED=[
             "romanization": "da algo itjanayo"
           },
           {
-            "time": 73.38,
-            "end": 80.9,
+            "time": 79.98,
+            "end": 87.5,
             "type": "singer",
             "lineId": "l014",
             "ko": "Oh maybe, baby",
@@ -3342,8 +3342,8 @@ window.CHEER_SEED=[
             "romanization": "Oh maybe, baby"
           },
           {
-            "time": 77.25,
-            "end": 79.4,
+            "time": 83.85,
+            "end": 86,
             "type": "fan",
             "lineId": "c010",
             "ko": "ah yeah yeah yeah",
@@ -3352,8 +3352,8 @@ window.CHEER_SEED=[
             "romanization": "ah yeah yeah yeah"
           },
           {
-            "time": 81.02,
-            "end": 87.31,
+            "time": 87.62,
+            "end": 93.91,
             "type": "singer",
             "lineId": "l015",
             "ko": "매일 봐도 그댄 예뻐요",
@@ -3362,8 +3362,8 @@ window.CHEER_SEED=[
             "romanization": "maeil bwado geudaen yeppeoyo"
           },
           {
-            "time": 85.8,
-            "end": 87.25,
+            "time": 92.4,
+            "end": 93.85,
             "type": "fan",
             "lineId": "c011",
             "ko": "좋아요",
@@ -3372,8 +3372,8 @@ window.CHEER_SEED=[
             "romanization": "joayo"
           },
           {
-            "time": 87.43,
-            "end": 93.5,
+            "time": 94.03,
+            "end": 100.1,
             "type": "singer",
             "lineId": "l016",
             "ko": "어떡하면 내게 올까요",
@@ -3382,8 +3382,8 @@ window.CHEER_SEED=[
             "romanization": "eotteokhamyeon naege olkkayo"
           },
           {
-            "time": 91.75,
-            "end": 93.4,
+            "time": 98.35,
+            "end": 100,
             "type": "fan",
             "lineId": "c012",
             "ko": "이러는",
@@ -3392,8 +3392,8 @@ window.CHEER_SEED=[
             "romanization": "ireoneun"
           },
           {
-            "time": 93.62,
-            "end": 96.47,
+            "time": 100.22,
+            "end": 103.07,
             "type": "singer",
             "lineId": "l017",
             "ko": "내 모습이 쑥스럽고",
@@ -3402,8 +3402,8 @@ window.CHEER_SEED=[
             "romanization": "nae moseubi ssukseureopgo"
           },
           {
-            "time": 96.59,
-            "end": 100.08,
+            "time": 103.19,
+            "end": 106.68,
             "type": "singer",
             "lineId": "l018",
             "ko": "간지러워도 어쩔 수 없죠",
@@ -3412,8 +3412,8 @@ window.CHEER_SEED=[
             "romanization": "ganjireowodo eojjeol su eopjyo"
           },
           {
-            "time": 100.2,
-            "end": 103.73,
+            "time": 106.8,
+            "end": 110.33,
             "type": "singer",
             "lineId": "l019",
             "ko": "내 사랑이 돼요 baby",
@@ -3422,8 +3422,8 @@ window.CHEER_SEED=[
             "romanization": "nae sarangi dwaeyo baby"
           },
           {
-            "time": 103.85,
-            "end": 106.92,
+            "time": 110.45,
+            "end": 113.52,
             "type": "singer",
             "lineId": "l020",
             "ko": "동네 꽃집을 찾아",
@@ -3432,8 +3432,8 @@ window.CHEER_SEED=[
             "romanization": "dongne kkotjibeul chaja"
           },
           {
-            "time": 107.04,
-            "end": 111.37,
+            "time": 113.64,
+            "end": 117.97,
             "type": "singer",
             "lineId": "l021",
             "ko": "그대에게 주고 싶은 꽃",
@@ -3442,8 +3442,8 @@ window.CHEER_SEED=[
             "romanization": "geudaeege jugo sipeun kkot"
           },
           {
-            "time": 111.49,
-            "end": 116.04,
+            "time": 118.09,
+            "end": 122.64,
             "type": "singer",
             "lineId": "l022",
             "ko": "아무리 고민해도",
@@ -3452,8 +3452,8 @@ window.CHEER_SEED=[
             "romanization": "amuri gominhaedo"
           },
           {
-            "time": 116.16,
-            "end": 119.65,
+            "time": 122.76,
+            "end": 126.25,
             "type": "singer",
             "lineId": "l023",
             "ko": "아는 꽃이 장미밖에 없어",
@@ -3462,8 +3462,8 @@ window.CHEER_SEED=[
             "romanization": "aneun kkochi jangmibakke eopseo"
           },
           {
-            "time": 119.77,
-            "end": 123.21,
+            "time": 126.37,
+            "end": 129.81,
             "type": "singer",
             "lineId": "l024",
             "ko": "용기 내 한가득 품에 담아",
@@ -3472,8 +3472,8 @@ window.CHEER_SEED=[
             "romanization": "yonggi nae hangadeuk pume dama"
           },
           {
-            "time": 123.33,
-            "end": 128.86,
+            "time": 129.93,
+            "end": 135.46,
             "type": "singer",
             "lineId": "l025",
             "ko": "그대에게 가고 있어요",
@@ -3482,8 +3482,8 @@ window.CHEER_SEED=[
             "romanization": "geudaeege gago isseoyo"
           },
           {
-            "time": 126.25,
-            "end": 128.4,
+            "time": 132.85,
+            "end": 135,
             "type": "fan",
             "lineId": "c013",
             "ko": "ah yeah yeah yeah",
@@ -3492,8 +3492,8 @@ window.CHEER_SEED=[
             "romanization": "ah yeah yeah yeah"
           },
           {
-            "time": 128.98,
-            "end": 135.27,
+            "time": 135.58,
+            "end": 141.87,
             "type": "singer",
             "lineId": "l026",
             "ko": "장미보다 그댄 예뻐요",
@@ -3502,8 +3502,8 @@ window.CHEER_SEED=[
             "romanization": "jangmiboda geudaen yeppeoyo"
           },
           {
-            "time": 133.8,
-            "end": 135.2,
+            "time": 140.4,
+            "end": 141.8,
             "type": "fan",
             "lineId": "c014",
             "ko": "사실은",
@@ -3512,8 +3512,8 @@ window.CHEER_SEED=[
             "romanization": "sashireun"
           },
           {
-            "time": 135.39,
-            "end": 141.47,
+            "time": 141.99,
+            "end": 148.07,
             "type": "singer",
             "lineId": "l027",
             "ko": "말로 표현을 잘 못해요",
@@ -3522,8 +3522,8 @@ window.CHEER_SEED=[
             "romanization": "mallo pyohyeoneul jal mothaeyo"
           },
           {
-            "time": 139.7,
-            "end": 141.4,
+            "time": 146.3,
+            "end": 148,
             "type": "fan",
             "lineId": "c015",
             "ko": "이러는",
@@ -3532,8 +3532,8 @@ window.CHEER_SEED=[
             "romanization": "ireoneun"
           },
           {
-            "time": 141.59,
-            "end": 144.46,
+            "time": 148.19,
+            "end": 151.06,
             "type": "singer",
             "lineId": "l028",
             "ko": "내 모습이 쑥스럽고",
@@ -3542,8 +3542,8 @@ window.CHEER_SEED=[
             "romanization": "nae moseubi ssukseureopgo"
           },
           {
-            "time": 144.58,
-            "end": 148.15,
+            "time": 151.18,
+            "end": 154.75,
             "type": "singer",
             "lineId": "l029",
             "ko": "간지러워도 어쩔 수 없죠",
@@ -3552,8 +3552,8 @@ window.CHEER_SEED=[
             "romanization": "ganjireowodo eojjeol su eopjyo"
           },
           {
-            "time": 148.27,
-            "end": 151.15,
+            "time": 154.87,
+            "end": 157.75,
             "type": "singer",
             "lineId": "l030",
             "ko": "오늘부터 우린 lover",
