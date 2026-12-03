@@ -3080,25 +3080,1443 @@ window.CHEER_SEED=[
     "id": "concert-05-rose",
     "artist": "都敬秀 D.O.",
     "title": "Rose",
-    "album": "演唱會歌單",
+    "album": "Empathy - The 1st Mini Album",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "tutorial",
+        "name": "Dayoff supporters 應援法教學",
+        "kind": "tutorial",
+        "youtube": "O0vd6r5hIxw",
+        "sourceUrl": "https://www.youtube.com/watch?v=O0vd6r5hIxw",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 2,
+            "end": 5.9,
+            "type": "fan",
+            "lineId": "c000",
+            "ko": "도.경.수 사.랑.해",
+            "phonetic": "Doh.Kyung.soo 撒.郎.嘿",
+            "translation": "都敬秀，我愛你",
+            "romanization": "Do. Gyeong. Su. Sa. Rang. Hae."
+          },
+          {
+            "time": 7.42,
+            "end": 13.67,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "먼지 없는 파란 하늘 위로",
+            "phonetic": "夢機 歐嫩 帕藍 哈呢兒 威樓",
+            "translation": "向著無塵的湛藍天空",
+            "romanization": "meonji eomneun paran haneul wiro"
+          },
+          {
+            "time": 11.15,
+            "end": 13.25,
+            "type": "fan",
+            "lineId": "c001",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 13.79,
+            "end": 20.07,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "바람 따라가는 구름처럼",
+            "phonetic": "帕藍 搭拉嘎嫩 咕冷秋龍",
+            "translation": "像隨風而行的雲朵一樣",
+            "romanization": "baram ttaraganeun gureumcheoreom"
+          },
+          {
+            "time": 17.55,
+            "end": 19.7,
+            "type": "fan",
+            "lineId": "c002",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 20.19,
+            "end": 23.28,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "멀리 가지 말아요",
+            "phonetic": "摸里 卡基 馬拉優",
+            "translation": "請不要走遠",
+            "romanization": "meolli gaji marayo"
+          },
+          {
+            "time": 21.85,
+            "end": 23.2,
+            "type": "fan",
+            "lineId": "c003",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 23.4,
+            "end": 25.29,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "그대로 머물러줘",
+            "phonetic": "可待樓 摸木樓啾",
+            "translation": "請就這樣留在原地",
+            "romanization": "geudaero meomulleo jwo"
+          },
+          {
+            "time": 25.41,
+            "end": 32.89,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "My baby 내 맘에 매일",
+            "phonetic": "My baby 內 媽梅 梅一兒",
+            "translation": "My baby，每天都在我心裡",
+            "romanization": "My baby nae mame maeil"
+          },
+          {
+            "time": 29.15,
+            "end": 31.3,
+            "type": "fan",
+            "lineId": "c004",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 33.01,
+            "end": 39.31,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "봄날 같은 그댄 예뻐요",
+            "phonetic": "碰那兒 卡疼 可待 耶波優",
+            "translation": "如春日般的你很美",
+            "romanization": "bomnal gateun geudaen yeppeoyo"
+          },
+          {
+            "time": 37.75,
+            "end": 39.25,
+            "type": "fan",
+            "lineId": "c005",
+            "ko": "좋아요",
+            "phonetic": "秋阿優",
+            "translation": "喜歡你",
+            "romanization": "joayo"
+          },
+          {
+            "time": 39.43,
+            "end": 45.51,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "어떡하면 내게 올까요",
+            "phonetic": "歐多卡喵 內給 歐兒嘎優",
+            "translation": "要怎麼做你才會來到我身邊",
+            "romanization": "eotteokhamyeon naege olkkayo"
+          },
+          {
+            "time": 43.75,
+            "end": 45.4,
+            "type": "fan",
+            "lineId": "c006",
+            "ko": "이러는",
+            "phonetic": "一肉嫩",
+            "translation": "這樣的",
+            "romanization": "ireoneun"
+          },
+          {
+            "time": 45.63,
+            "end": 48.47,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "내 모습이 쑥스럽고",
+            "phonetic": "內 摸素比 蘇斯樓勾",
+            "translation": "即使我的模樣有些害羞",
+            "romanization": "nae moseubi ssukseureopgo"
+          },
+          {
+            "time": 48.59,
+            "end": 52.08,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "간지러워도 어쩔 수 없죠",
+            "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+            "translation": "又讓人難為情，也沒有辦法",
+            "romanization": "ganjireowodo eojjeol su eopjyo"
+          },
+          {
+            "time": 52.2,
+            "end": 55.22,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "그댈 사랑해요 baby",
+            "phonetic": "可待兒 撒郎嘿優 baby",
+            "translation": "我愛你，baby",
+            "romanization": "geudael saranghaeyo baby"
+          },
+          {
+            "time": 55.34,
+            "end": 61.67,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "눈뜨면 생각나는 사람이",
+            "phonetic": "嫩特喵 森剛那嫩 撒拉米",
+            "translation": "睜開眼就會想起的人",
+            "romanization": "nuntteumyeon saenggangnaneun sarami"
+          },
+          {
+            "time": 59.55,
+            "end": 61.3,
+            "type": "fan",
+            "lineId": "c007",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 61.79,
+            "end": 68.07,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "그대란 걸 그대는 알까요",
+            "phonetic": "可待藍 勾兒 可待嫩 阿兒嘎優",
+            "translation": "你知道那個人就是你嗎",
+            "romanization": "geudaeran geol geudaeneun alkkayo"
+          },
+          {
+            "time": 65.95,
+            "end": 67.75,
+            "type": "fan",
+            "lineId": "c008",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 68.19,
+            "end": 71.22,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "모른 체하지 마요",
+            "phonetic": "摸冷 切哈基 馬優",
+            "translation": "請不要裝作不知道",
+            "romanization": "moreun chehaji mayo"
+          },
+          {
+            "time": 69.9,
+            "end": 71.1,
+            "type": "fan",
+            "lineId": "c009",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 71.34,
+            "end": 73.26,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "다 알고 있잖아요",
+            "phonetic": "打 阿兒勾 一加那優",
+            "translation": "你明明全都知道",
+            "romanization": "da algo itjanayo"
+          },
+          {
+            "time": 73.38,
+            "end": 80.9,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "Oh maybe, baby",
+            "phonetic": "Oh maybe, baby",
+            "translation": "Oh maybe, baby",
+            "romanization": "Oh maybe, baby"
+          },
+          {
+            "time": 77.25,
+            "end": 79.4,
+            "type": "fan",
+            "lineId": "c010",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 81.02,
+            "end": 87.31,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "매일 봐도 그댄 예뻐요",
+            "phonetic": "梅一兒 波阿都 可待 耶波優",
+            "translation": "每天看你仍然很美",
+            "romanization": "maeil bwado geudaen yeppeoyo"
+          },
+          {
+            "time": 85.8,
+            "end": 87.25,
+            "type": "fan",
+            "lineId": "c011",
+            "ko": "좋아요",
+            "phonetic": "秋阿優",
+            "translation": "喜歡你",
+            "romanization": "joayo"
+          },
+          {
+            "time": 87.43,
+            "end": 93.5,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "어떡하면 내게 올까요",
+            "phonetic": "歐多卡喵 內給 歐兒嘎優",
+            "translation": "要怎麼做你才會來到我身邊",
+            "romanization": "eotteokhamyeon naege olkkayo"
+          },
+          {
+            "time": 91.75,
+            "end": 93.4,
+            "type": "fan",
+            "lineId": "c012",
+            "ko": "이러는",
+            "phonetic": "一肉嫩",
+            "translation": "這樣的",
+            "romanization": "ireoneun"
+          },
+          {
+            "time": 93.62,
+            "end": 96.47,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "내 모습이 쑥스럽고",
+            "phonetic": "內 摸素比 蘇斯樓勾",
+            "translation": "即使我的模樣有些害羞",
+            "romanization": "nae moseubi ssukseureopgo"
+          },
+          {
+            "time": 96.59,
+            "end": 100.08,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "간지러워도 어쩔 수 없죠",
+            "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+            "translation": "又讓人難為情，也沒有辦法",
+            "romanization": "ganjireowodo eojjeol su eopjyo"
+          },
+          {
+            "time": 100.2,
+            "end": 103.73,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "내 사랑이 돼요 baby",
+            "phonetic": "內 撒郎依 對優 baby",
+            "translation": "成為我的愛吧，baby",
+            "romanization": "nae sarangi dwaeyo baby"
+          },
+          {
+            "time": 103.85,
+            "end": 106.92,
+            "type": "singer",
+            "lineId": "l020",
+            "ko": "동네 꽃집을 찾아",
+            "phonetic": "東內 勾基朋 擦加",
+            "translation": "尋找附近的花店",
+            "romanization": "dongne kkotjibeul chaja"
+          },
+          {
+            "time": 107.04,
+            "end": 111.37,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "그대에게 주고 싶은 꽃",
+            "phonetic": "可待耶給 啾勾 西朋 勾",
+            "translation": "想送給你的花",
+            "romanization": "geudaeege jugo sipeun kkot"
+          },
+          {
+            "time": 111.49,
+            "end": 116.04,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "아무리 고민해도",
+            "phonetic": "阿目里 勾民嘿都",
+            "translation": "不管怎麼苦惱",
+            "romanization": "amuri gominhaedo"
+          },
+          {
+            "time": 116.16,
+            "end": 119.65,
+            "type": "singer",
+            "lineId": "l023",
+            "ko": "아는 꽃이 장미밖에 없어",
+            "phonetic": "阿嫩 勾七 江米巴給 歐搜",
+            "translation": "我認識的花卻只有玫瑰",
+            "romanization": "aneun kkochi jangmibakke eopseo"
+          },
+          {
+            "time": 119.77,
+            "end": 123.21,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "용기 내 한가득 품에 담아",
+            "phonetic": "勇氣 內 漢嘎得 普梅 打馬",
+            "translation": "鼓起勇氣，懷裡抱得滿滿",
+            "romanization": "yonggi nae hangadeuk pume dama"
+          },
+          {
+            "time": 123.33,
+            "end": 128.86,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "그대에게 가고 있어요",
+            "phonetic": "可待耶給 卡勾 一搜優",
+            "translation": "正朝著你走去",
+            "romanization": "geudaeege gago isseoyo"
+          },
+          {
+            "time": 126.25,
+            "end": 128.4,
+            "type": "fan",
+            "lineId": "c013",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 128.98,
+            "end": 135.27,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "장미보다 그댄 예뻐요",
+            "phonetic": "江米波打 可待 耶波優",
+            "translation": "你比玫瑰更美",
+            "romanization": "jangmiboda geudaen yeppeoyo"
+          },
+          {
+            "time": 133.8,
+            "end": 135.2,
+            "type": "fan",
+            "lineId": "c014",
+            "ko": "사실은",
+            "phonetic": "撒吸冷",
+            "translation": "其實",
+            "romanization": "sashireun"
+          },
+          {
+            "time": 135.39,
+            "end": 141.47,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "말로 표현을 잘 못해요",
+            "phonetic": "馬兒樓 飄現呢 加兒 摸嘿優",
+            "translation": "我不太會用言語表達",
+            "romanization": "mallo pyohyeoneul jal mothaeyo"
+          },
+          {
+            "time": 139.7,
+            "end": 141.4,
+            "type": "fan",
+            "lineId": "c015",
+            "ko": "이러는",
+            "phonetic": "一肉嫩",
+            "translation": "這樣的",
+            "romanization": "ireoneun"
+          },
+          {
+            "time": 141.59,
+            "end": 144.46,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "내 모습이 쑥스럽고",
+            "phonetic": "內 摸素比 蘇斯樓勾",
+            "translation": "即使我的模樣有些害羞",
+            "romanization": "nae moseubi ssukseureopgo"
+          },
+          {
+            "time": 144.58,
+            "end": 148.15,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "간지러워도 어쩔 수 없죠",
+            "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+            "translation": "又讓人難為情，也沒有辦法",
+            "romanization": "ganjireowodo eojjeol su eopjyo"
+          },
+          {
+            "time": 148.27,
+            "end": 151.15,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "오늘부터 우린 lover",
+            "phonetic": "歐呢不偷 屋林 lover",
+            "translation": "從今天起我們就是戀人",
+            "romanization": "oneulbuteo urin lover"
+          }
+        ]
+      },
+      {
+        "id": "original",
+        "name": "SMTOWN 官方 MV",
+        "kind": "original",
+        "youtube": "_btxV8tJM7w",
+        "sourceUrl": "https://www.youtube.com/watch?v=_btxV8tJM7w",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 12.6,
+            "end": 16.5,
+            "type": "fan",
+            "lineId": "c000",
+            "ko": "도.경.수 사.랑.해",
+            "phonetic": "Doh.Kyung.soo 撒.郎.嘿",
+            "translation": "都敬秀，我愛你",
+            "romanization": "Do. Gyeong. Su. Sa. Rang. Hae."
+          },
+          {
+            "time": 18.02,
+            "end": 24.27,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "먼지 없는 파란 하늘 위로",
+            "phonetic": "夢機 歐嫩 帕藍 哈呢兒 威樓",
+            "translation": "向著無塵的湛藍天空",
+            "romanization": "meonji eomneun paran haneul wiro"
+          },
+          {
+            "time": 21.75,
+            "end": 23.85,
+            "type": "fan",
+            "lineId": "c001",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 24.39,
+            "end": 30.67,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "바람 따라가는 구름처럼",
+            "phonetic": "帕藍 搭拉嘎嫩 咕冷秋龍",
+            "translation": "像隨風而行的雲朵一樣",
+            "romanization": "baram ttaraganeun gureumcheoreom"
+          },
+          {
+            "time": 28.15,
+            "end": 30.3,
+            "type": "fan",
+            "lineId": "c002",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 30.79,
+            "end": 33.88,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "멀리 가지 말아요",
+            "phonetic": "摸里 卡基 馬拉優",
+            "translation": "請不要走遠",
+            "romanization": "meolli gaji marayo"
+          },
+          {
+            "time": 32.45,
+            "end": 33.8,
+            "type": "fan",
+            "lineId": "c003",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 34,
+            "end": 35.89,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "그대로 머물러줘",
+            "phonetic": "可待樓 摸木樓啾",
+            "translation": "請就這樣留在原地",
+            "romanization": "geudaero meomulleo jwo"
+          },
+          {
+            "time": 36.01,
+            "end": 43.49,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "My baby 내 맘에 매일",
+            "phonetic": "My baby 內 媽梅 梅一兒",
+            "translation": "My baby，每天都在我心裡",
+            "romanization": "My baby nae mame maeil"
+          },
+          {
+            "time": 39.75,
+            "end": 41.9,
+            "type": "fan",
+            "lineId": "c004",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 43.61,
+            "end": 49.91,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "봄날 같은 그댄 예뻐요",
+            "phonetic": "碰那兒 卡疼 可待 耶波優",
+            "translation": "如春日般的你很美",
+            "romanization": "bomnal gateun geudaen yeppeoyo"
+          },
+          {
+            "time": 48.35,
+            "end": 49.85,
+            "type": "fan",
+            "lineId": "c005",
+            "ko": "좋아요",
+            "phonetic": "秋阿優",
+            "translation": "喜歡你",
+            "romanization": "joayo"
+          },
+          {
+            "time": 50.03,
+            "end": 56.11,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "어떡하면 내게 올까요",
+            "phonetic": "歐多卡喵 內給 歐兒嘎優",
+            "translation": "要怎麼做你才會來到我身邊",
+            "romanization": "eotteokhamyeon naege olkkayo"
+          },
+          {
+            "time": 54.35,
+            "end": 56,
+            "type": "fan",
+            "lineId": "c006",
+            "ko": "이러는",
+            "phonetic": "一肉嫩",
+            "translation": "這樣的",
+            "romanization": "ireoneun"
+          },
+          {
+            "time": 56.23,
+            "end": 59.07,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "내 모습이 쑥스럽고",
+            "phonetic": "內 摸素比 蘇斯樓勾",
+            "translation": "即使我的模樣有些害羞",
+            "romanization": "nae moseubi ssukseureopgo"
+          },
+          {
+            "time": 59.19,
+            "end": 62.68,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "간지러워도 어쩔 수 없죠",
+            "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+            "translation": "又讓人難為情，也沒有辦法",
+            "romanization": "ganjireowodo eojjeol su eopjyo"
+          },
+          {
+            "time": 62.8,
+            "end": 65.82,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "그댈 사랑해요 baby",
+            "phonetic": "可待兒 撒郎嘿優 baby",
+            "translation": "我愛你，baby",
+            "romanization": "geudael saranghaeyo baby"
+          },
+          {
+            "time": 65.94,
+            "end": 72.27,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "눈뜨면 생각나는 사람이",
+            "phonetic": "嫩特喵 森剛那嫩 撒拉米",
+            "translation": "睜開眼就會想起的人",
+            "romanization": "nuntteumyeon saenggangnaneun sarami"
+          },
+          {
+            "time": 70.15,
+            "end": 71.9,
+            "type": "fan",
+            "lineId": "c007",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 72.39,
+            "end": 78.67,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "그대란 걸 그대는 알까요",
+            "phonetic": "可待藍 勾兒 可待嫩 阿兒嘎優",
+            "translation": "你知道那個人就是你嗎",
+            "romanization": "geudaeran geol geudaeneun alkkayo"
+          },
+          {
+            "time": 76.55,
+            "end": 78.35,
+            "type": "fan",
+            "lineId": "c008",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 78.79,
+            "end": 81.82,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "모른 체하지 마요",
+            "phonetic": "摸冷 切哈基 馬優",
+            "translation": "請不要裝作不知道",
+            "romanization": "moreun chehaji mayo"
+          },
+          {
+            "time": 80.5,
+            "end": 81.7,
+            "type": "fan",
+            "lineId": "c009",
+            "ko": "도경수",
+            "phonetic": "Doh Kyung soo",
+            "translation": "都敬秀",
+            "romanization": "Do Kyung-soo"
+          },
+          {
+            "time": 81.94,
+            "end": 83.86,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "다 알고 있잖아요",
+            "phonetic": "打 阿兒勾 一加那優",
+            "translation": "你明明全都知道",
+            "romanization": "da algo itjanayo"
+          },
+          {
+            "time": 83.98,
+            "end": 91.5,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "Oh maybe, baby",
+            "phonetic": "Oh maybe, baby",
+            "translation": "Oh maybe, baby",
+            "romanization": "Oh maybe, baby"
+          },
+          {
+            "time": 87.85,
+            "end": 90,
+            "type": "fan",
+            "lineId": "c010",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 91.62,
+            "end": 97.91,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "매일 봐도 그댄 예뻐요",
+            "phonetic": "梅一兒 波阿都 可待 耶波優",
+            "translation": "每天看你仍然很美",
+            "romanization": "maeil bwado geudaen yeppeoyo"
+          },
+          {
+            "time": 96.4,
+            "end": 97.85,
+            "type": "fan",
+            "lineId": "c011",
+            "ko": "좋아요",
+            "phonetic": "秋阿優",
+            "translation": "喜歡你",
+            "romanization": "joayo"
+          },
+          {
+            "time": 98.03,
+            "end": 104.1,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "어떡하면 내게 올까요",
+            "phonetic": "歐多卡喵 內給 歐兒嘎優",
+            "translation": "要怎麼做你才會來到我身邊",
+            "romanization": "eotteokhamyeon naege olkkayo"
+          },
+          {
+            "time": 102.35,
+            "end": 104,
+            "type": "fan",
+            "lineId": "c012",
+            "ko": "이러는",
+            "phonetic": "一肉嫩",
+            "translation": "這樣的",
+            "romanization": "ireoneun"
+          },
+          {
+            "time": 104.22,
+            "end": 107.07,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "내 모습이 쑥스럽고",
+            "phonetic": "內 摸素比 蘇斯樓勾",
+            "translation": "即使我的模樣有些害羞",
+            "romanization": "nae moseubi ssukseureopgo"
+          },
+          {
+            "time": 107.19,
+            "end": 110.68,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "간지러워도 어쩔 수 없죠",
+            "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+            "translation": "又讓人難為情，也沒有辦法",
+            "romanization": "ganjireowodo eojjeol su eopjyo"
+          },
+          {
+            "time": 110.8,
+            "end": 114.33,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "내 사랑이 돼요 baby",
+            "phonetic": "內 撒郎依 對優 baby",
+            "translation": "成為我的愛吧，baby",
+            "romanization": "nae sarangi dwaeyo baby"
+          },
+          {
+            "time": 114.45,
+            "end": 117.52,
+            "type": "singer",
+            "lineId": "l020",
+            "ko": "동네 꽃집을 찾아",
+            "phonetic": "東內 勾基朋 擦加",
+            "translation": "尋找附近的花店",
+            "romanization": "dongne kkotjibeul chaja"
+          },
+          {
+            "time": 117.64,
+            "end": 121.97,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "그대에게 주고 싶은 꽃",
+            "phonetic": "可待耶給 啾勾 西朋 勾",
+            "translation": "想送給你的花",
+            "romanization": "geudaeege jugo sipeun kkot"
+          },
+          {
+            "time": 122.09,
+            "end": 126.64,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "아무리 고민해도",
+            "phonetic": "阿目里 勾民嘿都",
+            "translation": "不管怎麼苦惱",
+            "romanization": "amuri gominhaedo"
+          },
+          {
+            "time": 126.76,
+            "end": 130.25,
+            "type": "singer",
+            "lineId": "l023",
+            "ko": "아는 꽃이 장미밖에 없어",
+            "phonetic": "阿嫩 勾七 江米巴給 歐搜",
+            "translation": "我認識的花卻只有玫瑰",
+            "romanization": "aneun kkochi jangmibakke eopseo"
+          },
+          {
+            "time": 130.37,
+            "end": 133.81,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "용기 내 한가득 품에 담아",
+            "phonetic": "勇氣 內 漢嘎得 普梅 打馬",
+            "translation": "鼓起勇氣，懷裡抱得滿滿",
+            "romanization": "yonggi nae hangadeuk pume dama"
+          },
+          {
+            "time": 133.93,
+            "end": 139.46,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "그대에게 가고 있어요",
+            "phonetic": "可待耶給 卡勾 一搜優",
+            "translation": "正朝著你走去",
+            "romanization": "geudaeege gago isseoyo"
+          },
+          {
+            "time": 136.85,
+            "end": 139,
+            "type": "fan",
+            "lineId": "c013",
+            "ko": "ah yeah yeah yeah",
+            "phonetic": "ah yeah yeah yeah",
+            "translation": "ah yeah yeah yeah",
+            "romanization": "ah yeah yeah yeah"
+          },
+          {
+            "time": 139.58,
+            "end": 145.87,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "장미보다 그댄 예뻐요",
+            "phonetic": "江米波打 可待 耶波優",
+            "translation": "你比玫瑰更美",
+            "romanization": "jangmiboda geudaen yeppeoyo"
+          },
+          {
+            "time": 144.4,
+            "end": 145.8,
+            "type": "fan",
+            "lineId": "c014",
+            "ko": "사실은",
+            "phonetic": "撒吸冷",
+            "translation": "其實",
+            "romanization": "sashireun"
+          },
+          {
+            "time": 145.99,
+            "end": 152.07,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "말로 표현을 잘 못해요",
+            "phonetic": "馬兒樓 飄現呢 加兒 摸嘿優",
+            "translation": "我不太會用言語表達",
+            "romanization": "mallo pyohyeoneul jal mothaeyo"
+          },
+          {
+            "time": 150.3,
+            "end": 152,
+            "type": "fan",
+            "lineId": "c015",
+            "ko": "이러는",
+            "phonetic": "一肉嫩",
+            "translation": "這樣的",
+            "romanization": "ireoneun"
+          },
+          {
+            "time": 152.19,
+            "end": 155.06,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "내 모습이 쑥스럽고",
+            "phonetic": "內 摸素比 蘇斯樓勾",
+            "translation": "即使我的模樣有些害羞",
+            "romanization": "nae moseubi ssukseureopgo"
+          },
+          {
+            "time": 155.18,
+            "end": 158.75,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "간지러워도 어쩔 수 없죠",
+            "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+            "translation": "又讓人難為情，也沒有辦法",
+            "romanization": "ganjireowodo eojjeol su eopjyo"
+          },
+          {
+            "time": 158.87,
+            "end": 161.75,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "오늘부터 우린 lover",
+            "phonetic": "歐呢不偷 屋林 lover",
+            "translation": "從今天起我們就是戀人",
+            "romanization": "oneulbuteo urin lover"
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "tutorial",
+    "lines": [
+      {
+        "time": 2,
+        "end": 5.9,
+        "type": "fan",
+        "lineId": "c000",
+        "ko": "도.경.수 사.랑.해",
+        "phonetic": "Doh.Kyung.soo 撒.郎.嘿",
+        "translation": "都敬秀，我愛你",
+        "romanization": "Do. Gyeong. Su. Sa. Rang. Hae."
+      },
+      {
+        "time": 7.42,
+        "end": 13.67,
+        "type": "singer",
+        "lineId": "l000",
+        "ko": "먼지 없는 파란 하늘 위로",
+        "phonetic": "夢機 歐嫩 帕藍 哈呢兒 威樓",
+        "translation": "向著無塵的湛藍天空",
+        "romanization": "meonji eomneun paran haneul wiro"
+      },
+      {
+        "time": 11.15,
+        "end": 13.25,
+        "type": "fan",
+        "lineId": "c001",
+        "ko": "ah yeah yeah yeah",
+        "phonetic": "ah yeah yeah yeah",
+        "translation": "ah yeah yeah yeah",
+        "romanization": "ah yeah yeah yeah"
+      },
+      {
+        "time": 13.79,
+        "end": 20.07,
+        "type": "singer",
+        "lineId": "l001",
+        "ko": "바람 따라가는 구름처럼",
+        "phonetic": "帕藍 搭拉嘎嫩 咕冷秋龍",
+        "translation": "像隨風而行的雲朵一樣",
+        "romanization": "baram ttaraganeun gureumcheoreom"
+      },
+      {
+        "time": 17.55,
+        "end": 19.7,
+        "type": "fan",
+        "lineId": "c002",
+        "ko": "ah yeah yeah yeah",
+        "phonetic": "ah yeah yeah yeah",
+        "translation": "ah yeah yeah yeah",
+        "romanization": "ah yeah yeah yeah"
+      },
+      {
+        "time": 20.19,
+        "end": 23.28,
+        "type": "singer",
+        "lineId": "l002",
+        "ko": "멀리 가지 말아요",
+        "phonetic": "摸里 卡基 馬拉優",
+        "translation": "請不要走遠",
+        "romanization": "meolli gaji marayo"
+      },
+      {
+        "time": 21.85,
+        "end": 23.2,
+        "type": "fan",
+        "lineId": "c003",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 23.4,
+        "end": 25.29,
+        "type": "singer",
+        "lineId": "l003",
+        "ko": "그대로 머물러줘",
+        "phonetic": "可待樓 摸木樓啾",
+        "translation": "請就這樣留在原地",
+        "romanization": "geudaero meomulleo jwo"
+      },
+      {
+        "time": 25.41,
+        "end": 32.89,
+        "type": "singer",
+        "lineId": "l004",
+        "ko": "My baby 내 맘에 매일",
+        "phonetic": "My baby 內 媽梅 梅一兒",
+        "translation": "My baby，每天都在我心裡",
+        "romanization": "My baby nae mame maeil"
+      },
+      {
+        "time": 29.15,
+        "end": 31.3,
+        "type": "fan",
+        "lineId": "c004",
+        "ko": "ah yeah yeah yeah",
+        "phonetic": "ah yeah yeah yeah",
+        "translation": "ah yeah yeah yeah",
+        "romanization": "ah yeah yeah yeah"
+      },
+      {
+        "time": 33.01,
+        "end": 39.31,
+        "type": "singer",
+        "lineId": "l005",
+        "ko": "봄날 같은 그댄 예뻐요",
+        "phonetic": "碰那兒 卡疼 可待 耶波優",
+        "translation": "如春日般的你很美",
+        "romanization": "bomnal gateun geudaen yeppeoyo"
+      },
+      {
+        "time": 37.75,
+        "end": 39.25,
+        "type": "fan",
+        "lineId": "c005",
+        "ko": "좋아요",
+        "phonetic": "秋阿優",
+        "translation": "喜歡你",
+        "romanization": "joayo"
+      },
+      {
+        "time": 39.43,
+        "end": 45.51,
+        "type": "singer",
+        "lineId": "l006",
+        "ko": "어떡하면 내게 올까요",
+        "phonetic": "歐多卡喵 內給 歐兒嘎優",
+        "translation": "要怎麼做你才會來到我身邊",
+        "romanization": "eotteokhamyeon naege olkkayo"
+      },
+      {
+        "time": 43.75,
+        "end": 45.4,
+        "type": "fan",
+        "lineId": "c006",
+        "ko": "이러는",
+        "phonetic": "一肉嫩",
+        "translation": "這樣的",
+        "romanization": "ireoneun"
+      },
+      {
+        "time": 45.63,
+        "end": 48.47,
+        "type": "singer",
+        "lineId": "l007",
+        "ko": "내 모습이 쑥스럽고",
+        "phonetic": "內 摸素比 蘇斯樓勾",
+        "translation": "即使我的模樣有些害羞",
+        "romanization": "nae moseubi ssukseureopgo"
+      },
+      {
+        "time": 48.59,
+        "end": 52.08,
+        "type": "singer",
+        "lineId": "l008",
+        "ko": "간지러워도 어쩔 수 없죠",
+        "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+        "translation": "又讓人難為情，也沒有辦法",
+        "romanization": "ganjireowodo eojjeol su eopjyo"
+      },
+      {
+        "time": 52.2,
+        "end": 55.22,
+        "type": "singer",
+        "lineId": "l009",
+        "ko": "그댈 사랑해요 baby",
+        "phonetic": "可待兒 撒郎嘿優 baby",
+        "translation": "我愛你，baby",
+        "romanization": "geudael saranghaeyo baby"
+      },
+      {
+        "time": 55.34,
+        "end": 61.67,
+        "type": "singer",
+        "lineId": "l010",
+        "ko": "눈뜨면 생각나는 사람이",
+        "phonetic": "嫩特喵 森剛那嫩 撒拉米",
+        "translation": "睜開眼就會想起的人",
+        "romanization": "nuntteumyeon saenggangnaneun sarami"
+      },
+      {
+        "time": 59.55,
+        "end": 61.3,
+        "type": "fan",
+        "lineId": "c007",
+        "ko": "ah yeah yeah yeah",
+        "phonetic": "ah yeah yeah yeah",
+        "translation": "ah yeah yeah yeah",
+        "romanization": "ah yeah yeah yeah"
+      },
+      {
+        "time": 61.79,
+        "end": 68.07,
+        "type": "singer",
+        "lineId": "l011",
+        "ko": "그대란 걸 그대는 알까요",
+        "phonetic": "可待藍 勾兒 可待嫩 阿兒嘎優",
+        "translation": "你知道那個人就是你嗎",
+        "romanization": "geudaeran geol geudaeneun alkkayo"
+      },
+      {
+        "time": 65.95,
+        "end": 67.75,
+        "type": "fan",
+        "lineId": "c008",
+        "ko": "ah yeah yeah yeah",
+        "phonetic": "ah yeah yeah yeah",
+        "translation": "ah yeah yeah yeah",
+        "romanization": "ah yeah yeah yeah"
+      },
+      {
+        "time": 68.19,
+        "end": 71.22,
+        "type": "singer",
+        "lineId": "l012",
+        "ko": "모른 체하지 마요",
+        "phonetic": "摸冷 切哈基 馬優",
+        "translation": "請不要裝作不知道",
+        "romanization": "moreun chehaji mayo"
+      },
+      {
+        "time": 69.9,
+        "end": 71.1,
+        "type": "fan",
+        "lineId": "c009",
+        "ko": "도경수",
+        "phonetic": "Doh Kyung soo",
+        "translation": "都敬秀",
+        "romanization": "Do Kyung-soo"
+      },
+      {
+        "time": 71.34,
+        "end": 73.26,
+        "type": "singer",
+        "lineId": "l013",
+        "ko": "다 알고 있잖아요",
+        "phonetic": "打 阿兒勾 一加那優",
+        "translation": "你明明全都知道",
+        "romanization": "da algo itjanayo"
+      },
+      {
+        "time": 73.38,
+        "end": 80.9,
+        "type": "singer",
+        "lineId": "l014",
+        "ko": "Oh maybe, baby",
+        "phonetic": "Oh maybe, baby",
+        "translation": "Oh maybe, baby",
+        "romanization": "Oh maybe, baby"
+      },
+      {
+        "time": 77.25,
+        "end": 79.4,
+        "type": "fan",
+        "lineId": "c010",
+        "ko": "ah yeah yeah yeah",
+        "phonetic": "ah yeah yeah yeah",
+        "translation": "ah yeah yeah yeah",
+        "romanization": "ah yeah yeah yeah"
+      },
+      {
+        "time": 81.02,
+        "end": 87.31,
+        "type": "singer",
+        "lineId": "l015",
+        "ko": "매일 봐도 그댄 예뻐요",
+        "phonetic": "梅一兒 波阿都 可待 耶波優",
+        "translation": "每天看你仍然很美",
+        "romanization": "maeil bwado geudaen yeppeoyo"
+      },
+      {
+        "time": 85.8,
+        "end": 87.25,
+        "type": "fan",
+        "lineId": "c011",
+        "ko": "좋아요",
+        "phonetic": "秋阿優",
+        "translation": "喜歡你",
+        "romanization": "joayo"
+      },
+      {
+        "time": 87.43,
+        "end": 93.5,
+        "type": "singer",
+        "lineId": "l016",
+        "ko": "어떡하면 내게 올까요",
+        "phonetic": "歐多卡喵 內給 歐兒嘎優",
+        "translation": "要怎麼做你才會來到我身邊",
+        "romanization": "eotteokhamyeon naege olkkayo"
+      },
+      {
+        "time": 91.75,
+        "end": 93.4,
+        "type": "fan",
+        "lineId": "c012",
+        "ko": "이러는",
+        "phonetic": "一肉嫩",
+        "translation": "這樣的",
+        "romanization": "ireoneun"
+      },
+      {
+        "time": 93.62,
+        "end": 96.47,
+        "type": "singer",
+        "lineId": "l017",
+        "ko": "내 모습이 쑥스럽고",
+        "phonetic": "內 摸素比 蘇斯樓勾",
+        "translation": "即使我的模樣有些害羞",
+        "romanization": "nae moseubi ssukseureopgo"
+      },
+      {
+        "time": 96.59,
+        "end": 100.08,
+        "type": "singer",
+        "lineId": "l018",
+        "ko": "간지러워도 어쩔 수 없죠",
+        "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+        "translation": "又讓人難為情，也沒有辦法",
+        "romanization": "ganjireowodo eojjeol su eopjyo"
+      },
+      {
+        "time": 100.2,
+        "end": 103.73,
+        "type": "singer",
+        "lineId": "l019",
+        "ko": "내 사랑이 돼요 baby",
+        "phonetic": "內 撒郎依 對優 baby",
+        "translation": "成為我的愛吧，baby",
+        "romanization": "nae sarangi dwaeyo baby"
+      },
+      {
+        "time": 103.85,
+        "end": 106.92,
+        "type": "singer",
+        "lineId": "l020",
+        "ko": "동네 꽃집을 찾아",
+        "phonetic": "東內 勾基朋 擦加",
+        "translation": "尋找附近的花店",
+        "romanization": "dongne kkotjibeul chaja"
+      },
+      {
+        "time": 107.04,
+        "end": 111.37,
+        "type": "singer",
+        "lineId": "l021",
+        "ko": "그대에게 주고 싶은 꽃",
+        "phonetic": "可待耶給 啾勾 西朋 勾",
+        "translation": "想送給你的花",
+        "romanization": "geudaeege jugo sipeun kkot"
+      },
+      {
+        "time": 111.49,
+        "end": 116.04,
+        "type": "singer",
+        "lineId": "l022",
+        "ko": "아무리 고민해도",
+        "phonetic": "阿目里 勾民嘿都",
+        "translation": "不管怎麼苦惱",
+        "romanization": "amuri gominhaedo"
+      },
+      {
+        "time": 116.16,
+        "end": 119.65,
+        "type": "singer",
+        "lineId": "l023",
+        "ko": "아는 꽃이 장미밖에 없어",
+        "phonetic": "阿嫩 勾七 江米巴給 歐搜",
+        "translation": "我認識的花卻只有玫瑰",
+        "romanization": "aneun kkochi jangmibakke eopseo"
+      },
+      {
+        "time": 119.77,
+        "end": 123.21,
+        "type": "singer",
+        "lineId": "l024",
+        "ko": "용기 내 한가득 품에 담아",
+        "phonetic": "勇氣 內 漢嘎得 普梅 打馬",
+        "translation": "鼓起勇氣，懷裡抱得滿滿",
+        "romanization": "yonggi nae hangadeuk pume dama"
+      },
+      {
+        "time": 123.33,
+        "end": 128.86,
+        "type": "singer",
+        "lineId": "l025",
+        "ko": "그대에게 가고 있어요",
+        "phonetic": "可待耶給 卡勾 一搜優",
+        "translation": "正朝著你走去",
+        "romanization": "geudaeege gago isseoyo"
+      },
+      {
+        "time": 126.25,
+        "end": 128.4,
+        "type": "fan",
+        "lineId": "c013",
+        "ko": "ah yeah yeah yeah",
+        "phonetic": "ah yeah yeah yeah",
+        "translation": "ah yeah yeah yeah",
+        "romanization": "ah yeah yeah yeah"
+      },
+      {
+        "time": 128.98,
+        "end": 135.27,
+        "type": "singer",
+        "lineId": "l026",
+        "ko": "장미보다 그댄 예뻐요",
+        "phonetic": "江米波打 可待 耶波優",
+        "translation": "你比玫瑰更美",
+        "romanization": "jangmiboda geudaen yeppeoyo"
+      },
+      {
+        "time": 133.8,
+        "end": 135.2,
+        "type": "fan",
+        "lineId": "c014",
+        "ko": "사실은",
+        "phonetic": "撒吸冷",
+        "translation": "其實",
+        "romanization": "sashireun"
+      },
+      {
+        "time": 135.39,
+        "end": 141.47,
+        "type": "singer",
+        "lineId": "l027",
+        "ko": "말로 표현을 잘 못해요",
+        "phonetic": "馬兒樓 飄現呢 加兒 摸嘿優",
+        "translation": "我不太會用言語表達",
+        "romanization": "mallo pyohyeoneul jal mothaeyo"
+      },
+      {
+        "time": 139.7,
+        "end": 141.4,
+        "type": "fan",
+        "lineId": "c015",
+        "ko": "이러는",
+        "phonetic": "一肉嫩",
+        "translation": "這樣的",
+        "romanization": "ireoneun"
+      },
+      {
+        "time": 141.59,
+        "end": 144.46,
+        "type": "singer",
+        "lineId": "l028",
+        "ko": "내 모습이 쑥스럽고",
+        "phonetic": "內 摸素比 蘇斯樓勾",
+        "translation": "即使我的模樣有些害羞",
+        "romanization": "nae moseubi ssukseureopgo"
+      },
+      {
+        "time": 144.58,
+        "end": 148.15,
+        "type": "singer",
+        "lineId": "l029",
+        "ko": "간지러워도 어쩔 수 없죠",
+        "phonetic": "看機樓我都 歐啾兒 蘇 歐啾",
+        "translation": "又讓人難為情，也沒有辦法",
+        "romanization": "ganjireowodo eojjeol su eopjyo"
+      },
+      {
+        "time": 148.27,
+        "end": 151.15,
+        "type": "singer",
+        "lineId": "l030",
+        "ko": "오늘부터 우린 lover",
+        "phonetic": "歐呢不偷 屋林 lover",
+        "translation": "從今天起我們就是戀人",
+        "romanization": "oneulbuteo urin lover"
+      }
+    ]
   },
   {
     "id": "concert-06-wonder",
