@@ -10838,25 +10838,2415 @@ window.CHEER_SEED=[
     "id": "concert-19-that-s-okay",
     "artist": "都敬秀 D.O.",
     "title": "괜찮아도 괜찮아 (That's okay)",
-    "album": "演唱會歌單",
+    "album": "That's okay - Single",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "tutorial",
+        "name": "Doh it！台灣應援團隊教學",
+        "kind": "tutorial",
+        "youtube": "W3qnKPQAWLk",
+        "sourceUrl": "https://www.youtube.com/watch?v=W3qnKPQAWLk",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 4.49,
+            "end": 8.13,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "숱하게 스쳐간",
+            "phonetic": "蘇他給 斯秋甘",
+            "translation": "無數次掠過",
+            "romanization": "suthage seuchyeogan"
+          },
+          {
+            "time": 8.21,
+            "end": 11.92,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "감정들에 무뎌지는 감각",
+            "phonetic": "甘炯得雷 木丟基嫩 甘嘎",
+            "translation": "對情感逐漸麻木的感覺",
+            "romanization": "gamjeongdeure mudyeojineun gamgak"
+          },
+          {
+            "time": 12,
+            "end": 14.94,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "언제부턴가 익숙해져 버린",
+            "phonetic": "翁接不通嘎 一蘇給啾 波林",
+            "translation": "不知從何時開始變得習慣",
+            "romanization": "eonjebuteonga iksukhaejyeo beorin"
+          },
+          {
+            "time": 15.02,
+            "end": 19.48,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "마음을 숨기는 법들 Oh oh oh",
+            "phonetic": "馬恩木 孫基嫩 波得 Oh oh oh",
+            "translation": "那些隱藏內心的方法",
+            "romanization": "maeumeul sumgineun beopdeul Oh oh oh"
+          },
+          {
+            "time": 19.56,
+            "end": 22.98,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "난 어디쯤에 와 있나",
+            "phonetic": "南 歐迪之美 哇 因那",
+            "translation": "我走到哪裡了呢",
+            "romanization": "nan eodijjeume wa itna"
+          },
+          {
+            "time": 23.06,
+            "end": 26.82,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "앞만 보고 달려오기만 했던",
+            "phonetic": "安滿 波勾 達留歐基滿 黑東",
+            "translation": "一路只顧著向前奔跑",
+            "romanization": "apman bogo dallyeoogiman haetdeon"
+          },
+          {
+            "time": 26.9,
+            "end": 29.84,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "돌아보는 것도 왠지 겁이 나",
+            "phonetic": "偷拉波嫩 勾都 溫基 勾比 那",
+            "translation": "不知為何連回頭看都害怕",
+            "romanization": "doraboneun geotdo waenji geobi na"
+          },
+          {
+            "time": 29.92,
+            "end": 32.19,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "미뤄 둔 얘기들",
+            "phonetic": "米囉 敦 耶基得",
+            "translation": "那些被擱置的話",
+            "romanization": "mirwo dun yaegideul"
+          },
+          {
+            "time": 32.27,
+            "end": 35.27,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "시간이 가듯 내 안엔",
+            "phonetic": "西甘尼 卡特 內 安嫩",
+            "translation": "就像時間流逝，在我心裡",
+            "romanization": "sigani gadeut nae anen"
+          },
+          {
+            "time": 35.35,
+            "end": 37.18,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "행복했었던 때론",
+            "phonetic": "亨波給搜東 待龍",
+            "translation": "曾經幸福的時候",
+            "romanization": "haengbokhaesseotdeon ttaeron"
+          },
+          {
+            "time": 37.26,
+            "end": 40.71,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "가슴이 저릴 만큼 눈물겨운 날도",
+            "phonetic": "卡斯米 啾里兒 滿肯 努木勾溫 那兒都",
+            "translation": "也有心痛得令人落淚的日子",
+            "romanization": "gaseumi jeoril mankeum nunmulgyeoun naldo"
+          },
+          {
+            "time": 40.79,
+            "end": 44.09,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "매일 같이 뜨고 지는 태양과",
+            "phonetic": "梅一兒 卡七 特勾 基嫩 太陽瓜",
+            "translation": "如同每天升起又落下的太陽",
+            "romanization": "maeil gachi tteugo jineun taeyanggwa"
+          },
+          {
+            "time": 44.17,
+            "end": 47.81,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "저 달처럼 자연스레 보내",
+            "phonetic": "啾 達秋龍 加永斯雷 波內",
+            "translation": "和那月亮一樣自然地送走",
+            "romanization": "jeo dalcheoreom jayeonseure bonae"
+          },
+          {
+            "time": 47.89,
+            "end": 51.55,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "때론 울고 (A-yo) 때론 웃고 (A-yo)",
+            "phonetic": "待龍 屋兒勾 A-yo 待龍 屋勾 A-yo",
+            "translation": "有時哭泣，有時歡笑",
+            "romanization": "ttaeron ulgo A-yo ttaeron utgo A-yo",
+            "segments": [
+              {
+                "text": "때론 울고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 때론 웃고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 51.63,
+            "end": 54.87,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "기대하고 (A-yo) 아파하지 (A-yo)",
+            "phonetic": "基代哈勾 A-yo 阿帕哈基 A-yo",
+            "translation": "懷抱期待，也會痛苦",
+            "romanization": "gidaehago A-yo apahaji A-yo",
+            "segments": [
+              {
+                "text": "기대하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 아파하지 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 54.95,
+            "end": 58.95,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "다시 설레고 (A-yo) 무뎌지고 (A-yo)",
+            "phonetic": "打西 搜雷勾 A-yo 木丟基勾 A-yo",
+            "translation": "再次心動，也漸漸麻木",
+            "romanization": "dasi seollego A-yo mudyeojigo A-yo",
+            "segments": [
+              {
+                "text": "다시 설레고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 무뎌지고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 59.03,
+            "end": 62.41,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "마음이 가는 대로 있는 그대로",
+            "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+            "translation": "隨心而行，保持原本的樣子",
+            "romanization": "maeumi ganeun daero inneun geudaero"
+          },
+          {
+            "time": 62.49,
+            "end": 64.6,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "수많은 별이 그랬듯이",
+            "phonetic": "蘇馬嫩 波里 可雷特西",
+            "translation": "就像無數星星一直以來那樣",
+            "romanization": "sumaneun byeori geuraetdeusi"
+          },
+          {
+            "time": 64.68,
+            "end": 66.45,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "언제나 같은 자리",
+            "phonetic": "翁接那 卡吞 加里",
+            "translation": "永遠在同一個位置",
+            "romanization": "eonjena gateun jari"
+          },
+          {
+            "time": 66.53,
+            "end": 70.5,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "제 몫의 빛으로 환하게 비출 테니",
+            "phonetic": "接 某塞 比秋樓 煥哈給 比秋兒 特尼",
+            "translation": "會以屬於自己的光芒明亮照耀",
+            "romanization": "je moksui bicheuro hwanhage bichul teni"
+          },
+          {
+            "time": 70.58,
+            "end": 73.83,
+            "type": "singer",
+            "lineId": "l020",
+            "ko": "숨기지 말고 너를 보여 줄래 편히",
+            "phonetic": "孫基基 馬兒勾 諾冷 波優 揪雷 拼尼",
+            "translation": "不要隱藏，能自在地讓我看見你嗎",
+            "romanization": "sumgiji malgo neoreul boyeo jullae pyeonhi"
+          },
+          {
+            "time": 73.91,
+            "end": 85.94,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "네 모습 그대로 그래 괜찮아 괜찮아도",
+            "phonetic": "內 某森 可待樓 可雷 肯洽拿 肯洽拿都",
+            "translation": "就照你原本的樣子，沒關係，即使如此也沒關係",
+            "romanization": "ne moseup geudaero geurae gwaenchana gwaenchanado",
+            "segments": [
+              {
+                "text": "네 모습 그대로 그래 ",
+                "cheer": false
+              },
+              {
+                "text": "괜찮아 괜찮아",
+                "cheer": true
+              },
+              {
+                "text": "도",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 86.02,
+            "end": 89.52,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "오늘 난 처음으로",
+            "phonetic": "歐嫩 南 秋恩木樓",
+            "translation": "今天我第一次",
+            "romanization": "oneul nan cheoeumeuro"
+          },
+          {
+            "time": 89.6,
+            "end": 93.36,
+            "type": "singer",
+            "lineId": "l023",
+            "ko": "솔직한 내 마음을 마주해",
+            "phonetic": "搜基看 內 馬恩木 馬秋嘿",
+            "translation": "坦然面對自己真實的心",
+            "romanization": "soljikhan nae maeumeul majuhae"
+          },
+          {
+            "time": 93.44,
+            "end": 96.81,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "거울 앞에 서는 것도 머뭇대",
+            "phonetic": "勾屋 阿配 搜嫩 勾都 某木代",
+            "translation": "就連站在鏡子前也躊躇",
+            "romanization": "geoul ape seoneun geotdo meomutdae"
+          },
+          {
+            "time": 96.89,
+            "end": 100.07,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "이 표정은 또 왜 이리도 어색해",
+            "phonetic": "依 飄炯恩 偷 威 依里都 歐塞給",
+            "translation": "這表情怎麼又如此生疏",
+            "romanization": "i pyojeongeun tto wae irido eosaekhae"
+          },
+          {
+            "time": 100.15,
+            "end": 104.14,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "아름다운 건 늘 소중하고",
+            "phonetic": "阿冷打溫 公 嫩 搜中哈勾",
+            "translation": "美麗的事物總是珍貴",
+            "romanization": "areumdaun geon neul sojunghago"
+          },
+          {
+            "time": 104.22,
+            "end": 107.89,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "잠시 머물다 아득히 멀어져도",
+            "phonetic": "江西 某木達 阿得西 某囉啾都",
+            "translation": "即使短暫停留後遙遠離去",
+            "romanization": "jamsi meomulda adeukhi meoreojyeodo"
+          },
+          {
+            "time": 107.97,
+            "end": 109.79,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "늘 마주 보듯 평범한",
+            "phonetic": "嫩 馬秋 波特 平波滿",
+            "translation": "如同總是相望般平凡",
+            "romanization": "neul maju bodeut pyeongbeomhan"
+          },
+          {
+            "time": 109.87,
+            "end": 113.51,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "일상을 채울 마음의 눈",
+            "phonetic": "一兒桑恩 切屋兒 馬恩美 努",
+            "translation": "填滿日常的心靈之眼",
+            "romanization": "ilsangeul chaeul maeumui nun"
+          },
+          {
+            "time": 113.59,
+            "end": 116.53,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "그 안에 감춰 둔 외로움도",
+            "phonetic": "可 安內 甘秋 敦 威樓恩都",
+            "translation": "藏在其中的孤獨也好",
+            "romanization": "geu ane gamchwo dun oeroumdo"
+          },
+          {
+            "time": 116.61,
+            "end": 119.1,
+            "type": "singer",
+            "lineId": "l031",
+            "ko": "잠시 머물 수 있게 해",
+            "phonetic": "江西 某木兒 蘇 一給 嘿",
+            "translation": "讓它能暫時停留",
+            "romanization": "jamsi meomul su itge hae"
+          },
+          {
+            "time": 119.18,
+            "end": 120.97,
+            "type": "singer",
+            "lineId": "l032",
+            "ko": "그저 바라봐",
+            "phonetic": "可啾 帕拉波哇",
+            "translation": "只要靜靜看著",
+            "romanization": "geujeo barabwa"
+          },
+          {
+            "time": 121.05,
+            "end": 124.27,
+            "type": "singer",
+            "lineId": "l033",
+            "ko": "부드러운 바람이 불면",
+            "phonetic": "不得樓溫 帕藍米 不兒謬",
+            "translation": "當柔和的風吹起",
+            "romanization": "budeureoun barami bulmyeon"
+          },
+          {
+            "time": 124.35,
+            "end": 128.49,
+            "type": "singer",
+            "lineId": "l034",
+            "ko": "마음을 열어 지나갈 하루야",
+            "phonetic": "馬恩木 優囉 基那嘎兒 哈路呀",
+            "translation": "敞開心扉，這一天終會過去",
+            "romanization": "maeumeul yeoreo jinagal haruya"
+          },
+          {
+            "time": 128.57,
+            "end": 132.78,
+            "type": "singer",
+            "lineId": "l035",
+            "ko": "때론 울고 (A-yo) 때론 웃고 (A-yo)",
+            "phonetic": "待龍 屋兒勾 A-yo 待龍 屋勾 A-yo",
+            "translation": "有時哭泣，有時歡笑",
+            "romanization": "ttaeron ulgo A-yo ttaeron utgo A-yo",
+            "segments": [
+              {
+                "text": "때론 울고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 때론 웃고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 132.86,
+            "end": 136.13,
+            "type": "singer",
+            "lineId": "l036",
+            "ko": "기대하고 (A-yo) 아파하지 (A-yo)",
+            "phonetic": "基代哈勾 A-yo 阿帕哈基 A-yo",
+            "translation": "懷抱期待，也會痛苦",
+            "romanization": "gidaehago A-yo apahaji A-yo",
+            "segments": [
+              {
+                "text": "기대하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 아파하지 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 136.21,
+            "end": 140.18,
+            "type": "singer",
+            "lineId": "l037",
+            "ko": "다시 설레고 (A-yo) 무뎌지고 (A-yo)",
+            "phonetic": "打西 搜雷勾 A-yo 木丟基勾 A-yo",
+            "translation": "再次心動，也漸漸麻木",
+            "romanization": "dasi seollego A-yo mudyeojigo A-yo",
+            "segments": [
+              {
+                "text": "다시 설레고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 무뎌지고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 140.26,
+            "end": 143.46,
+            "type": "singer",
+            "lineId": "l038",
+            "ko": "마음이 가는 대로 있는 그대로",
+            "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+            "translation": "隨心而行，保持原本的樣子",
+            "romanization": "maeumi ganeun daero inneun geudaero"
+          },
+          {
+            "time": 143.54,
+            "end": 145.81,
+            "type": "singer",
+            "lineId": "l039",
+            "ko": "수많은 별이 그랬듯이",
+            "phonetic": "蘇馬嫩 波里 可雷特西",
+            "translation": "就像無數星星一直以來那樣",
+            "romanization": "sumaneun byeori geuraetdeusi"
+          },
+          {
+            "time": 145.89,
+            "end": 147.37,
+            "type": "singer",
+            "lineId": "l040",
+            "ko": "언제나 같은 자리",
+            "phonetic": "翁接那 卡吞 加里",
+            "translation": "永遠在同一個位置",
+            "romanization": "eonjena gateun jari"
+          },
+          {
+            "time": 147.45,
+            "end": 151.51,
+            "type": "singer",
+            "lineId": "l041",
+            "ko": "제 몫의 빛으로 환하게 비출 테니",
+            "phonetic": "接 某塞 比秋樓 煥哈給 比秋兒 特尼",
+            "translation": "會以屬於自己的光芒明亮照耀",
+            "romanization": "je moksui bicheuro hwanhage bichul teni"
+          },
+          {
+            "time": 151.59,
+            "end": 154.91,
+            "type": "singer",
+            "lineId": "l042",
+            "ko": "숨기지 말고 너를 보여 줄래 편히",
+            "phonetic": "孫基基 馬兒勾 諾冷 波優 揪雷 拼尼",
+            "translation": "不要隱藏，能自在地讓我看見你嗎",
+            "romanization": "sumgiji malgo neoreul boyeo jullae pyeonhi"
+          },
+          {
+            "time": 154.99,
+            "end": 159.78,
+            "type": "singer",
+            "lineId": "l043",
+            "ko": "네 모습 그대로 그래 괜찮아 괜찮아도",
+            "phonetic": "內 某森 可待樓 可雷 肯洽拿 肯洽拿都",
+            "translation": "就照你原本的樣子，沒關係，即使如此也沒關係",
+            "romanization": "ne moseup geudaero geurae gwaenchana gwaenchanado",
+            "segments": [
+              {
+                "text": "네 모습 그대로 그래 ",
+                "cheer": false
+              },
+              {
+                "text": "괜찮아 괜찮아",
+                "cheer": true
+              },
+              {
+                "text": "도",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 159.86,
+            "end": 166.77,
+            "type": "singer",
+            "lineId": "l044",
+            "ko": "두 손에 가득 채워질 추억들은 Oh oh oh",
+            "phonetic": "吐 搜內 卡得 切我基兒 秋歐得恩 Oh oh oh",
+            "translation": "將裝滿雙手的回憶",
+            "romanization": "du sone gadeuk chaewojil chueokdeureun Oh oh oh"
+          },
+          {
+            "time": 166.85,
+            "end": 170.5,
+            "type": "singer",
+            "lineId": "l045",
+            "ko": "소중한 우리 이야기",
+            "phonetic": "搜中韓 屋里 依呀基",
+            "translation": "是我們珍貴的故事",
+            "romanization": "sojunghan uri iyagi"
+          },
+          {
+            "time": 170.58,
+            "end": 174.56,
+            "type": "singer",
+            "lineId": "l046",
+            "ko": "진심이 담긴 마음이",
+            "phonetic": "今西米 譚金 馬恩米",
+            "translation": "若這顆盛載真心的心",
+            "romanization": "jinsimi damgin maeumi"
+          },
+          {
+            "time": 174.64,
+            "end": 180.8,
+            "type": "singer",
+            "lineId": "l047",
+            "ko": "시간이 지나 다시 기억할 수 있다면",
+            "phonetic": "西甘尼 基那 打西 基歐卡兒 蘇 一打謬",
+            "translation": "在時間過去後仍能再次記起",
+            "romanization": "sigani jina dasi gieokhal su itdamyeon"
+          },
+          {
+            "time": 180.88,
+            "end": 184.12,
+            "type": "singer",
+            "lineId": "l048",
+            "ko": "말할 수 있을까",
+            "phonetic": "馬拉兒 蘇 一斯兒嘎",
+            "translation": "是否能夠說出口",
+            "romanization": "malhal su isseulkka"
+          },
+          {
+            "time": 184.2,
+            "end": 187.84,
+            "type": "singer",
+            "lineId": "l049",
+            "ko": "너도 행복했다고",
+            "phonetic": "諾都 亨波給打勾",
+            "translation": "你也曾經幸福過",
+            "romanization": "neodo haengbokhaetdago"
+          },
+          {
+            "time": 187.92,
+            "end": 191.8,
+            "type": "singer",
+            "lineId": "l050",
+            "ko": "너와 울고 (A-yo) 같이 웃고 (A-yo)",
+            "phonetic": "諾哇 屋兒勾 A-yo 卡七 屋勾 A-yo",
+            "translation": "與你一同哭泣、一同歡笑",
+            "romanization": "neowa ulgo A-yo gachi utgo A-yo",
+            "segments": [
+              {
+                "text": "너와 울고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 같이 웃고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 191.88,
+            "end": 195.1,
+            "type": "singer",
+            "lineId": "l051",
+            "ko": "기대하고 (A-yo) 아파했지 (A-yo)",
+            "phonetic": "基代哈勾 A-yo 阿帕黑基 A-yo",
+            "translation": "曾懷抱期待，也曾痛苦",
+            "romanization": "gidaehago A-yo apahaetji A-yo",
+            "segments": [
+              {
+                "text": "기대하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 아파했지 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 195.18,
+            "end": 199.18,
+            "type": "singer",
+            "lineId": "l052",
+            "ko": "모든 걸 쏟고 (A-yo) 사랑하고 (A-yo)",
+            "phonetic": "某登 勾兒 搜勾 A-yo 撒浪哈勾 A-yo",
+            "translation": "傾注一切，也曾相愛",
+            "romanization": "modeun geol ssotgo A-yo saranghago A-yo",
+            "segments": [
+              {
+                "text": "모든 걸 쏟고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 사랑하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 199.26,
+            "end": 202.6,
+            "type": "singer",
+            "lineId": "l053",
+            "ko": "마음이 가는 대로 있는 그대로",
+            "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+            "translation": "隨心而行，保持原本的樣子",
+            "romanization": "maeumi ganeun daero inneun geudaero"
+          },
+          {
+            "time": 202.68,
+            "end": 204.75,
+            "type": "singer",
+            "lineId": "l054",
+            "ko": "말하지 못할 고민거리",
+            "phonetic": "馬拉基 某他兒 勾民勾里",
+            "translation": "說不出口的煩惱",
+            "romanization": "malhaji mothal gominggeori"
+          },
+          {
+            "time": 204.83,
+            "end": 206.46,
+            "type": "singer",
+            "lineId": "l055",
+            "ko": "깊게 상처 난 자리",
+            "phonetic": "基給 桑秋 南 加里",
+            "translation": "深深受傷的位置",
+            "romanization": "gipge sangcheo nan jari"
+          },
+          {
+            "time": 206.54,
+            "end": 210.56,
+            "type": "singer",
+            "lineId": "l056",
+            "ko": "늘 같은 속도로 흘러가는 시간이",
+            "phonetic": "嫩 卡吞 搜都樓 赫樓卡嫩 西甘尼",
+            "translation": "始終以相同速度流逝的時間",
+            "romanization": "neul gateun sokdoro heulleoganeun sigani"
+          },
+          {
+            "time": 210.64,
+            "end": 213.87,
+            "type": "singer",
+            "lineId": "l057",
+            "ko": "언제나 그랬듯이 씻어 내 줄 테니",
+            "phonetic": "翁接那 可雷特西 西搜 內 揪兒 特尼",
+            "translation": "會如往常般將一切洗去",
+            "romanization": "eonjena geuraetdeusi ssiseo nae jul teni"
+          },
+          {
+            "time": 213.95,
+            "end": 220.92,
+            "type": "singer",
+            "lineId": "l058",
+            "ko": "흐르듯 살아도 그냥 괜찮아 괜찮아도",
+            "phonetic": "赫冷特 撒拉都 可娘 肯洽拿 肯洽拿都",
+            "translation": "順其自然地生活也沒關係，即使如此也沒關係",
+            "romanization": "heureudeut sarado geunyang gwaenchana gwaenchanado",
+            "segments": [
+              {
+                "text": "흐르듯 살아도 그냥 ",
+                "cheer": false
+              },
+              {
+                "text": "괜찮아 괜찮아",
+                "cheer": true
+              },
+              {
+                "text": "도",
+                "cheer": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "original",
+        "name": "SMTOWN 官方 MV",
+        "kind": "original",
+        "youtube": "j2aQ_NqeTNw",
+        "sourceUrl": "https://www.youtube.com/watch?v=j2aQ_NqeTNw",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 4.49,
+            "end": 8.13,
+            "type": "singer",
+            "lineId": "l000",
+            "ko": "숱하게 스쳐간",
+            "phonetic": "蘇他給 斯秋甘",
+            "translation": "無數次掠過",
+            "romanization": "suthage seuchyeogan"
+          },
+          {
+            "time": 8.21,
+            "end": 11.92,
+            "type": "singer",
+            "lineId": "l001",
+            "ko": "감정들에 무뎌지는 감각",
+            "phonetic": "甘炯得雷 木丟基嫩 甘嘎",
+            "translation": "對情感逐漸麻木的感覺",
+            "romanization": "gamjeongdeure mudyeojineun gamgak"
+          },
+          {
+            "time": 12,
+            "end": 14.94,
+            "type": "singer",
+            "lineId": "l002",
+            "ko": "언제부턴가 익숙해져 버린",
+            "phonetic": "翁接不通嘎 一蘇給啾 波林",
+            "translation": "不知從何時開始變得習慣",
+            "romanization": "eonjebuteonga iksukhaejyeo beorin"
+          },
+          {
+            "time": 15.02,
+            "end": 19.48,
+            "type": "singer",
+            "lineId": "l003",
+            "ko": "마음을 숨기는 법들 Oh oh oh",
+            "phonetic": "馬恩木 孫基嫩 波得 Oh oh oh",
+            "translation": "那些隱藏內心的方法",
+            "romanization": "maeumeul sumgineun beopdeul Oh oh oh"
+          },
+          {
+            "time": 19.56,
+            "end": 22.98,
+            "type": "singer",
+            "lineId": "l004",
+            "ko": "난 어디쯤에 와 있나",
+            "phonetic": "南 歐迪之美 哇 因那",
+            "translation": "我走到哪裡了呢",
+            "romanization": "nan eodijjeume wa itna"
+          },
+          {
+            "time": 23.06,
+            "end": 26.82,
+            "type": "singer",
+            "lineId": "l005",
+            "ko": "앞만 보고 달려오기만 했던",
+            "phonetic": "安滿 波勾 達留歐基滿 黑東",
+            "translation": "一路只顧著向前奔跑",
+            "romanization": "apman bogo dallyeoogiman haetdeon"
+          },
+          {
+            "time": 26.9,
+            "end": 29.84,
+            "type": "singer",
+            "lineId": "l006",
+            "ko": "돌아보는 것도 왠지 겁이 나",
+            "phonetic": "偷拉波嫩 勾都 溫基 勾比 那",
+            "translation": "不知為何連回頭看都害怕",
+            "romanization": "doraboneun geotdo waenji geobi na"
+          },
+          {
+            "time": 29.92,
+            "end": 32.19,
+            "type": "singer",
+            "lineId": "l007",
+            "ko": "미뤄 둔 얘기들",
+            "phonetic": "米囉 敦 耶基得",
+            "translation": "那些被擱置的話",
+            "romanization": "mirwo dun yaegideul"
+          },
+          {
+            "time": 32.27,
+            "end": 35.27,
+            "type": "singer",
+            "lineId": "l008",
+            "ko": "시간이 가듯 내 안엔",
+            "phonetic": "西甘尼 卡特 內 安嫩",
+            "translation": "就像時間流逝，在我心裡",
+            "romanization": "sigani gadeut nae anen"
+          },
+          {
+            "time": 35.35,
+            "end": 37.18,
+            "type": "singer",
+            "lineId": "l009",
+            "ko": "행복했었던 때론",
+            "phonetic": "亨波給搜東 待龍",
+            "translation": "曾經幸福的時候",
+            "romanization": "haengbokhaesseotdeon ttaeron"
+          },
+          {
+            "time": 37.26,
+            "end": 40.71,
+            "type": "singer",
+            "lineId": "l010",
+            "ko": "가슴이 저릴 만큼 눈물겨운 날도",
+            "phonetic": "卡斯米 啾里兒 滿肯 努木勾溫 那兒都",
+            "translation": "也有心痛得令人落淚的日子",
+            "romanization": "gaseumi jeoril mankeum nunmulgyeoun naldo"
+          },
+          {
+            "time": 40.79,
+            "end": 44.09,
+            "type": "singer",
+            "lineId": "l011",
+            "ko": "매일 같이 뜨고 지는 태양과",
+            "phonetic": "梅一兒 卡七 特勾 基嫩 太陽瓜",
+            "translation": "如同每天升起又落下的太陽",
+            "romanization": "maeil gachi tteugo jineun taeyanggwa"
+          },
+          {
+            "time": 44.17,
+            "end": 47.81,
+            "type": "singer",
+            "lineId": "l012",
+            "ko": "저 달처럼 자연스레 보내",
+            "phonetic": "啾 達秋龍 加永斯雷 波內",
+            "translation": "和那月亮一樣自然地送走",
+            "romanization": "jeo dalcheoreom jayeonseure bonae"
+          },
+          {
+            "time": 47.89,
+            "end": 51.55,
+            "type": "singer",
+            "lineId": "l013",
+            "ko": "때론 울고 (A-yo) 때론 웃고 (A-yo)",
+            "phonetic": "待龍 屋兒勾 A-yo 待龍 屋勾 A-yo",
+            "translation": "有時哭泣，有時歡笑",
+            "romanization": "ttaeron ulgo A-yo ttaeron utgo A-yo",
+            "segments": [
+              {
+                "text": "때론 울고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 때론 웃고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 51.63,
+            "end": 54.87,
+            "type": "singer",
+            "lineId": "l014",
+            "ko": "기대하고 (A-yo) 아파하지 (A-yo)",
+            "phonetic": "基代哈勾 A-yo 阿帕哈基 A-yo",
+            "translation": "懷抱期待，也會痛苦",
+            "romanization": "gidaehago A-yo apahaji A-yo",
+            "segments": [
+              {
+                "text": "기대하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 아파하지 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 54.95,
+            "end": 58.95,
+            "type": "singer",
+            "lineId": "l015",
+            "ko": "다시 설레고 (A-yo) 무뎌지고 (A-yo)",
+            "phonetic": "打西 搜雷勾 A-yo 木丟基勾 A-yo",
+            "translation": "再次心動，也漸漸麻木",
+            "romanization": "dasi seollego A-yo mudyeojigo A-yo",
+            "segments": [
+              {
+                "text": "다시 설레고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 무뎌지고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 59.03,
+            "end": 62.41,
+            "type": "singer",
+            "lineId": "l016",
+            "ko": "마음이 가는 대로 있는 그대로",
+            "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+            "translation": "隨心而行，保持原本的樣子",
+            "romanization": "maeumi ganeun daero inneun geudaero"
+          },
+          {
+            "time": 62.49,
+            "end": 64.6,
+            "type": "singer",
+            "lineId": "l017",
+            "ko": "수많은 별이 그랬듯이",
+            "phonetic": "蘇馬嫩 波里 可雷特西",
+            "translation": "就像無數星星一直以來那樣",
+            "romanization": "sumaneun byeori geuraetdeusi"
+          },
+          {
+            "time": 64.68,
+            "end": 66.45,
+            "type": "singer",
+            "lineId": "l018",
+            "ko": "언제나 같은 자리",
+            "phonetic": "翁接那 卡吞 加里",
+            "translation": "永遠在同一個位置",
+            "romanization": "eonjena gateun jari"
+          },
+          {
+            "time": 66.53,
+            "end": 70.5,
+            "type": "singer",
+            "lineId": "l019",
+            "ko": "제 몫의 빛으로 환하게 비출 테니",
+            "phonetic": "接 某塞 比秋樓 煥哈給 比秋兒 特尼",
+            "translation": "會以屬於自己的光芒明亮照耀",
+            "romanization": "je moksui bicheuro hwanhage bichul teni"
+          },
+          {
+            "time": 70.58,
+            "end": 73.83,
+            "type": "singer",
+            "lineId": "l020",
+            "ko": "숨기지 말고 너를 보여 줄래 편히",
+            "phonetic": "孫基基 馬兒勾 諾冷 波優 揪雷 拼尼",
+            "translation": "不要隱藏，能自在地讓我看見你嗎",
+            "romanization": "sumgiji malgo neoreul boyeo jullae pyeonhi"
+          },
+          {
+            "time": 73.91,
+            "end": 85.94,
+            "type": "singer",
+            "lineId": "l021",
+            "ko": "네 모습 그대로 그래 괜찮아 괜찮아도",
+            "phonetic": "內 某森 可待樓 可雷 肯洽拿 肯洽拿都",
+            "translation": "就照你原本的樣子，沒關係，即使如此也沒關係",
+            "romanization": "ne moseup geudaero geurae gwaenchana gwaenchanado",
+            "segments": [
+              {
+                "text": "네 모습 그대로 그래 ",
+                "cheer": false
+              },
+              {
+                "text": "괜찮아 괜찮아",
+                "cheer": true
+              },
+              {
+                "text": "도",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 86.02,
+            "end": 89.52,
+            "type": "singer",
+            "lineId": "l022",
+            "ko": "오늘 난 처음으로",
+            "phonetic": "歐嫩 南 秋恩木樓",
+            "translation": "今天我第一次",
+            "romanization": "oneul nan cheoeumeuro"
+          },
+          {
+            "time": 89.6,
+            "end": 93.36,
+            "type": "singer",
+            "lineId": "l023",
+            "ko": "솔직한 내 마음을 마주해",
+            "phonetic": "搜基看 內 馬恩木 馬秋嘿",
+            "translation": "坦然面對自己真實的心",
+            "romanization": "soljikhan nae maeumeul majuhae"
+          },
+          {
+            "time": 93.44,
+            "end": 96.81,
+            "type": "singer",
+            "lineId": "l024",
+            "ko": "거울 앞에 서는 것도 머뭇대",
+            "phonetic": "勾屋 阿配 搜嫩 勾都 某木代",
+            "translation": "就連站在鏡子前也躊躇",
+            "romanization": "geoul ape seoneun geotdo meomutdae"
+          },
+          {
+            "time": 96.89,
+            "end": 100.07,
+            "type": "singer",
+            "lineId": "l025",
+            "ko": "이 표정은 또 왜 이리도 어색해",
+            "phonetic": "依 飄炯恩 偷 威 依里都 歐塞給",
+            "translation": "這表情怎麼又如此生疏",
+            "romanization": "i pyojeongeun tto wae irido eosaekhae"
+          },
+          {
+            "time": 100.15,
+            "end": 104.14,
+            "type": "singer",
+            "lineId": "l026",
+            "ko": "아름다운 건 늘 소중하고",
+            "phonetic": "阿冷打溫 公 嫩 搜中哈勾",
+            "translation": "美麗的事物總是珍貴",
+            "romanization": "areumdaun geon neul sojunghago"
+          },
+          {
+            "time": 104.22,
+            "end": 107.89,
+            "type": "singer",
+            "lineId": "l027",
+            "ko": "잠시 머물다 아득히 멀어져도",
+            "phonetic": "江西 某木達 阿得西 某囉啾都",
+            "translation": "即使短暫停留後遙遠離去",
+            "romanization": "jamsi meomulda adeukhi meoreojyeodo"
+          },
+          {
+            "time": 107.97,
+            "end": 109.79,
+            "type": "singer",
+            "lineId": "l028",
+            "ko": "늘 마주 보듯 평범한",
+            "phonetic": "嫩 馬秋 波特 平波滿",
+            "translation": "如同總是相望般平凡",
+            "romanization": "neul maju bodeut pyeongbeomhan"
+          },
+          {
+            "time": 109.87,
+            "end": 113.51,
+            "type": "singer",
+            "lineId": "l029",
+            "ko": "일상을 채울 마음의 눈",
+            "phonetic": "一兒桑恩 切屋兒 馬恩美 努",
+            "translation": "填滿日常的心靈之眼",
+            "romanization": "ilsangeul chaeul maeumui nun"
+          },
+          {
+            "time": 113.59,
+            "end": 116.53,
+            "type": "singer",
+            "lineId": "l030",
+            "ko": "그 안에 감춰 둔 외로움도",
+            "phonetic": "可 安內 甘秋 敦 威樓恩都",
+            "translation": "藏在其中的孤獨也好",
+            "romanization": "geu ane gamchwo dun oeroumdo"
+          },
+          {
+            "time": 116.61,
+            "end": 119.1,
+            "type": "singer",
+            "lineId": "l031",
+            "ko": "잠시 머물 수 있게 해",
+            "phonetic": "江西 某木兒 蘇 一給 嘿",
+            "translation": "讓它能暫時停留",
+            "romanization": "jamsi meomul su itge hae"
+          },
+          {
+            "time": 119.18,
+            "end": 120.97,
+            "type": "singer",
+            "lineId": "l032",
+            "ko": "그저 바라봐",
+            "phonetic": "可啾 帕拉波哇",
+            "translation": "只要靜靜看著",
+            "romanization": "geujeo barabwa"
+          },
+          {
+            "time": 121.05,
+            "end": 124.27,
+            "type": "singer",
+            "lineId": "l033",
+            "ko": "부드러운 바람이 불면",
+            "phonetic": "不得樓溫 帕藍米 不兒謬",
+            "translation": "當柔和的風吹起",
+            "romanization": "budeureoun barami bulmyeon"
+          },
+          {
+            "time": 124.35,
+            "end": 128.49,
+            "type": "singer",
+            "lineId": "l034",
+            "ko": "마음을 열어 지나갈 하루야",
+            "phonetic": "馬恩木 優囉 基那嘎兒 哈路呀",
+            "translation": "敞開心扉，這一天終會過去",
+            "romanization": "maeumeul yeoreo jinagal haruya"
+          },
+          {
+            "time": 128.57,
+            "end": 132.78,
+            "type": "singer",
+            "lineId": "l035",
+            "ko": "때론 울고 (A-yo) 때론 웃고 (A-yo)",
+            "phonetic": "待龍 屋兒勾 A-yo 待龍 屋勾 A-yo",
+            "translation": "有時哭泣，有時歡笑",
+            "romanization": "ttaeron ulgo A-yo ttaeron utgo A-yo",
+            "segments": [
+              {
+                "text": "때론 울고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 때론 웃고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 132.86,
+            "end": 136.13,
+            "type": "singer",
+            "lineId": "l036",
+            "ko": "기대하고 (A-yo) 아파하지 (A-yo)",
+            "phonetic": "基代哈勾 A-yo 阿帕哈基 A-yo",
+            "translation": "懷抱期待，也會痛苦",
+            "romanization": "gidaehago A-yo apahaji A-yo",
+            "segments": [
+              {
+                "text": "기대하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 아파하지 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 136.21,
+            "end": 140.18,
+            "type": "singer",
+            "lineId": "l037",
+            "ko": "다시 설레고 (A-yo) 무뎌지고 (A-yo)",
+            "phonetic": "打西 搜雷勾 A-yo 木丟基勾 A-yo",
+            "translation": "再次心動，也漸漸麻木",
+            "romanization": "dasi seollego A-yo mudyeojigo A-yo",
+            "segments": [
+              {
+                "text": "다시 설레고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 무뎌지고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 140.26,
+            "end": 143.46,
+            "type": "singer",
+            "lineId": "l038",
+            "ko": "마음이 가는 대로 있는 그대로",
+            "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+            "translation": "隨心而行，保持原本的樣子",
+            "romanization": "maeumi ganeun daero inneun geudaero"
+          },
+          {
+            "time": 143.54,
+            "end": 145.81,
+            "type": "singer",
+            "lineId": "l039",
+            "ko": "수많은 별이 그랬듯이",
+            "phonetic": "蘇馬嫩 波里 可雷特西",
+            "translation": "就像無數星星一直以來那樣",
+            "romanization": "sumaneun byeori geuraetdeusi"
+          },
+          {
+            "time": 145.89,
+            "end": 147.37,
+            "type": "singer",
+            "lineId": "l040",
+            "ko": "언제나 같은 자리",
+            "phonetic": "翁接那 卡吞 加里",
+            "translation": "永遠在同一個位置",
+            "romanization": "eonjena gateun jari"
+          },
+          {
+            "time": 147.45,
+            "end": 151.51,
+            "type": "singer",
+            "lineId": "l041",
+            "ko": "제 몫의 빛으로 환하게 비출 테니",
+            "phonetic": "接 某塞 比秋樓 煥哈給 比秋兒 特尼",
+            "translation": "會以屬於自己的光芒明亮照耀",
+            "romanization": "je moksui bicheuro hwanhage bichul teni"
+          },
+          {
+            "time": 151.59,
+            "end": 154.91,
+            "type": "singer",
+            "lineId": "l042",
+            "ko": "숨기지 말고 너를 보여 줄래 편히",
+            "phonetic": "孫基基 馬兒勾 諾冷 波優 揪雷 拼尼",
+            "translation": "不要隱藏，能自在地讓我看見你嗎",
+            "romanization": "sumgiji malgo neoreul boyeo jullae pyeonhi"
+          },
+          {
+            "time": 154.99,
+            "end": 159.78,
+            "type": "singer",
+            "lineId": "l043",
+            "ko": "네 모습 그대로 그래 괜찮아 괜찮아도",
+            "phonetic": "內 某森 可待樓 可雷 肯洽拿 肯洽拿都",
+            "translation": "就照你原本的樣子，沒關係，即使如此也沒關係",
+            "romanization": "ne moseup geudaero geurae gwaenchana gwaenchanado",
+            "segments": [
+              {
+                "text": "네 모습 그대로 그래 ",
+                "cheer": false
+              },
+              {
+                "text": "괜찮아 괜찮아",
+                "cheer": true
+              },
+              {
+                "text": "도",
+                "cheer": false
+              }
+            ]
+          },
+          {
+            "time": 159.86,
+            "end": 166.77,
+            "type": "singer",
+            "lineId": "l044",
+            "ko": "두 손에 가득 채워질 추억들은 Oh oh oh",
+            "phonetic": "吐 搜內 卡得 切我基兒 秋歐得恩 Oh oh oh",
+            "translation": "將裝滿雙手的回憶",
+            "romanization": "du sone gadeuk chaewojil chueokdeureun Oh oh oh"
+          },
+          {
+            "time": 166.85,
+            "end": 170.5,
+            "type": "singer",
+            "lineId": "l045",
+            "ko": "소중한 우리 이야기",
+            "phonetic": "搜中韓 屋里 依呀基",
+            "translation": "是我們珍貴的故事",
+            "romanization": "sojunghan uri iyagi"
+          },
+          {
+            "time": 170.58,
+            "end": 174.56,
+            "type": "singer",
+            "lineId": "l046",
+            "ko": "진심이 담긴 마음이",
+            "phonetic": "今西米 譚金 馬恩米",
+            "translation": "若這顆盛載真心的心",
+            "romanization": "jinsimi damgin maeumi"
+          },
+          {
+            "time": 174.64,
+            "end": 180.8,
+            "type": "singer",
+            "lineId": "l047",
+            "ko": "시간이 지나 다시 기억할 수 있다면",
+            "phonetic": "西甘尼 基那 打西 基歐卡兒 蘇 一打謬",
+            "translation": "在時間過去後仍能再次記起",
+            "romanization": "sigani jina dasi gieokhal su itdamyeon"
+          },
+          {
+            "time": 180.88,
+            "end": 184.12,
+            "type": "singer",
+            "lineId": "l048",
+            "ko": "말할 수 있을까",
+            "phonetic": "馬拉兒 蘇 一斯兒嘎",
+            "translation": "是否能夠說出口",
+            "romanization": "malhal su isseulkka"
+          },
+          {
+            "time": 184.2,
+            "end": 187.84,
+            "type": "singer",
+            "lineId": "l049",
+            "ko": "너도 행복했다고",
+            "phonetic": "諾都 亨波給打勾",
+            "translation": "你也曾經幸福過",
+            "romanization": "neodo haengbokhaetdago"
+          },
+          {
+            "time": 187.92,
+            "end": 191.8,
+            "type": "singer",
+            "lineId": "l050",
+            "ko": "너와 울고 (A-yo) 같이 웃고 (A-yo)",
+            "phonetic": "諾哇 屋兒勾 A-yo 卡七 屋勾 A-yo",
+            "translation": "與你一同哭泣、一同歡笑",
+            "romanization": "neowa ulgo A-yo gachi utgo A-yo",
+            "segments": [
+              {
+                "text": "너와 울고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 같이 웃고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 191.88,
+            "end": 195.1,
+            "type": "singer",
+            "lineId": "l051",
+            "ko": "기대하고 (A-yo) 아파했지 (A-yo)",
+            "phonetic": "基代哈勾 A-yo 阿帕黑基 A-yo",
+            "translation": "曾懷抱期待，也曾痛苦",
+            "romanization": "gidaehago A-yo apahaetji A-yo",
+            "segments": [
+              {
+                "text": "기대하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 아파했지 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 195.18,
+            "end": 199.18,
+            "type": "singer",
+            "lineId": "l052",
+            "ko": "모든 걸 쏟고 (A-yo) 사랑하고 (A-yo)",
+            "phonetic": "某登 勾兒 搜勾 A-yo 撒浪哈勾 A-yo",
+            "translation": "傾注一切，也曾相愛",
+            "romanization": "modeun geol ssotgo A-yo saranghago A-yo",
+            "segments": [
+              {
+                "text": "모든 걸 쏟고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              },
+              {
+                "text": " 사랑하고 ",
+                "cheer": false
+              },
+              {
+                "text": "(A-yo)",
+                "cheer": true
+              }
+            ]
+          },
+          {
+            "time": 199.26,
+            "end": 202.6,
+            "type": "singer",
+            "lineId": "l053",
+            "ko": "마음이 가는 대로 있는 그대로",
+            "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+            "translation": "隨心而行，保持原本的樣子",
+            "romanization": "maeumi ganeun daero inneun geudaero"
+          },
+          {
+            "time": 202.68,
+            "end": 204.75,
+            "type": "singer",
+            "lineId": "l054",
+            "ko": "말하지 못할 고민거리",
+            "phonetic": "馬拉基 某他兒 勾民勾里",
+            "translation": "說不出口的煩惱",
+            "romanization": "malhaji mothal gominggeori"
+          },
+          {
+            "time": 204.83,
+            "end": 206.46,
+            "type": "singer",
+            "lineId": "l055",
+            "ko": "깊게 상처 난 자리",
+            "phonetic": "基給 桑秋 南 加里",
+            "translation": "深深受傷的位置",
+            "romanization": "gipge sangcheo nan jari"
+          },
+          {
+            "time": 206.54,
+            "end": 210.56,
+            "type": "singer",
+            "lineId": "l056",
+            "ko": "늘 같은 속도로 흘러가는 시간이",
+            "phonetic": "嫩 卡吞 搜都樓 赫樓卡嫩 西甘尼",
+            "translation": "始終以相同速度流逝的時間",
+            "romanization": "neul gateun sokdoro heulleoganeun sigani"
+          },
+          {
+            "time": 210.64,
+            "end": 213.87,
+            "type": "singer",
+            "lineId": "l057",
+            "ko": "언제나 그랬듯이 씻어 내 줄 테니",
+            "phonetic": "翁接那 可雷特西 西搜 內 揪兒 特尼",
+            "translation": "會如往常般將一切洗去",
+            "romanization": "eonjena geuraetdeusi ssiseo nae jul teni"
+          },
+          {
+            "time": 213.95,
+            "end": 220.92,
+            "type": "singer",
+            "lineId": "l058",
+            "ko": "흐르듯 살아도 그냥 괜찮아 괜찮아도",
+            "phonetic": "赫冷特 撒拉都 可娘 肯洽拿 肯洽拿都",
+            "translation": "順其自然地生活也沒關係，即使如此也沒關係",
+            "romanization": "heureudeut sarado geunyang gwaenchana gwaenchanado",
+            "segments": [
+              {
+                "text": "흐르듯 살아도 그냥 ",
+                "cheer": false
+              },
+              {
+                "text": "괜찮아 괜찮아",
+                "cheer": true
+              },
+              {
+                "text": "도",
+                "cheer": false
+              }
+            ]
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "tutorial",
+    "lines": [
+      {
+        "time": 4.49,
+        "end": 8.13,
+        "type": "singer",
+        "lineId": "l000",
+        "ko": "숱하게 스쳐간",
+        "phonetic": "蘇他給 斯秋甘",
+        "translation": "無數次掠過",
+        "romanization": "suthage seuchyeogan"
+      },
+      {
+        "time": 8.21,
+        "end": 11.92,
+        "type": "singer",
+        "lineId": "l001",
+        "ko": "감정들에 무뎌지는 감각",
+        "phonetic": "甘炯得雷 木丟基嫩 甘嘎",
+        "translation": "對情感逐漸麻木的感覺",
+        "romanization": "gamjeongdeure mudyeojineun gamgak"
+      },
+      {
+        "time": 12,
+        "end": 14.94,
+        "type": "singer",
+        "lineId": "l002",
+        "ko": "언제부턴가 익숙해져 버린",
+        "phonetic": "翁接不通嘎 一蘇給啾 波林",
+        "translation": "不知從何時開始變得習慣",
+        "romanization": "eonjebuteonga iksukhaejyeo beorin"
+      },
+      {
+        "time": 15.02,
+        "end": 19.48,
+        "type": "singer",
+        "lineId": "l003",
+        "ko": "마음을 숨기는 법들 Oh oh oh",
+        "phonetic": "馬恩木 孫基嫩 波得 Oh oh oh",
+        "translation": "那些隱藏內心的方法",
+        "romanization": "maeumeul sumgineun beopdeul Oh oh oh"
+      },
+      {
+        "time": 19.56,
+        "end": 22.98,
+        "type": "singer",
+        "lineId": "l004",
+        "ko": "난 어디쯤에 와 있나",
+        "phonetic": "南 歐迪之美 哇 因那",
+        "translation": "我走到哪裡了呢",
+        "romanization": "nan eodijjeume wa itna"
+      },
+      {
+        "time": 23.06,
+        "end": 26.82,
+        "type": "singer",
+        "lineId": "l005",
+        "ko": "앞만 보고 달려오기만 했던",
+        "phonetic": "安滿 波勾 達留歐基滿 黑東",
+        "translation": "一路只顧著向前奔跑",
+        "romanization": "apman bogo dallyeoogiman haetdeon"
+      },
+      {
+        "time": 26.9,
+        "end": 29.84,
+        "type": "singer",
+        "lineId": "l006",
+        "ko": "돌아보는 것도 왠지 겁이 나",
+        "phonetic": "偷拉波嫩 勾都 溫基 勾比 那",
+        "translation": "不知為何連回頭看都害怕",
+        "romanization": "doraboneun geotdo waenji geobi na"
+      },
+      {
+        "time": 29.92,
+        "end": 32.19,
+        "type": "singer",
+        "lineId": "l007",
+        "ko": "미뤄 둔 얘기들",
+        "phonetic": "米囉 敦 耶基得",
+        "translation": "那些被擱置的話",
+        "romanization": "mirwo dun yaegideul"
+      },
+      {
+        "time": 32.27,
+        "end": 35.27,
+        "type": "singer",
+        "lineId": "l008",
+        "ko": "시간이 가듯 내 안엔",
+        "phonetic": "西甘尼 卡特 內 安嫩",
+        "translation": "就像時間流逝，在我心裡",
+        "romanization": "sigani gadeut nae anen"
+      },
+      {
+        "time": 35.35,
+        "end": 37.18,
+        "type": "singer",
+        "lineId": "l009",
+        "ko": "행복했었던 때론",
+        "phonetic": "亨波給搜東 待龍",
+        "translation": "曾經幸福的時候",
+        "romanization": "haengbokhaesseotdeon ttaeron"
+      },
+      {
+        "time": 37.26,
+        "end": 40.71,
+        "type": "singer",
+        "lineId": "l010",
+        "ko": "가슴이 저릴 만큼 눈물겨운 날도",
+        "phonetic": "卡斯米 啾里兒 滿肯 努木勾溫 那兒都",
+        "translation": "也有心痛得令人落淚的日子",
+        "romanization": "gaseumi jeoril mankeum nunmulgyeoun naldo"
+      },
+      {
+        "time": 40.79,
+        "end": 44.09,
+        "type": "singer",
+        "lineId": "l011",
+        "ko": "매일 같이 뜨고 지는 태양과",
+        "phonetic": "梅一兒 卡七 特勾 基嫩 太陽瓜",
+        "translation": "如同每天升起又落下的太陽",
+        "romanization": "maeil gachi tteugo jineun taeyanggwa"
+      },
+      {
+        "time": 44.17,
+        "end": 47.81,
+        "type": "singer",
+        "lineId": "l012",
+        "ko": "저 달처럼 자연스레 보내",
+        "phonetic": "啾 達秋龍 加永斯雷 波內",
+        "translation": "和那月亮一樣自然地送走",
+        "romanization": "jeo dalcheoreom jayeonseure bonae"
+      },
+      {
+        "time": 47.89,
+        "end": 51.55,
+        "type": "singer",
+        "lineId": "l013",
+        "ko": "때론 울고 (A-yo) 때론 웃고 (A-yo)",
+        "phonetic": "待龍 屋兒勾 A-yo 待龍 屋勾 A-yo",
+        "translation": "有時哭泣，有時歡笑",
+        "romanization": "ttaeron ulgo A-yo ttaeron utgo A-yo",
+        "segments": [
+          {
+            "text": "때론 울고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 때론 웃고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 51.63,
+        "end": 54.87,
+        "type": "singer",
+        "lineId": "l014",
+        "ko": "기대하고 (A-yo) 아파하지 (A-yo)",
+        "phonetic": "基代哈勾 A-yo 阿帕哈基 A-yo",
+        "translation": "懷抱期待，也會痛苦",
+        "romanization": "gidaehago A-yo apahaji A-yo",
+        "segments": [
+          {
+            "text": "기대하고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 아파하지 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 54.95,
+        "end": 58.95,
+        "type": "singer",
+        "lineId": "l015",
+        "ko": "다시 설레고 (A-yo) 무뎌지고 (A-yo)",
+        "phonetic": "打西 搜雷勾 A-yo 木丟基勾 A-yo",
+        "translation": "再次心動，也漸漸麻木",
+        "romanization": "dasi seollego A-yo mudyeojigo A-yo",
+        "segments": [
+          {
+            "text": "다시 설레고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 무뎌지고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 59.03,
+        "end": 62.41,
+        "type": "singer",
+        "lineId": "l016",
+        "ko": "마음이 가는 대로 있는 그대로",
+        "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+        "translation": "隨心而行，保持原本的樣子",
+        "romanization": "maeumi ganeun daero inneun geudaero"
+      },
+      {
+        "time": 62.49,
+        "end": 64.6,
+        "type": "singer",
+        "lineId": "l017",
+        "ko": "수많은 별이 그랬듯이",
+        "phonetic": "蘇馬嫩 波里 可雷特西",
+        "translation": "就像無數星星一直以來那樣",
+        "romanization": "sumaneun byeori geuraetdeusi"
+      },
+      {
+        "time": 64.68,
+        "end": 66.45,
+        "type": "singer",
+        "lineId": "l018",
+        "ko": "언제나 같은 자리",
+        "phonetic": "翁接那 卡吞 加里",
+        "translation": "永遠在同一個位置",
+        "romanization": "eonjena gateun jari"
+      },
+      {
+        "time": 66.53,
+        "end": 70.5,
+        "type": "singer",
+        "lineId": "l019",
+        "ko": "제 몫의 빛으로 환하게 비출 테니",
+        "phonetic": "接 某塞 比秋樓 煥哈給 比秋兒 特尼",
+        "translation": "會以屬於自己的光芒明亮照耀",
+        "romanization": "je moksui bicheuro hwanhage bichul teni"
+      },
+      {
+        "time": 70.58,
+        "end": 73.83,
+        "type": "singer",
+        "lineId": "l020",
+        "ko": "숨기지 말고 너를 보여 줄래 편히",
+        "phonetic": "孫基基 馬兒勾 諾冷 波優 揪雷 拼尼",
+        "translation": "不要隱藏，能自在地讓我看見你嗎",
+        "romanization": "sumgiji malgo neoreul boyeo jullae pyeonhi"
+      },
+      {
+        "time": 73.91,
+        "end": 85.94,
+        "type": "singer",
+        "lineId": "l021",
+        "ko": "네 모습 그대로 그래 괜찮아 괜찮아도",
+        "phonetic": "內 某森 可待樓 可雷 肯洽拿 肯洽拿都",
+        "translation": "就照你原本的樣子，沒關係，即使如此也沒關係",
+        "romanization": "ne moseup geudaero geurae gwaenchana gwaenchanado",
+        "segments": [
+          {
+            "text": "네 모습 그대로 그래 ",
+            "cheer": false
+          },
+          {
+            "text": "괜찮아 괜찮아",
+            "cheer": true
+          },
+          {
+            "text": "도",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 86.02,
+        "end": 89.52,
+        "type": "singer",
+        "lineId": "l022",
+        "ko": "오늘 난 처음으로",
+        "phonetic": "歐嫩 南 秋恩木樓",
+        "translation": "今天我第一次",
+        "romanization": "oneul nan cheoeumeuro"
+      },
+      {
+        "time": 89.6,
+        "end": 93.36,
+        "type": "singer",
+        "lineId": "l023",
+        "ko": "솔직한 내 마음을 마주해",
+        "phonetic": "搜基看 內 馬恩木 馬秋嘿",
+        "translation": "坦然面對自己真實的心",
+        "romanization": "soljikhan nae maeumeul majuhae"
+      },
+      {
+        "time": 93.44,
+        "end": 96.81,
+        "type": "singer",
+        "lineId": "l024",
+        "ko": "거울 앞에 서는 것도 머뭇대",
+        "phonetic": "勾屋 阿配 搜嫩 勾都 某木代",
+        "translation": "就連站在鏡子前也躊躇",
+        "romanization": "geoul ape seoneun geotdo meomutdae"
+      },
+      {
+        "time": 96.89,
+        "end": 100.07,
+        "type": "singer",
+        "lineId": "l025",
+        "ko": "이 표정은 또 왜 이리도 어색해",
+        "phonetic": "依 飄炯恩 偷 威 依里都 歐塞給",
+        "translation": "這表情怎麼又如此生疏",
+        "romanization": "i pyojeongeun tto wae irido eosaekhae"
+      },
+      {
+        "time": 100.15,
+        "end": 104.14,
+        "type": "singer",
+        "lineId": "l026",
+        "ko": "아름다운 건 늘 소중하고",
+        "phonetic": "阿冷打溫 公 嫩 搜中哈勾",
+        "translation": "美麗的事物總是珍貴",
+        "romanization": "areumdaun geon neul sojunghago"
+      },
+      {
+        "time": 104.22,
+        "end": 107.89,
+        "type": "singer",
+        "lineId": "l027",
+        "ko": "잠시 머물다 아득히 멀어져도",
+        "phonetic": "江西 某木達 阿得西 某囉啾都",
+        "translation": "即使短暫停留後遙遠離去",
+        "romanization": "jamsi meomulda adeukhi meoreojyeodo"
+      },
+      {
+        "time": 107.97,
+        "end": 109.79,
+        "type": "singer",
+        "lineId": "l028",
+        "ko": "늘 마주 보듯 평범한",
+        "phonetic": "嫩 馬秋 波特 平波滿",
+        "translation": "如同總是相望般平凡",
+        "romanization": "neul maju bodeut pyeongbeomhan"
+      },
+      {
+        "time": 109.87,
+        "end": 113.51,
+        "type": "singer",
+        "lineId": "l029",
+        "ko": "일상을 채울 마음의 눈",
+        "phonetic": "一兒桑恩 切屋兒 馬恩美 努",
+        "translation": "填滿日常的心靈之眼",
+        "romanization": "ilsangeul chaeul maeumui nun"
+      },
+      {
+        "time": 113.59,
+        "end": 116.53,
+        "type": "singer",
+        "lineId": "l030",
+        "ko": "그 안에 감춰 둔 외로움도",
+        "phonetic": "可 安內 甘秋 敦 威樓恩都",
+        "translation": "藏在其中的孤獨也好",
+        "romanization": "geu ane gamchwo dun oeroumdo"
+      },
+      {
+        "time": 116.61,
+        "end": 119.1,
+        "type": "singer",
+        "lineId": "l031",
+        "ko": "잠시 머물 수 있게 해",
+        "phonetic": "江西 某木兒 蘇 一給 嘿",
+        "translation": "讓它能暫時停留",
+        "romanization": "jamsi meomul su itge hae"
+      },
+      {
+        "time": 119.18,
+        "end": 120.97,
+        "type": "singer",
+        "lineId": "l032",
+        "ko": "그저 바라봐",
+        "phonetic": "可啾 帕拉波哇",
+        "translation": "只要靜靜看著",
+        "romanization": "geujeo barabwa"
+      },
+      {
+        "time": 121.05,
+        "end": 124.27,
+        "type": "singer",
+        "lineId": "l033",
+        "ko": "부드러운 바람이 불면",
+        "phonetic": "不得樓溫 帕藍米 不兒謬",
+        "translation": "當柔和的風吹起",
+        "romanization": "budeureoun barami bulmyeon"
+      },
+      {
+        "time": 124.35,
+        "end": 128.49,
+        "type": "singer",
+        "lineId": "l034",
+        "ko": "마음을 열어 지나갈 하루야",
+        "phonetic": "馬恩木 優囉 基那嘎兒 哈路呀",
+        "translation": "敞開心扉，這一天終會過去",
+        "romanization": "maeumeul yeoreo jinagal haruya"
+      },
+      {
+        "time": 128.57,
+        "end": 132.78,
+        "type": "singer",
+        "lineId": "l035",
+        "ko": "때론 울고 (A-yo) 때론 웃고 (A-yo)",
+        "phonetic": "待龍 屋兒勾 A-yo 待龍 屋勾 A-yo",
+        "translation": "有時哭泣，有時歡笑",
+        "romanization": "ttaeron ulgo A-yo ttaeron utgo A-yo",
+        "segments": [
+          {
+            "text": "때론 울고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 때론 웃고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 132.86,
+        "end": 136.13,
+        "type": "singer",
+        "lineId": "l036",
+        "ko": "기대하고 (A-yo) 아파하지 (A-yo)",
+        "phonetic": "基代哈勾 A-yo 阿帕哈基 A-yo",
+        "translation": "懷抱期待，也會痛苦",
+        "romanization": "gidaehago A-yo apahaji A-yo",
+        "segments": [
+          {
+            "text": "기대하고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 아파하지 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 136.21,
+        "end": 140.18,
+        "type": "singer",
+        "lineId": "l037",
+        "ko": "다시 설레고 (A-yo) 무뎌지고 (A-yo)",
+        "phonetic": "打西 搜雷勾 A-yo 木丟基勾 A-yo",
+        "translation": "再次心動，也漸漸麻木",
+        "romanization": "dasi seollego A-yo mudyeojigo A-yo",
+        "segments": [
+          {
+            "text": "다시 설레고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 무뎌지고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 140.26,
+        "end": 143.46,
+        "type": "singer",
+        "lineId": "l038",
+        "ko": "마음이 가는 대로 있는 그대로",
+        "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+        "translation": "隨心而行，保持原本的樣子",
+        "romanization": "maeumi ganeun daero inneun geudaero"
+      },
+      {
+        "time": 143.54,
+        "end": 145.81,
+        "type": "singer",
+        "lineId": "l039",
+        "ko": "수많은 별이 그랬듯이",
+        "phonetic": "蘇馬嫩 波里 可雷特西",
+        "translation": "就像無數星星一直以來那樣",
+        "romanization": "sumaneun byeori geuraetdeusi"
+      },
+      {
+        "time": 145.89,
+        "end": 147.37,
+        "type": "singer",
+        "lineId": "l040",
+        "ko": "언제나 같은 자리",
+        "phonetic": "翁接那 卡吞 加里",
+        "translation": "永遠在同一個位置",
+        "romanization": "eonjena gateun jari"
+      },
+      {
+        "time": 147.45,
+        "end": 151.51,
+        "type": "singer",
+        "lineId": "l041",
+        "ko": "제 몫의 빛으로 환하게 비출 테니",
+        "phonetic": "接 某塞 比秋樓 煥哈給 比秋兒 特尼",
+        "translation": "會以屬於自己的光芒明亮照耀",
+        "romanization": "je moksui bicheuro hwanhage bichul teni"
+      },
+      {
+        "time": 151.59,
+        "end": 154.91,
+        "type": "singer",
+        "lineId": "l042",
+        "ko": "숨기지 말고 너를 보여 줄래 편히",
+        "phonetic": "孫基基 馬兒勾 諾冷 波優 揪雷 拼尼",
+        "translation": "不要隱藏，能自在地讓我看見你嗎",
+        "romanization": "sumgiji malgo neoreul boyeo jullae pyeonhi"
+      },
+      {
+        "time": 154.99,
+        "end": 159.78,
+        "type": "singer",
+        "lineId": "l043",
+        "ko": "네 모습 그대로 그래 괜찮아 괜찮아도",
+        "phonetic": "內 某森 可待樓 可雷 肯洽拿 肯洽拿都",
+        "translation": "就照你原本的樣子，沒關係，即使如此也沒關係",
+        "romanization": "ne moseup geudaero geurae gwaenchana gwaenchanado",
+        "segments": [
+          {
+            "text": "네 모습 그대로 그래 ",
+            "cheer": false
+          },
+          {
+            "text": "괜찮아 괜찮아",
+            "cheer": true
+          },
+          {
+            "text": "도",
+            "cheer": false
+          }
+        ]
+      },
+      {
+        "time": 159.86,
+        "end": 166.77,
+        "type": "singer",
+        "lineId": "l044",
+        "ko": "두 손에 가득 채워질 추억들은 Oh oh oh",
+        "phonetic": "吐 搜內 卡得 切我基兒 秋歐得恩 Oh oh oh",
+        "translation": "將裝滿雙手的回憶",
+        "romanization": "du sone gadeuk chaewojil chueokdeureun Oh oh oh"
+      },
+      {
+        "time": 166.85,
+        "end": 170.5,
+        "type": "singer",
+        "lineId": "l045",
+        "ko": "소중한 우리 이야기",
+        "phonetic": "搜中韓 屋里 依呀基",
+        "translation": "是我們珍貴的故事",
+        "romanization": "sojunghan uri iyagi"
+      },
+      {
+        "time": 170.58,
+        "end": 174.56,
+        "type": "singer",
+        "lineId": "l046",
+        "ko": "진심이 담긴 마음이",
+        "phonetic": "今西米 譚金 馬恩米",
+        "translation": "若這顆盛載真心的心",
+        "romanization": "jinsimi damgin maeumi"
+      },
+      {
+        "time": 174.64,
+        "end": 180.8,
+        "type": "singer",
+        "lineId": "l047",
+        "ko": "시간이 지나 다시 기억할 수 있다면",
+        "phonetic": "西甘尼 基那 打西 基歐卡兒 蘇 一打謬",
+        "translation": "在時間過去後仍能再次記起",
+        "romanization": "sigani jina dasi gieokhal su itdamyeon"
+      },
+      {
+        "time": 180.88,
+        "end": 184.12,
+        "type": "singer",
+        "lineId": "l048",
+        "ko": "말할 수 있을까",
+        "phonetic": "馬拉兒 蘇 一斯兒嘎",
+        "translation": "是否能夠說出口",
+        "romanization": "malhal su isseulkka"
+      },
+      {
+        "time": 184.2,
+        "end": 187.84,
+        "type": "singer",
+        "lineId": "l049",
+        "ko": "너도 행복했다고",
+        "phonetic": "諾都 亨波給打勾",
+        "translation": "你也曾經幸福過",
+        "romanization": "neodo haengbokhaetdago"
+      },
+      {
+        "time": 187.92,
+        "end": 191.8,
+        "type": "singer",
+        "lineId": "l050",
+        "ko": "너와 울고 (A-yo) 같이 웃고 (A-yo)",
+        "phonetic": "諾哇 屋兒勾 A-yo 卡七 屋勾 A-yo",
+        "translation": "與你一同哭泣、一同歡笑",
+        "romanization": "neowa ulgo A-yo gachi utgo A-yo",
+        "segments": [
+          {
+            "text": "너와 울고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 같이 웃고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 191.88,
+        "end": 195.1,
+        "type": "singer",
+        "lineId": "l051",
+        "ko": "기대하고 (A-yo) 아파했지 (A-yo)",
+        "phonetic": "基代哈勾 A-yo 阿帕黑基 A-yo",
+        "translation": "曾懷抱期待，也曾痛苦",
+        "romanization": "gidaehago A-yo apahaetji A-yo",
+        "segments": [
+          {
+            "text": "기대하고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 아파했지 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 195.18,
+        "end": 199.18,
+        "type": "singer",
+        "lineId": "l052",
+        "ko": "모든 걸 쏟고 (A-yo) 사랑하고 (A-yo)",
+        "phonetic": "某登 勾兒 搜勾 A-yo 撒浪哈勾 A-yo",
+        "translation": "傾注一切，也曾相愛",
+        "romanization": "modeun geol ssotgo A-yo saranghago A-yo",
+        "segments": [
+          {
+            "text": "모든 걸 쏟고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          },
+          {
+            "text": " 사랑하고 ",
+            "cheer": false
+          },
+          {
+            "text": "(A-yo)",
+            "cheer": true
+          }
+        ]
+      },
+      {
+        "time": 199.26,
+        "end": 202.6,
+        "type": "singer",
+        "lineId": "l053",
+        "ko": "마음이 가는 대로 있는 그대로",
+        "phonetic": "馬恩米 卡嫩 待樓 一嫩 可待樓",
+        "translation": "隨心而行，保持原本的樣子",
+        "romanization": "maeumi ganeun daero inneun geudaero"
+      },
+      {
+        "time": 202.68,
+        "end": 204.75,
+        "type": "singer",
+        "lineId": "l054",
+        "ko": "말하지 못할 고민거리",
+        "phonetic": "馬拉基 某他兒 勾民勾里",
+        "translation": "說不出口的煩惱",
+        "romanization": "malhaji mothal gominggeori"
+      },
+      {
+        "time": 204.83,
+        "end": 206.46,
+        "type": "singer",
+        "lineId": "l055",
+        "ko": "깊게 상처 난 자리",
+        "phonetic": "基給 桑秋 南 加里",
+        "translation": "深深受傷的位置",
+        "romanization": "gipge sangcheo nan jari"
+      },
+      {
+        "time": 206.54,
+        "end": 210.56,
+        "type": "singer",
+        "lineId": "l056",
+        "ko": "늘 같은 속도로 흘러가는 시간이",
+        "phonetic": "嫩 卡吞 搜都樓 赫樓卡嫩 西甘尼",
+        "translation": "始終以相同速度流逝的時間",
+        "romanization": "neul gateun sokdoro heulleoganeun sigani"
+      },
+      {
+        "time": 210.64,
+        "end": 213.87,
+        "type": "singer",
+        "lineId": "l057",
+        "ko": "언제나 그랬듯이 씻어 내 줄 테니",
+        "phonetic": "翁接那 可雷特西 西搜 內 揪兒 特尼",
+        "translation": "會如往常般將一切洗去",
+        "romanization": "eonjena geuraetdeusi ssiseo nae jul teni"
+      },
+      {
+        "time": 213.95,
+        "end": 220.92,
+        "type": "singer",
+        "lineId": "l058",
+        "ko": "흐르듯 살아도 그냥 괜찮아 괜찮아도",
+        "phonetic": "赫冷特 撒拉都 可娘 肯洽拿 肯洽拿都",
+        "translation": "順其自然地生活也沒關係，即使如此也沒關係",
+        "romanization": "heureudeut sarado geunyang gwaenchana gwaenchanado",
+        "segments": [
+          {
+            "text": "흐르듯 살아도 그냥 ",
+            "cheer": false
+          },
+          {
+            "text": "괜찮아 괜찮아",
+            "cheer": true
+          },
+          {
+            "text": "도",
+            "cheer": false
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "concert-20-my-love",
