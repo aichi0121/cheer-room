@@ -1,4 +1,5 @@
 // Navigation and presentation use the existing controls and storage rather than replacing them.
+try{const savedLayerPreferences=JSON.parse(localStorage.getItem('cheer-preferences')||'{}');if(typeof savedLayerPreferences.romanization!=='boolean'){document.querySelector('[data-layer="romanization"]').checked=true;draw()}}catch{}
 const practicePage=document.querySelector('main>section'),mainShell=document.querySelector('main'),oldLibrary=document.querySelector('.library-wrap');
 const nav=document.createElement('nav');nav.className='app-nav';nav.setAttribute('aria-label','主要導覽');nav.innerHTML='<div class="brand"><span class="brand-mark">✦</span><div><strong>CHEER ROOM</strong><small>應援練習室</small></div></div><div class="nav-search"></div><div class="desktop-links"></div><div class="nav-foot">把喜歡，練成一起的聲音。</div>';document.body.insertBefore(nav,mainShell);
 nav.querySelector('.nav-search').append(document.querySelector('#search'));document.querySelector('#search').setAttribute('aria-label','搜尋歌曲或藝人');

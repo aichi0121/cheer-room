@@ -9318,9 +9318,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l000",
             "ko": "Melody on your lips",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "梅樂滴 昂 優兒 唇",
+            "translation": "你唇上的旋律",
+            "romanization": "Melody on your lips"
           },
           {
             "time": 1.82,
@@ -9329,8 +9329,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l000",
             "ko": "lips!",
             "phonetic": "lips!",
-            "translation": "",
-            "romanization": "",
+            "translation": "嘴唇！",
+            "romanization": "lips!",
             "timingEstimated": true
           },
           {
@@ -9339,9 +9339,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l001",
             "ko": "떨리는 숨이",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "抖里嫩 蘇米",
+            "translation": "顫抖的呼吸",
+            "romanization": "tteolrineun sumi"
           },
           {
             "time": 5.06,
@@ -9349,9 +9349,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l002",
             "ko": "흘러 들어오면",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "喝漏 特漏歐謬",
+            "translation": "流淌而來時",
+            "romanization": "heulreo deureoomyeon"
           },
           {
             "time": 7.1,
@@ -9359,9 +9359,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l003",
             "ko": "Feels like a dream",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "菲爾斯 賴克 呃 追夢",
+            "translation": "感覺像一場夢",
+            "romanization": "Feels like a dream"
           },
           {
             "time": 9.08,
@@ -9369,9 +9369,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l004",
             "ko": "손끝이 닿을 듯이",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "松哭提 搭額 特西",
+            "translation": "彷彿指尖就要碰觸",
+            "romanization": "sonkkeuti daeul deusi"
           },
           {
             "time": 11.17,
@@ -9379,9 +9379,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l005",
             "ko": "We make another riff",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "威 梅克 阿納德 里夫",
+            "translation": "我們再彈出一段樂句",
+            "romanization": "We make another riff"
           },
           {
             "time": 13.43,
@@ -9389,9 +9389,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l006",
             "ko": "천천히 Sweep",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "秋秋尼 Sweep",
+            "translation": "慢慢地掃弦",
+            "romanization": "cheoncheonhi Sweep"
           },
           {
             "time": 17.49,
@@ -9399,9 +9399,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l007",
             "ko": "Guitarist",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "吉他里斯特",
+            "translation": "吉他手",
+            "romanization": "Guitarist"
           },
           {
             "time": 18.93,
@@ -9409,9 +9409,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l008",
             "ko": "Da-ra-da da-da, ra-da-ra, da-ra-da da-da, ra-da-ra",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+            "translation": "搭啦搭的旋律",
+            "romanization": "Da-ra-da da-da, ra-da-ra, da-ra-da da-da, ra-da-ra"
           },
           {
             "time": 23.1,
@@ -9419,9 +9419,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l009",
             "ko": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+            "translation": "搭啦搭的旋律",
+            "romanization": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da"
           },
           {
             "time": 25.78,
@@ -9430,8 +9430,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l009",
             "ko": "도경수!",
             "phonetic": "DOH KYUNG SOO!",
-            "translation": "",
-            "romanization": "",
+            "translation": "都敬秀！",
+            "romanization": "dogyeongsu!",
             "timingEstimated": true
           },
           {
@@ -9440,9 +9440,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l010",
             "ko": "Melody on your lips",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "梅樂滴 昂 優兒 唇",
+            "translation": "你唇上的旋律",
+            "romanization": "Melody on your lips"
           },
           {
             "time": 28.94,
@@ -9450,9 +9450,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l011",
             "ko": "귓가에 조금씩",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "貴嘎欸 揪根西",
+            "translation": "在耳邊一點一點地",
+            "romanization": "gwitgae jogeumssik"
           },
           {
             "time": 29.82,
@@ -9461,8 +9461,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l011",
             "ko": "yeah!",
             "phonetic": "yeah!",
-            "translation": "",
-            "romanization": "",
+            "translation": "耶！",
+            "romanization": "yeah!",
             "timingEstimated": true
           },
           {
@@ -9471,9 +9471,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l012",
             "ko": "들려오는 순간",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "特柳歐嫩 瞬間",
+            "translation": "傳進耳裡的瞬間",
+            "romanization": "deulryeooneun sungan"
           },
           {
             "time": 32.83,
@@ -9481,9 +9481,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l013",
             "ko": "이 공기는 Bittersweet",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "伊 空奇嫩 Bittersweet",
+            "translation": "這空氣苦中帶甜",
+            "romanization": "i gonggineun Bittersweet"
           },
           {
             "time": 34.81,
@@ -9491,9 +9491,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l014",
             "ko": "난 노코멘트",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "南 諾口門特",
+            "translation": "我不發表意見",
+            "romanization": "nan nokomenteu"
           },
           {
             "time": 36.28,
@@ -9501,9 +9501,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l015",
             "ko": "널 끌어안을래",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "諾兒 哥漏安呢雷",
+            "translation": "想要擁你入懷",
+            "romanization": "neol kkeureoaneulrae"
           },
           {
             "time": 38.11,
@@ -9511,9 +9511,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l016",
             "ko": "손에 감긴 채로",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搜內 甘金 切樓",
+            "translation": "纏繞在手中",
+            "romanization": "sone gamgin chaero"
           },
           {
             "time": 40.33,
@@ -9521,9 +9521,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l017",
             "ko": "We gon’ pick the note",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "威 冠 皮克 德 諾特",
+            "translation": "我們將彈出音符",
+            "romanization": "We gon’ pick the note"
           },
           {
             "time": 43.47,
@@ -9531,9 +9531,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l018",
             "ko": "Ring around, ring around",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "令 阿朗 令 阿朗",
+            "translation": "一圈又一圈",
+            "romanization": "Ring around, ring around"
           },
           {
             "time": 45.55,
@@ -9541,9 +9541,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l019",
             "ko": "I’ll play all these lines",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "愛兒 普雷 歐兒 迪斯 萊恩斯",
+            "translation": "我會彈奏這些旋律",
+            "romanization": "I’ll play all these lines"
           },
           {
             "time": 48.55,
@@ -9551,9 +9551,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l020",
             "ko": "(I don’t know what to say)",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "愛 東 諾 瓦特 土 塞",
+            "translation": "我不知道該說什麼",
+            "romanization": "(I don’t know what to say)"
           },
           {
             "time": 49.68,
@@ -9561,9 +9561,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l021",
             "ko": "흘려보내도 돼",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "喝柳波內斗 推",
+            "translation": "讓它流逝也沒關係",
+            "romanization": "heulryeobonaedo dwae"
           },
           {
             "time": 52.92,
@@ -9571,9 +9571,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l022",
             "ko": "That's the way",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "戴茲 德 威",
+            "translation": "就是這樣",
+            "romanization": "That's the way"
           },
           {
             "time": 54.96,
@@ -9581,9 +9581,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l023",
             "ko": "아무렇게나 튕겨도",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "阿木漏給那 推ㄥ給斗",
+            "translation": "隨意彈奏也",
+            "romanization": "amureokena twinggyeodo"
           },
           {
             "time": 56.74,
@@ -9591,9 +9591,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l024",
             "ko": "Fit한 어울림",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "Fit 漢 歐屋林",
+            "translation": "恰到好處的和諧",
+            "romanization": "Fithan eoulrim"
           },
           {
             "time": 56.74,
@@ -9602,8 +9602,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l024",
             "ko": "Fit한 어울림",
             "phonetic": "Fit漢 歐屋lim",
-            "translation": "",
-            "romanization": "",
+            "translation": "恰到好處的和諧",
+            "romanization": "Fithan eoulrim",
             "timingEstimated": true
           },
           {
@@ -9612,9 +9612,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l025",
             "ko": "Melody on your lips",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "梅樂滴 昂 優兒 唇",
+            "translation": "你唇上的旋律",
+            "romanization": "Melody on your lips"
           },
           {
             "time": 60.12,
@@ -9623,8 +9623,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l025",
             "ko": "lips!",
             "phonetic": "lips!",
-            "translation": "",
-            "romanization": "",
+            "translation": "嘴唇！",
+            "romanization": "lips!",
             "timingEstimated": true
           },
           {
@@ -9633,9 +9633,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l026",
             "ko": "떨리는 숨이",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "抖里嫩 蘇米",
+            "translation": "顫抖的呼吸",
+            "romanization": "tteolrineun sumi"
           },
           {
             "time": 63.49,
@@ -9643,9 +9643,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l027",
             "ko": "흘러 들어오면",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "喝漏 特漏歐謬",
+            "translation": "流淌而來時",
+            "romanization": "heulreo deureoomyeon"
           },
           {
             "time": 65.6,
@@ -9653,9 +9653,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l028",
             "ko": "Feels like a dream",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "菲爾斯 賴克 呃 追夢",
+            "translation": "感覺像一場夢",
+            "romanization": "Feels like a dream"
           },
           {
             "time": 67.43,
@@ -9663,9 +9663,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l029",
             "ko": "손끝이 닿을 듯이",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "松哭提 搭額 特西",
+            "translation": "彷彿指尖就要碰觸",
+            "romanization": "sonkkeuti daeul deusi"
           },
           {
             "time": 69.64,
@@ -9673,9 +9673,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l030",
             "ko": "We make another riff",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "威 梅克 阿納德 里夫",
+            "translation": "我們再彈出一段樂句",
+            "romanization": "We make another riff"
           },
           {
             "time": 71.81,
@@ -9683,9 +9683,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l031",
             "ko": "천천히 Sweep",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "秋秋尼 Sweep",
+            "translation": "慢慢地掃弦",
+            "romanization": "cheoncheonhi Sweep"
           },
           {
             "time": 75.89,
@@ -9693,9 +9693,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l032",
             "ko": "Guitarist",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "吉他里斯特",
+            "translation": "吉他手",
+            "romanization": "Guitarist"
           },
           {
             "time": 77.37,
@@ -9703,9 +9703,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l033",
             "ko": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+            "translation": "搭啦搭的旋律",
+            "romanization": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra"
           },
           {
             "time": 81.6,
@@ -9713,9 +9713,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l034",
             "ko": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+            "translation": "搭啦搭的旋律",
+            "romanization": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da"
           },
           {
             "time": 84,
@@ -9724,8 +9724,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l034",
             "ko": "도경수!",
             "phonetic": "DOH KYUNG SOO!",
-            "translation": "",
-            "romanization": "",
+            "translation": "都敬秀！",
+            "romanization": "dogyeongsu!",
             "timingEstimated": true
           },
           {
@@ -9734,9 +9734,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l035",
             "ko": "둘만의 Love song I know",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "都瑪內 Love song I know",
+            "translation": "只屬於兩人的情歌，我知道",
+            "romanization": "dulmanui Love song I know"
           },
           {
             "time": 88.84,
@@ -9744,9 +9744,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l036",
             "ko": "우리 둘만의 Secret song I know",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "烏里 都瑪內 Secret song I know",
+            "translation": "我們兩人專屬的秘密之歌，我知道",
+            "romanization": "uri dulmanui Secret song I know"
           },
           {
             "time": 94.4,
@@ -9754,9 +9754,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l037",
             "ko": "No howling",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "諾 豪林",
+            "translation": "不再呼嘯",
+            "romanization": "No howling"
           },
           {
             "time": 94.4,
@@ -9765,8 +9765,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l037",
             "ko": "Hoo!",
             "phonetic": "Hoo!",
-            "translation": "",
-            "romanization": "",
+            "translation": "呼！",
+            "romanization": "Hoo!",
             "timingEstimated": true
           },
           {
@@ -9775,9 +9775,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l038",
             "ko": "가끔씩",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "卡根西",
+            "translation": "偶爾",
+            "romanization": "gakkeumssik"
           },
           {
             "time": 96.53,
@@ -9786,8 +9786,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l038",
             "ko": "Hoo!",
             "phonetic": "Hoo!",
-            "translation": "",
-            "romanization": "",
+            "translation": "呼！",
+            "romanization": "Hoo!",
             "timingEstimated": true
           },
           {
@@ -9796,9 +9796,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l039",
             "ko": "서로를 Bending",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搜漏冷 Bending",
+            "translation": "將彼此的音彎轉",
+            "romanization": "seororeul Bending"
           },
           {
             "time": 98.45,
@@ -9807,8 +9807,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l039",
             "ko": "Hoo!",
             "phonetic": "Hoo!",
-            "translation": "",
-            "romanization": "",
+            "translation": "呼！",
+            "romanization": "Hoo!",
             "timingEstimated": true
           },
           {
@@ -9817,9 +9817,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l040",
             "ko": "But harmonic",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "巴特 哈莫尼克",
+            "translation": "卻依然和諧",
+            "romanization": "But harmonic"
           },
           {
             "time": 101.52,
@@ -9827,9 +9827,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l041",
             "ko": "소리 나 Wah, Wah",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搜里 那 Wah Wah",
+            "translation": "發出哇哇的聲音",
+            "romanization": "sori na Wah, Wah"
           },
           {
             "time": 103.04,
@@ -9837,9 +9837,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l042",
             "ko": "볼 때마다 내게 딱 맞는 코드",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "波兒 得瑪搭 內給 搭 曼嫩 摳德",
+            "translation": "每次看你，你都是最適合我的和弦",
+            "romanization": "bol ttaemada naege ttak matneun kodeu"
           },
           {
             "time": 103.04,
@@ -9848,8 +9848,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l042",
             "ko": "볼 때마다 / 코드",
             "phonetic": "搭 / 摳de",
-            "translation": "",
-            "romanization": "",
+            "translation": "每當看見／和弦",
+            "romanization": "bol ttaemada / kodeu",
             "timingEstimated": true
           },
           {
@@ -9858,9 +9858,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l043",
             "ko": "Nothing matters as I’m with you",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "納辛 麥特斯 艾茲 愛姆 威斯 優",
+            "translation": "只要和你在一起，其他都不重要",
+            "romanization": "Nothing matters as I’m with you"
           },
           {
             "time": 109.41,
@@ -9868,9 +9868,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l044",
             "ko": "Melody on your lips",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "梅樂滴 昂 優兒 唇",
+            "translation": "你唇上的旋律",
+            "romanization": "Melody on your lips"
           },
           {
             "time": 110.15,
@@ -9879,8 +9879,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l044",
             "ko": "lips!",
             "phonetic": "lips!",
-            "translation": "",
-            "romanization": "",
+            "translation": "嘴唇！",
+            "romanization": "lips!",
             "timingEstimated": true
           },
           {
@@ -9889,9 +9889,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l045",
             "ko": "떨리는 숨이",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "抖里嫩 蘇米",
+            "translation": "顫抖的呼吸",
+            "romanization": "tteolrineun sumi"
           },
           {
             "time": 113.52,
@@ -9899,9 +9899,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l046",
             "ko": "흘러 들어오면",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "喝漏 特漏歐謬",
+            "translation": "流淌而來時",
+            "romanization": "heulreo deureoomyeon"
           },
           {
             "time": 115.68,
@@ -9909,9 +9909,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l047",
             "ko": "Feels like a dream",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "菲爾斯 賴克 呃 追夢",
+            "translation": "感覺像一場夢",
+            "romanization": "Feels like a dream"
           },
           {
             "time": 117.41,
@@ -9919,9 +9919,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l048",
             "ko": "손끝이 닿을 듯이",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "松哭提 搭額 特西",
+            "translation": "彷彿指尖就要碰觸",
+            "romanization": "sonkkeuti daeul deusi"
           },
           {
             "time": 119.63,
@@ -9929,9 +9929,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l049",
             "ko": "We make another riff",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "威 梅克 阿納德 里夫",
+            "translation": "我們再彈出一段樂句",
+            "romanization": "We make another riff"
           },
           {
             "time": 121.9,
@@ -9939,9 +9939,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l050",
             "ko": "천천히 Sweep",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "秋秋尼 Sweep",
+            "translation": "慢慢地掃弦",
+            "romanization": "cheoncheonhi Sweep"
           },
           {
             "time": 125.98,
@@ -9949,9 +9949,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l051",
             "ko": "Guitarist",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "吉他里斯特",
+            "translation": "吉他手",
+            "romanization": "Guitarist"
           },
           {
             "time": 127.45,
@@ -9959,9 +9959,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l052",
             "ko": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+            "translation": "搭啦搭的旋律",
+            "romanization": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra"
           },
           {
             "time": 131.7,
@@ -9969,9 +9969,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l053",
             "ko": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+            "translation": "搭啦搭的旋律",
+            "romanization": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da"
           },
           {
             "time": 134.06,
@@ -9980,8 +9980,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l053",
             "ko": "도경수!",
             "phonetic": "DOH KYUNG SOO!",
-            "translation": "",
-            "romanization": "",
+            "translation": "都敬秀！",
+            "romanization": "dogyeongsu!",
             "timingEstimated": true
           },
           {
@@ -9990,9 +9990,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l054",
             "ko": "둘만의 Love song I know",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "都瑪內 Love song I know",
+            "translation": "只屬於兩人的情歌，我知道",
+            "romanization": "dulmanui Love song I know"
           },
           {
             "time": 138.93,
@@ -10000,9 +10000,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l055",
             "ko": "우리 둘만의 Secret song I know",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "烏里 都瑪內 Secret song I know",
+            "translation": "我們兩人專屬的秘密之歌，我知道",
+            "romanization": "uri dulmanui Secret song I know"
           },
           {
             "time": 144.05,
@@ -10010,9 +10010,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l056",
             "ko": "I’ll pick you up when you’re lonely",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "愛兒 皮克 優 阿普 溫 優兒 隆利",
+            "translation": "當你孤單時，我會接住你",
+            "romanization": "I’ll pick you up when you’re lonely"
           },
           {
             "time": 147.07,
@@ -10020,9 +10020,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l057",
             "ko": "말 한 줄까지 We tune all day",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "馬兒 漢 久兒嘎基 We tune all day",
+            "translation": "連一句話都能讓我們整天調和",
+            "romanization": "mal han julkkaji We tune all day"
           },
           {
             "time": 152.29,
@@ -10030,9 +10030,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l058",
             "ko": "I’ll pick you up when you call me",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "愛兒 皮克 優 阿普 溫 優 考兒 米",
+            "translation": "當你呼喚我時，我會接住你",
+            "romanization": "I’ll pick you up when you call me"
           },
           {
             "time": 155.42,
@@ -10040,9 +10040,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l059",
             "ko": "맞춘 것같이 We",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "馬春 勾嘎起 We",
+            "translation": "彷彿彼此配合好一樣，我們",
+            "romanization": "matchun geotgati We"
           },
           {
             "time": 158.49,
@@ -10050,9 +10050,9 @@ window.CHEER_SEED=[
             "type": "singer",
             "lineId": "l060",
             "ko": "Da-ra-da-da-da-ra-da",
-            "phonetic": "",
-            "translation": "",
-            "romanization": ""
+            "phonetic": "搭 啦 搭 搭 搭 啦 搭",
+            "translation": "搭啦搭的旋律",
+            "romanization": "Da-ra-da-da-da-ra-da"
           },
           {
             "time": 161.8,
@@ -10061,8 +10061,8 @@ window.CHEER_SEED=[
             "anchorLineId": "l060",
             "ko": "歡呼",
             "phonetic": "歡呼",
-            "translation": "",
-            "romanization": "",
+            "translation": "歡呼",
+            "romanization": "歡呼",
             "timingEstimated": true
           }
         ],
@@ -10084,9 +10084,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l000",
         "ko": "Melody on your lips",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "梅樂滴 昂 優兒 唇",
+        "translation": "你唇上的旋律",
+        "romanization": "Melody on your lips"
       },
       {
         "time": 1.82,
@@ -10095,8 +10095,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l000",
         "ko": "lips!",
         "phonetic": "lips!",
-        "translation": "",
-        "romanization": "",
+        "translation": "嘴唇！",
+        "romanization": "lips!",
         "timingEstimated": true
       },
       {
@@ -10105,9 +10105,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l001",
         "ko": "떨리는 숨이",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "抖里嫩 蘇米",
+        "translation": "顫抖的呼吸",
+        "romanization": "tteolrineun sumi"
       },
       {
         "time": 5.06,
@@ -10115,9 +10115,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l002",
         "ko": "흘러 들어오면",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "喝漏 特漏歐謬",
+        "translation": "流淌而來時",
+        "romanization": "heulreo deureoomyeon"
       },
       {
         "time": 7.1,
@@ -10125,9 +10125,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l003",
         "ko": "Feels like a dream",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "菲爾斯 賴克 呃 追夢",
+        "translation": "感覺像一場夢",
+        "romanization": "Feels like a dream"
       },
       {
         "time": 9.08,
@@ -10135,9 +10135,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l004",
         "ko": "손끝이 닿을 듯이",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "松哭提 搭額 特西",
+        "translation": "彷彿指尖就要碰觸",
+        "romanization": "sonkkeuti daeul deusi"
       },
       {
         "time": 11.17,
@@ -10145,9 +10145,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l005",
         "ko": "We make another riff",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "威 梅克 阿納德 里夫",
+        "translation": "我們再彈出一段樂句",
+        "romanization": "We make another riff"
       },
       {
         "time": 13.43,
@@ -10155,9 +10155,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l006",
         "ko": "천천히 Sweep",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "秋秋尼 Sweep",
+        "translation": "慢慢地掃弦",
+        "romanization": "cheoncheonhi Sweep"
       },
       {
         "time": 17.49,
@@ -10165,9 +10165,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l007",
         "ko": "Guitarist",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "吉他里斯特",
+        "translation": "吉他手",
+        "romanization": "Guitarist"
       },
       {
         "time": 18.93,
@@ -10175,9 +10175,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l008",
         "ko": "Da-ra-da da-da, ra-da-ra, da-ra-da da-da, ra-da-ra",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+        "translation": "搭啦搭的旋律",
+        "romanization": "Da-ra-da da-da, ra-da-ra, da-ra-da da-da, ra-da-ra"
       },
       {
         "time": 23.1,
@@ -10185,9 +10185,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l009",
         "ko": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+        "translation": "搭啦搭的旋律",
+        "romanization": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da"
       },
       {
         "time": 25.78,
@@ -10196,8 +10196,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l009",
         "ko": "도경수!",
         "phonetic": "DOH KYUNG SOO!",
-        "translation": "",
-        "romanization": "",
+        "translation": "都敬秀！",
+        "romanization": "dogyeongsu!",
         "timingEstimated": true
       },
       {
@@ -10206,9 +10206,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l010",
         "ko": "Melody on your lips",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "梅樂滴 昂 優兒 唇",
+        "translation": "你唇上的旋律",
+        "romanization": "Melody on your lips"
       },
       {
         "time": 28.94,
@@ -10216,9 +10216,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l011",
         "ko": "귓가에 조금씩",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "貴嘎欸 揪根西",
+        "translation": "在耳邊一點一點地",
+        "romanization": "gwitgae jogeumssik"
       },
       {
         "time": 29.82,
@@ -10227,8 +10227,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l011",
         "ko": "yeah!",
         "phonetic": "yeah!",
-        "translation": "",
-        "romanization": "",
+        "translation": "耶！",
+        "romanization": "yeah!",
         "timingEstimated": true
       },
       {
@@ -10237,9 +10237,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l012",
         "ko": "들려오는 순간",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "特柳歐嫩 瞬間",
+        "translation": "傳進耳裡的瞬間",
+        "romanization": "deulryeooneun sungan"
       },
       {
         "time": 32.83,
@@ -10247,9 +10247,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l013",
         "ko": "이 공기는 Bittersweet",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "伊 空奇嫩 Bittersweet",
+        "translation": "這空氣苦中帶甜",
+        "romanization": "i gonggineun Bittersweet"
       },
       {
         "time": 34.81,
@@ -10257,9 +10257,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l014",
         "ko": "난 노코멘트",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "南 諾口門特",
+        "translation": "我不發表意見",
+        "romanization": "nan nokomenteu"
       },
       {
         "time": 36.28,
@@ -10267,9 +10267,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l015",
         "ko": "널 끌어안을래",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "諾兒 哥漏安呢雷",
+        "translation": "想要擁你入懷",
+        "romanization": "neol kkeureoaneulrae"
       },
       {
         "time": 38.11,
@@ -10277,9 +10277,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l016",
         "ko": "손에 감긴 채로",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搜內 甘金 切樓",
+        "translation": "纏繞在手中",
+        "romanization": "sone gamgin chaero"
       },
       {
         "time": 40.33,
@@ -10287,9 +10287,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l017",
         "ko": "We gon’ pick the note",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "威 冠 皮克 德 諾特",
+        "translation": "我們將彈出音符",
+        "romanization": "We gon’ pick the note"
       },
       {
         "time": 43.47,
@@ -10297,9 +10297,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l018",
         "ko": "Ring around, ring around",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "令 阿朗 令 阿朗",
+        "translation": "一圈又一圈",
+        "romanization": "Ring around, ring around"
       },
       {
         "time": 45.55,
@@ -10307,9 +10307,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l019",
         "ko": "I’ll play all these lines",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "愛兒 普雷 歐兒 迪斯 萊恩斯",
+        "translation": "我會彈奏這些旋律",
+        "romanization": "I’ll play all these lines"
       },
       {
         "time": 48.55,
@@ -10317,9 +10317,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l020",
         "ko": "(I don’t know what to say)",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "愛 東 諾 瓦特 土 塞",
+        "translation": "我不知道該說什麼",
+        "romanization": "(I don’t know what to say)"
       },
       {
         "time": 49.68,
@@ -10327,9 +10327,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l021",
         "ko": "흘려보내도 돼",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "喝柳波內斗 推",
+        "translation": "讓它流逝也沒關係",
+        "romanization": "heulryeobonaedo dwae"
       },
       {
         "time": 52.92,
@@ -10337,9 +10337,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l022",
         "ko": "That's the way",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "戴茲 德 威",
+        "translation": "就是這樣",
+        "romanization": "That's the way"
       },
       {
         "time": 54.96,
@@ -10347,9 +10347,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l023",
         "ko": "아무렇게나 튕겨도",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "阿木漏給那 推ㄥ給斗",
+        "translation": "隨意彈奏也",
+        "romanization": "amureokena twinggyeodo"
       },
       {
         "time": 56.74,
@@ -10357,9 +10357,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l024",
         "ko": "Fit한 어울림",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "Fit 漢 歐屋林",
+        "translation": "恰到好處的和諧",
+        "romanization": "Fithan eoulrim"
       },
       {
         "time": 56.74,
@@ -10368,8 +10368,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l024",
         "ko": "Fit한 어울림",
         "phonetic": "Fit漢 歐屋lim",
-        "translation": "",
-        "romanization": "",
+        "translation": "恰到好處的和諧",
+        "romanization": "Fithan eoulrim",
         "timingEstimated": true
       },
       {
@@ -10378,9 +10378,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l025",
         "ko": "Melody on your lips",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "梅樂滴 昂 優兒 唇",
+        "translation": "你唇上的旋律",
+        "romanization": "Melody on your lips"
       },
       {
         "time": 60.12,
@@ -10389,8 +10389,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l025",
         "ko": "lips!",
         "phonetic": "lips!",
-        "translation": "",
-        "romanization": "",
+        "translation": "嘴唇！",
+        "romanization": "lips!",
         "timingEstimated": true
       },
       {
@@ -10399,9 +10399,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l026",
         "ko": "떨리는 숨이",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "抖里嫩 蘇米",
+        "translation": "顫抖的呼吸",
+        "romanization": "tteolrineun sumi"
       },
       {
         "time": 63.49,
@@ -10409,9 +10409,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l027",
         "ko": "흘러 들어오면",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "喝漏 特漏歐謬",
+        "translation": "流淌而來時",
+        "romanization": "heulreo deureoomyeon"
       },
       {
         "time": 65.6,
@@ -10419,9 +10419,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l028",
         "ko": "Feels like a dream",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "菲爾斯 賴克 呃 追夢",
+        "translation": "感覺像一場夢",
+        "romanization": "Feels like a dream"
       },
       {
         "time": 67.43,
@@ -10429,9 +10429,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l029",
         "ko": "손끝이 닿을 듯이",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "松哭提 搭額 特西",
+        "translation": "彷彿指尖就要碰觸",
+        "romanization": "sonkkeuti daeul deusi"
       },
       {
         "time": 69.64,
@@ -10439,9 +10439,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l030",
         "ko": "We make another riff",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "威 梅克 阿納德 里夫",
+        "translation": "我們再彈出一段樂句",
+        "romanization": "We make another riff"
       },
       {
         "time": 71.81,
@@ -10449,9 +10449,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l031",
         "ko": "천천히 Sweep",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "秋秋尼 Sweep",
+        "translation": "慢慢地掃弦",
+        "romanization": "cheoncheonhi Sweep"
       },
       {
         "time": 75.89,
@@ -10459,9 +10459,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l032",
         "ko": "Guitarist",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "吉他里斯特",
+        "translation": "吉他手",
+        "romanization": "Guitarist"
       },
       {
         "time": 77.37,
@@ -10469,9 +10469,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l033",
         "ko": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+        "translation": "搭啦搭的旋律",
+        "romanization": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra"
       },
       {
         "time": 81.6,
@@ -10479,9 +10479,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l034",
         "ko": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+        "translation": "搭啦搭的旋律",
+        "romanization": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da"
       },
       {
         "time": 84,
@@ -10490,8 +10490,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l034",
         "ko": "도경수!",
         "phonetic": "DOH KYUNG SOO!",
-        "translation": "",
-        "romanization": "",
+        "translation": "都敬秀！",
+        "romanization": "dogyeongsu!",
         "timingEstimated": true
       },
       {
@@ -10500,9 +10500,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l035",
         "ko": "둘만의 Love song I know",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "都瑪內 Love song I know",
+        "translation": "只屬於兩人的情歌，我知道",
+        "romanization": "dulmanui Love song I know"
       },
       {
         "time": 88.84,
@@ -10510,9 +10510,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l036",
         "ko": "우리 둘만의 Secret song I know",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "烏里 都瑪內 Secret song I know",
+        "translation": "我們兩人專屬的秘密之歌，我知道",
+        "romanization": "uri dulmanui Secret song I know"
       },
       {
         "time": 94.4,
@@ -10520,9 +10520,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l037",
         "ko": "No howling",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "諾 豪林",
+        "translation": "不再呼嘯",
+        "romanization": "No howling"
       },
       {
         "time": 94.4,
@@ -10531,8 +10531,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l037",
         "ko": "Hoo!",
         "phonetic": "Hoo!",
-        "translation": "",
-        "romanization": "",
+        "translation": "呼！",
+        "romanization": "Hoo!",
         "timingEstimated": true
       },
       {
@@ -10541,9 +10541,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l038",
         "ko": "가끔씩",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "卡根西",
+        "translation": "偶爾",
+        "romanization": "gakkeumssik"
       },
       {
         "time": 96.53,
@@ -10552,8 +10552,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l038",
         "ko": "Hoo!",
         "phonetic": "Hoo!",
-        "translation": "",
-        "romanization": "",
+        "translation": "呼！",
+        "romanization": "Hoo!",
         "timingEstimated": true
       },
       {
@@ -10562,9 +10562,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l039",
         "ko": "서로를 Bending",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搜漏冷 Bending",
+        "translation": "將彼此的音彎轉",
+        "romanization": "seororeul Bending"
       },
       {
         "time": 98.45,
@@ -10573,8 +10573,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l039",
         "ko": "Hoo!",
         "phonetic": "Hoo!",
-        "translation": "",
-        "romanization": "",
+        "translation": "呼！",
+        "romanization": "Hoo!",
         "timingEstimated": true
       },
       {
@@ -10583,9 +10583,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l040",
         "ko": "But harmonic",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "巴特 哈莫尼克",
+        "translation": "卻依然和諧",
+        "romanization": "But harmonic"
       },
       {
         "time": 101.52,
@@ -10593,9 +10593,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l041",
         "ko": "소리 나 Wah, Wah",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搜里 那 Wah Wah",
+        "translation": "發出哇哇的聲音",
+        "romanization": "sori na Wah, Wah"
       },
       {
         "time": 103.04,
@@ -10603,9 +10603,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l042",
         "ko": "볼 때마다 내게 딱 맞는 코드",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "波兒 得瑪搭 內給 搭 曼嫩 摳德",
+        "translation": "每次看你，你都是最適合我的和弦",
+        "romanization": "bol ttaemada naege ttak matneun kodeu"
       },
       {
         "time": 103.04,
@@ -10614,8 +10614,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l042",
         "ko": "볼 때마다 / 코드",
         "phonetic": "搭 / 摳de",
-        "translation": "",
-        "romanization": "",
+        "translation": "每當看見／和弦",
+        "romanization": "bol ttaemada / kodeu",
         "timingEstimated": true
       },
       {
@@ -10624,9 +10624,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l043",
         "ko": "Nothing matters as I’m with you",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "納辛 麥特斯 艾茲 愛姆 威斯 優",
+        "translation": "只要和你在一起，其他都不重要",
+        "romanization": "Nothing matters as I’m with you"
       },
       {
         "time": 109.41,
@@ -10634,9 +10634,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l044",
         "ko": "Melody on your lips",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "梅樂滴 昂 優兒 唇",
+        "translation": "你唇上的旋律",
+        "romanization": "Melody on your lips"
       },
       {
         "time": 110.15,
@@ -10645,8 +10645,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l044",
         "ko": "lips!",
         "phonetic": "lips!",
-        "translation": "",
-        "romanization": "",
+        "translation": "嘴唇！",
+        "romanization": "lips!",
         "timingEstimated": true
       },
       {
@@ -10655,9 +10655,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l045",
         "ko": "떨리는 숨이",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "抖里嫩 蘇米",
+        "translation": "顫抖的呼吸",
+        "romanization": "tteolrineun sumi"
       },
       {
         "time": 113.52,
@@ -10665,9 +10665,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l046",
         "ko": "흘러 들어오면",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "喝漏 特漏歐謬",
+        "translation": "流淌而來時",
+        "romanization": "heulreo deureoomyeon"
       },
       {
         "time": 115.68,
@@ -10675,9 +10675,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l047",
         "ko": "Feels like a dream",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "菲爾斯 賴克 呃 追夢",
+        "translation": "感覺像一場夢",
+        "romanization": "Feels like a dream"
       },
       {
         "time": 117.41,
@@ -10685,9 +10685,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l048",
         "ko": "손끝이 닿을 듯이",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "松哭提 搭額 特西",
+        "translation": "彷彿指尖就要碰觸",
+        "romanization": "sonkkeuti daeul deusi"
       },
       {
         "time": 119.63,
@@ -10695,9 +10695,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l049",
         "ko": "We make another riff",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "威 梅克 阿納德 里夫",
+        "translation": "我們再彈出一段樂句",
+        "romanization": "We make another riff"
       },
       {
         "time": 121.9,
@@ -10705,9 +10705,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l050",
         "ko": "천천히 Sweep",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "秋秋尼 Sweep",
+        "translation": "慢慢地掃弦",
+        "romanization": "cheoncheonhi Sweep"
       },
       {
         "time": 125.98,
@@ -10715,9 +10715,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l051",
         "ko": "Guitarist",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "吉他里斯特",
+        "translation": "吉他手",
+        "romanization": "Guitarist"
       },
       {
         "time": 127.45,
@@ -10725,9 +10725,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l052",
         "ko": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+        "translation": "搭啦搭的旋律",
+        "romanization": "Da-ra-da da-da ra-da-ra, da-ra-da da-da ra-da-ra"
       },
       {
         "time": 131.7,
@@ -10735,9 +10735,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l053",
         "ko": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搭啦搭 搭搭 啦搭啦，搭啦搭 搭搭 啦搭啦",
+        "translation": "搭啦搭的旋律",
+        "romanization": "Da-ra-da da-da ra-da, da-da-ra da-da-ra-da"
       },
       {
         "time": 134.06,
@@ -10746,8 +10746,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l053",
         "ko": "도경수!",
         "phonetic": "DOH KYUNG SOO!",
-        "translation": "",
-        "romanization": "",
+        "translation": "都敬秀！",
+        "romanization": "dogyeongsu!",
         "timingEstimated": true
       },
       {
@@ -10756,9 +10756,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l054",
         "ko": "둘만의 Love song I know",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "都瑪內 Love song I know",
+        "translation": "只屬於兩人的情歌，我知道",
+        "romanization": "dulmanui Love song I know"
       },
       {
         "time": 138.93,
@@ -10766,9 +10766,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l055",
         "ko": "우리 둘만의 Secret song I know",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "烏里 都瑪內 Secret song I know",
+        "translation": "我們兩人專屬的秘密之歌，我知道",
+        "romanization": "uri dulmanui Secret song I know"
       },
       {
         "time": 144.05,
@@ -10776,9 +10776,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l056",
         "ko": "I’ll pick you up when you’re lonely",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "愛兒 皮克 優 阿普 溫 優兒 隆利",
+        "translation": "當你孤單時，我會接住你",
+        "romanization": "I’ll pick you up when you’re lonely"
       },
       {
         "time": 147.07,
@@ -10786,9 +10786,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l057",
         "ko": "말 한 줄까지 We tune all day",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "馬兒 漢 久兒嘎基 We tune all day",
+        "translation": "連一句話都能讓我們整天調和",
+        "romanization": "mal han julkkaji We tune all day"
       },
       {
         "time": 152.29,
@@ -10796,9 +10796,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l058",
         "ko": "I’ll pick you up when you call me",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "愛兒 皮克 優 阿普 溫 優 考兒 米",
+        "translation": "當你呼喚我時，我會接住你",
+        "romanization": "I’ll pick you up when you call me"
       },
       {
         "time": 155.42,
@@ -10806,9 +10806,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l059",
         "ko": "맞춘 것같이 We",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "馬春 勾嘎起 We",
+        "translation": "彷彿彼此配合好一樣，我們",
+        "romanization": "matchun geotgati We"
       },
       {
         "time": 158.49,
@@ -10816,9 +10816,9 @@ window.CHEER_SEED=[
         "type": "singer",
         "lineId": "l060",
         "ko": "Da-ra-da-da-da-ra-da",
-        "phonetic": "",
-        "translation": "",
-        "romanization": ""
+        "phonetic": "搭 啦 搭 搭 搭 啦 搭",
+        "translation": "搭啦搭的旋律",
+        "romanization": "Da-ra-da-da-da-ra-da"
       },
       {
         "time": 161.8,
@@ -10827,8 +10827,8 @@ window.CHEER_SEED=[
         "anchorLineId": "l060",
         "ko": "歡呼",
         "phonetic": "歡呼",
-        "translation": "",
-        "romanization": "",
+        "translation": "歡呼",
+        "romanization": "歡呼",
         "timingEstimated": true
       }
     ],
