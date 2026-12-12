@@ -4,25 +4,760 @@ window.CHEER_SEED=[
     "id": "concert-01-sing-it-loud",
     "artist": "都敬秀 D.O.",
     "title": "Sing It Loud",
-    "album": "演唱會歌單",
+    "album": "Dopamine",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "JRS0Qv-5aw4",
+        "sourceUrl": "https://www.youtube.com/watch?v=JRS0Qv-5aw4",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 4.01,
+            "type": "singer",
+            "ko": "(Oh)",
+            "translation": "哦",
+            "phonetic": "(Oh)",
+            "romanization": "(Oh)"
+          },
+          {
+            "time": 8.43,
+            "type": "singer",
+            "ko": "(Oh)",
+            "translation": "哦",
+            "phonetic": "(Oh)",
+            "romanization": "(Oh)"
+          },
+          {
+            "time": 10.53,
+            "type": "singer",
+            "ko": "We sing it loud tonight",
+            "translation": "今晚我們放聲歌唱",
+            "phonetic": "We sing it loud tonight",
+            "romanization": "We sing it loud tonight"
+          },
+          {
+            "time": 21.59,
+            "type": "singer",
+            "ko": "정신없이 바쁜 세상 속",
+            "translation": "在忙得暈頭轉向的世界裡",
+            "phonetic": "瓊西諾普西 巴噴 塞桑 搜克",
+            "romanization": "Jeongsineopsi bappeun sesang sok"
+          },
+          {
+            "time": 23.94,
+            "type": "singer",
+            "ko": "어느새 무표정해진 걸",
+            "translation": "不知不覺臉上沒了表情",
+            "phonetic": "歐呢賽 木票瓊嘿金 勾兒",
+            "romanization": "Eoneusae mupyojeonghaejin geol"
+          },
+          {
+            "time": 25.78,
+            "type": "singer",
+            "ko": "따분했던 그 일상과",
+            "translation": "和那無聊的日常",
+            "phonetic": "搭奔嘿東 可 伊兒桑瓜",
+            "romanization": "Ttabunhaetdeon geu ilsanggwa"
+          },
+          {
+            "time": 28,
+            "type": "singer",
+            "ko": "거리를 둘까 오늘만",
+            "translation": "就今天，拉開點距離好嗎",
+            "phonetic": "勾里勒 督兒嘎 歐嫩曼",
+            "romanization": "Georireul dulkka oneulman"
+          },
+          {
+            "time": 30.26,
+            "type": "singer",
+            "ko": "차오르는 한숨이",
+            "translation": "一聲聲湧上來的嘆息",
+            "phonetic": "差歐勒嫩 韓蘇米",
+            "romanization": "Chaoreuneun hansumi"
+          },
+          {
+            "time": 32.45,
+            "type": "singer",
+            "ko": "익숙해진 네 하루 위",
+            "translation": "早已成了你每天的習慣",
+            "phonetic": "益蘇開金 尼 哈嚕 威",
+            "romanization": "Iksukhaejin ne haru wi"
+          },
+          {
+            "time": 34.75,
+            "type": "singer",
+            "ko": "잠시 너를 위로할",
+            "translation": "想給你片刻安慰",
+            "phonetic": "暫西 諾勒 威囉哈兒",
+            "romanization": "Jamsi neoreul wirohal"
+          },
+          {
+            "time": 36.87,
+            "type": "singer",
+            "ko": "노래 되어 주고 싶어 난",
+            "translation": "我想化作這樣的一首歌",
+            "phonetic": "挪雷 堆歐 朱勾 西坡 南",
+            "romanization": "Norae doeeo jugo sipeo nan"
+          },
+          {
+            "time": 39.4,
+            "type": "singer",
+            "ko": "이 노래를 따라 Vibe",
+            "translation": "跟著這首歌搖擺",
+            "phonetic": "伊 挪雷勒 搭拉 Vibe",
+            "romanization": "I noraereul ttara Vibe"
+          },
+          {
+            "time": 42.8,
+            "type": "singer",
+            "ko": "즐겨봐 Don't think twice",
+            "translation": "盡情享受，別想太多",
+            "phonetic": "茲兒給唷爸 Don't think twice",
+            "romanization": "Jeulgyeobwa Don't think twice"
+          },
+          {
+            "time": 44.63,
+            "type": "singer",
+            "ko": "널 내게 맡겨봐",
+            "translation": "試著把自己交給我",
+            "phonetic": "諾兒 內給 馬ㄊ給唷爸",
+            "romanization": "Neol naege matgyeobwa"
+          },
+          {
+            "time": 47.31,
+            "type": "singer",
+            "ko": "Just sing it louder",
+            "translation": "再唱得大聲一點",
+            "phonetic": "Just sing it louder",
+            "romanization": "Just sing it louder"
+          },
+          {
+            "time": 49.09,
+            "type": "singer",
+            "ko": "(Oh) 다 함께 불러 All night long",
+            "translation": "哦，一起唱上一整夜",
+            "phonetic": "(Oh) 搭 夯給 布囉 All night long",
+            "romanization": "(Oh) da hamkke bulleo All night long"
+          },
+          {
+            "time": 55.74,
+            "type": "singer",
+            "ko": "(Huh oh) 하늘 높이 소리쳐",
+            "translation": "向著高空大聲喊",
+            "phonetic": "(Huh oh) 哈嫩 諾皮 搜里秋",
+            "romanization": "(Huh oh) haneul nopi sorichyeo"
+          },
+          {
+            "time": 64.42,
+            "type": "singer",
+            "ko": "Turn it up and sing it loud (Oh)",
+            "translation": "把音量轉大，放聲歌唱吧",
+            "phonetic": "Turn it up and sing it loud (Oh)",
+            "romanization": "Turn it up and sing it loud (Oh)"
+          },
+          {
+            "time": 68.87,
+            "type": "singer",
+            "ko": "We're never coming down (Oh)",
+            "translation": "我們的熱情永遠不會冷卻",
+            "phonetic": "We're never coming down (Oh)",
+            "romanization": "We're never coming down (Oh)"
+          },
+          {
+            "time": 73.27,
+            "type": "singer",
+            "ko": "Your heart beating next to mine",
+            "translation": "你的心緊挨著我的心跳動",
+            "phonetic": "Your heart beating next to mine",
+            "romanization": "Your heart beating next to mine"
+          },
+          {
+            "time": 76.85,
+            "type": "singer",
+            "ko": "숨이 차도 괜찮아",
+            "translation": "喘不過氣也沒關係",
+            "phonetic": "蘇米 差豆 肯洽拿",
+            "romanization": "Sumi chado gwaenchanha"
+          },
+          {
+            "time": 78.65,
+            "type": "singer",
+            "ko": "주저 없이 불러봐",
+            "translation": "別猶豫，唱出來吧",
+            "phonetic": "朱啾 歐普西 布囉爸",
+            "romanization": "Jujeo eopsi bulleobwa"
+          },
+          {
+            "time": 80.8,
+            "type": "singer",
+            "ko": "We're singing to the sky",
+            "translation": "我們向天空歌唱",
+            "phonetic": "We're singing to the sky",
+            "romanization": "We're singing to the sky"
+          },
+          {
+            "time": 83.2,
+            "type": "singer",
+            "ko": "입가에 웃음이",
+            "translation": "嘴角漾起笑容",
+            "phonetic": "伊嘎欸 屋瑟米",
+            "romanization": "Ipgae useumi"
+          },
+          {
+            "time": 85.32,
+            "type": "singer",
+            "ko": "들려오는 Harmony",
+            "translation": "耳邊傳來和聲",
+            "phonetic": "得兒溜歐嫩 Harmony",
+            "romanization": "Deullyeooneun Harmony"
+          },
+          {
+            "time": 87.63,
+            "type": "singer",
+            "ko": "너만을 위한 Stage 맘이 가는 대로 해",
+            "translation": "專屬於你的舞台，隨心所欲吧",
+            "phonetic": "諾馬嫩 威韓 Stage 馬米 嘎嫩 得囉 嘿",
+            "romanization": "Neomaneul wihan Stage mami ganeun daero hae"
+          },
+          {
+            "time": 92.07,
+            "type": "singer",
+            "ko": "심장 소릴 따라 Vibe",
+            "translation": "跟著心跳搖擺",
+            "phonetic": "心臟 搜里兒 搭拉 Vibe",
+            "romanization": "Simjang soril ttara Vibe"
+          },
+          {
+            "time": 95.22,
+            "type": "singer",
+            "ko": "느껴 Don't think twice",
+            "translation": "用心感受，別想太多",
+            "phonetic": "呢給唷 Don't think twice",
+            "romanization": "Neukkyeo Don't think twice"
+          },
+          {
+            "time": 97.2,
+            "type": "singer",
+            "ko": "더 크게 질러봐",
+            "translation": "再喊大聲一點",
+            "phonetic": "豆 可給 吉囉爸",
+            "romanization": "Deo keuge jilleobwa"
+          },
+          {
+            "time": 100.3,
+            "type": "singer",
+            "ko": "Just sing it louder",
+            "translation": "再唱得大聲一點",
+            "phonetic": "Just sing it louder",
+            "romanization": "Just sing it louder"
+          },
+          {
+            "time": 101.81,
+            "type": "singer",
+            "ko": "(Oh) 다 함께 불러 All night long",
+            "translation": "哦，一起唱上一整夜",
+            "phonetic": "(Oh) 搭 夯給 布囉 All night long",
+            "romanization": "(Oh) da hamkke bulleo All night long"
+          },
+          {
+            "time": 108.42,
+            "type": "singer",
+            "ko": "(Huh oh) 하늘 높이 소리쳐",
+            "translation": "向著高空大聲喊",
+            "phonetic": "(Huh oh) 哈嫩 諾皮 搜里秋",
+            "romanization": "(Huh oh) haneul nopi sorichyeo"
+          },
+          {
+            "time": 117.16,
+            "type": "singer",
+            "ko": "Turn it up and sing it loud (Oh)",
+            "translation": "把音量轉大，放聲歌唱吧",
+            "phonetic": "Turn it up and sing it loud (Oh)",
+            "romanization": "Turn it up and sing it loud (Oh)"
+          },
+          {
+            "time": 121.58,
+            "type": "singer",
+            "ko": "We're never coming down (Oh)",
+            "translation": "我們的熱情永遠不會冷卻",
+            "phonetic": "We're never coming down (Oh)",
+            "romanization": "We're never coming down (Oh)"
+          },
+          {
+            "time": 126.04,
+            "type": "singer",
+            "ko": "Close your eyes, count to three",
+            "translation": "閉上眼睛，數到三",
+            "phonetic": "Close your eyes, count to three",
+            "romanization": "Close your eyes, count to three"
+          },
+          {
+            "time": 135.61,
+            "type": "singer",
+            "ko": "이 순간",
+            "translation": "這一刻",
+            "phonetic": "伊 孫關",
+            "romanization": "I sungan"
+          },
+          {
+            "time": 139.78,
+            "type": "singer",
+            "ko": "This is meant to be",
+            "translation": "是命中注定的",
+            "phonetic": "This is meant to be",
+            "romanization": "This is meant to be"
+          },
+          {
+            "time": 145.04,
+            "type": "singer",
+            "ko": "(Huh oh) 다 함께 불러 All night long",
+            "translation": "一起唱上一整夜",
+            "phonetic": "(Huh oh) 搭 夯給 布囉 All night long",
+            "romanization": "(Huh oh) da hamkke bulleo All night long"
+          },
+          {
+            "time": 152.97,
+            "type": "singer",
+            "ko": "(Huh oh) 하늘 높이 소리쳐",
+            "translation": "向著高空大聲喊",
+            "phonetic": "(Huh oh) 哈嫩 諾皮 搜里秋",
+            "romanization": "(Huh oh) haneul nopi sorichyeo"
+          },
+          {
+            "time": 161.43,
+            "type": "singer",
+            "ko": "온몸을 맡겨 (Huh oh)",
+            "translation": "讓全身跟著節奏走",
+            "phonetic": "溫摸悶 馬ㄊ給唷 (Huh oh)",
+            "romanization": "Onmomeul matgyeo (Huh oh)"
+          },
+          {
+            "time": 164.11,
+            "type": "singer",
+            "ko": "더 크게 외쳐",
+            "translation": "再喊大聲一點",
+            "phonetic": "豆 可給 威秋",
+            "romanization": "Deo keuge oechyeo"
+          },
+          {
+            "time": 165.37,
+            "type": "singer",
+            "ko": "불러봐 마음껏",
+            "translation": "盡情唱吧",
+            "phonetic": "布囉爸 馬恩勾ㄊ",
+            "romanization": "Bulleobwa maeumkkeot"
+          },
+          {
+            "time": 167.77,
+            "type": "singer",
+            "ko": "All night long (Oh)",
+            "translation": "一整夜",
+            "phonetic": "All night long (Oh)",
+            "romanization": "All night long (Oh)"
+          },
+          {
+            "time": 170.49,
+            "type": "singer",
+            "ko": "Just sing it (Huh oh)",
+            "translation": "唱吧",
+            "phonetic": "Just sing it (Huh oh)",
+            "romanization": "Just sing it (Huh oh)"
+          },
+          {
+            "time": 174.28,
+            "type": "singer",
+            "ko": "Just sing it loud",
+            "translation": "放聲唱吧",
+            "phonetic": "Just sing it loud",
+            "romanization": "Just sing it loud"
+          },
+          {
+            "time": 175.57,
+            "type": "singer",
+            "ko": "Want you always with me",
+            "translation": "希望你一直在我身邊",
+            "phonetic": "Want you always with me",
+            "romanization": "Want you always with me"
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 4.01,
+        "type": "singer",
+        "ko": "(Oh)",
+        "translation": "哦",
+        "phonetic": "(Oh)",
+        "romanization": "(Oh)"
+      },
+      {
+        "time": 8.43,
+        "type": "singer",
+        "ko": "(Oh)",
+        "translation": "哦",
+        "phonetic": "(Oh)",
+        "romanization": "(Oh)"
+      },
+      {
+        "time": 10.53,
+        "type": "singer",
+        "ko": "We sing it loud tonight",
+        "translation": "今晚我們放聲歌唱",
+        "phonetic": "We sing it loud tonight",
+        "romanization": "We sing it loud tonight"
+      },
+      {
+        "time": 21.59,
+        "type": "singer",
+        "ko": "정신없이 바쁜 세상 속",
+        "translation": "在忙得暈頭轉向的世界裡",
+        "phonetic": "瓊西諾普西 巴噴 塞桑 搜克",
+        "romanization": "Jeongsineopsi bappeun sesang sok"
+      },
+      {
+        "time": 23.94,
+        "type": "singer",
+        "ko": "어느새 무표정해진 걸",
+        "translation": "不知不覺臉上沒了表情",
+        "phonetic": "歐呢賽 木票瓊嘿金 勾兒",
+        "romanization": "Eoneusae mupyojeonghaejin geol"
+      },
+      {
+        "time": 25.78,
+        "type": "singer",
+        "ko": "따분했던 그 일상과",
+        "translation": "和那無聊的日常",
+        "phonetic": "搭奔嘿東 可 伊兒桑瓜",
+        "romanization": "Ttabunhaetdeon geu ilsanggwa"
+      },
+      {
+        "time": 28,
+        "type": "singer",
+        "ko": "거리를 둘까 오늘만",
+        "translation": "就今天，拉開點距離好嗎",
+        "phonetic": "勾里勒 督兒嘎 歐嫩曼",
+        "romanization": "Georireul dulkka oneulman"
+      },
+      {
+        "time": 30.26,
+        "type": "singer",
+        "ko": "차오르는 한숨이",
+        "translation": "一聲聲湧上來的嘆息",
+        "phonetic": "差歐勒嫩 韓蘇米",
+        "romanization": "Chaoreuneun hansumi"
+      },
+      {
+        "time": 32.45,
+        "type": "singer",
+        "ko": "익숙해진 네 하루 위",
+        "translation": "早已成了你每天的習慣",
+        "phonetic": "益蘇開金 尼 哈嚕 威",
+        "romanization": "Iksukhaejin ne haru wi"
+      },
+      {
+        "time": 34.75,
+        "type": "singer",
+        "ko": "잠시 너를 위로할",
+        "translation": "想給你片刻安慰",
+        "phonetic": "暫西 諾勒 威囉哈兒",
+        "romanization": "Jamsi neoreul wirohal"
+      },
+      {
+        "time": 36.87,
+        "type": "singer",
+        "ko": "노래 되어 주고 싶어 난",
+        "translation": "我想化作這樣的一首歌",
+        "phonetic": "挪雷 堆歐 朱勾 西坡 南",
+        "romanization": "Norae doeeo jugo sipeo nan"
+      },
+      {
+        "time": 39.4,
+        "type": "singer",
+        "ko": "이 노래를 따라 Vibe",
+        "translation": "跟著這首歌搖擺",
+        "phonetic": "伊 挪雷勒 搭拉 Vibe",
+        "romanization": "I noraereul ttara Vibe"
+      },
+      {
+        "time": 42.8,
+        "type": "singer",
+        "ko": "즐겨봐 Don't think twice",
+        "translation": "盡情享受，別想太多",
+        "phonetic": "茲兒給唷爸 Don't think twice",
+        "romanization": "Jeulgyeobwa Don't think twice"
+      },
+      {
+        "time": 44.63,
+        "type": "singer",
+        "ko": "널 내게 맡겨봐",
+        "translation": "試著把自己交給我",
+        "phonetic": "諾兒 內給 馬ㄊ給唷爸",
+        "romanization": "Neol naege matgyeobwa"
+      },
+      {
+        "time": 47.31,
+        "type": "singer",
+        "ko": "Just sing it louder",
+        "translation": "再唱得大聲一點",
+        "phonetic": "Just sing it louder",
+        "romanization": "Just sing it louder"
+      },
+      {
+        "time": 49.09,
+        "type": "singer",
+        "ko": "(Oh) 다 함께 불러 All night long",
+        "translation": "哦，一起唱上一整夜",
+        "phonetic": "(Oh) 搭 夯給 布囉 All night long",
+        "romanization": "(Oh) da hamkke bulleo All night long"
+      },
+      {
+        "time": 55.74,
+        "type": "singer",
+        "ko": "(Huh oh) 하늘 높이 소리쳐",
+        "translation": "向著高空大聲喊",
+        "phonetic": "(Huh oh) 哈嫩 諾皮 搜里秋",
+        "romanization": "(Huh oh) haneul nopi sorichyeo"
+      },
+      {
+        "time": 64.42,
+        "type": "singer",
+        "ko": "Turn it up and sing it loud (Oh)",
+        "translation": "把音量轉大，放聲歌唱吧",
+        "phonetic": "Turn it up and sing it loud (Oh)",
+        "romanization": "Turn it up and sing it loud (Oh)"
+      },
+      {
+        "time": 68.87,
+        "type": "singer",
+        "ko": "We're never coming down (Oh)",
+        "translation": "我們的熱情永遠不會冷卻",
+        "phonetic": "We're never coming down (Oh)",
+        "romanization": "We're never coming down (Oh)"
+      },
+      {
+        "time": 73.27,
+        "type": "singer",
+        "ko": "Your heart beating next to mine",
+        "translation": "你的心緊挨著我的心跳動",
+        "phonetic": "Your heart beating next to mine",
+        "romanization": "Your heart beating next to mine"
+      },
+      {
+        "time": 76.85,
+        "type": "singer",
+        "ko": "숨이 차도 괜찮아",
+        "translation": "喘不過氣也沒關係",
+        "phonetic": "蘇米 差豆 肯洽拿",
+        "romanization": "Sumi chado gwaenchanha"
+      },
+      {
+        "time": 78.65,
+        "type": "singer",
+        "ko": "주저 없이 불러봐",
+        "translation": "別猶豫，唱出來吧",
+        "phonetic": "朱啾 歐普西 布囉爸",
+        "romanization": "Jujeo eopsi bulleobwa"
+      },
+      {
+        "time": 80.8,
+        "type": "singer",
+        "ko": "We're singing to the sky",
+        "translation": "我們向天空歌唱",
+        "phonetic": "We're singing to the sky",
+        "romanization": "We're singing to the sky"
+      },
+      {
+        "time": 83.2,
+        "type": "singer",
+        "ko": "입가에 웃음이",
+        "translation": "嘴角漾起笑容",
+        "phonetic": "伊嘎欸 屋瑟米",
+        "romanization": "Ipgae useumi"
+      },
+      {
+        "time": 85.32,
+        "type": "singer",
+        "ko": "들려오는 Harmony",
+        "translation": "耳邊傳來和聲",
+        "phonetic": "得兒溜歐嫩 Harmony",
+        "romanization": "Deullyeooneun Harmony"
+      },
+      {
+        "time": 87.63,
+        "type": "singer",
+        "ko": "너만을 위한 Stage 맘이 가는 대로 해",
+        "translation": "專屬於你的舞台，隨心所欲吧",
+        "phonetic": "諾馬嫩 威韓 Stage 馬米 嘎嫩 得囉 嘿",
+        "romanization": "Neomaneul wihan Stage mami ganeun daero hae"
+      },
+      {
+        "time": 92.07,
+        "type": "singer",
+        "ko": "심장 소릴 따라 Vibe",
+        "translation": "跟著心跳搖擺",
+        "phonetic": "心臟 搜里兒 搭拉 Vibe",
+        "romanization": "Simjang soril ttara Vibe"
+      },
+      {
+        "time": 95.22,
+        "type": "singer",
+        "ko": "느껴 Don't think twice",
+        "translation": "用心感受，別想太多",
+        "phonetic": "呢給唷 Don't think twice",
+        "romanization": "Neukkyeo Don't think twice"
+      },
+      {
+        "time": 97.2,
+        "type": "singer",
+        "ko": "더 크게 질러봐",
+        "translation": "再喊大聲一點",
+        "phonetic": "豆 可給 吉囉爸",
+        "romanization": "Deo keuge jilleobwa"
+      },
+      {
+        "time": 100.3,
+        "type": "singer",
+        "ko": "Just sing it louder",
+        "translation": "再唱得大聲一點",
+        "phonetic": "Just sing it louder",
+        "romanization": "Just sing it louder"
+      },
+      {
+        "time": 101.81,
+        "type": "singer",
+        "ko": "(Oh) 다 함께 불러 All night long",
+        "translation": "哦，一起唱上一整夜",
+        "phonetic": "(Oh) 搭 夯給 布囉 All night long",
+        "romanization": "(Oh) da hamkke bulleo All night long"
+      },
+      {
+        "time": 108.42,
+        "type": "singer",
+        "ko": "(Huh oh) 하늘 높이 소리쳐",
+        "translation": "向著高空大聲喊",
+        "phonetic": "(Huh oh) 哈嫩 諾皮 搜里秋",
+        "romanization": "(Huh oh) haneul nopi sorichyeo"
+      },
+      {
+        "time": 117.16,
+        "type": "singer",
+        "ko": "Turn it up and sing it loud (Oh)",
+        "translation": "把音量轉大，放聲歌唱吧",
+        "phonetic": "Turn it up and sing it loud (Oh)",
+        "romanization": "Turn it up and sing it loud (Oh)"
+      },
+      {
+        "time": 121.58,
+        "type": "singer",
+        "ko": "We're never coming down (Oh)",
+        "translation": "我們的熱情永遠不會冷卻",
+        "phonetic": "We're never coming down (Oh)",
+        "romanization": "We're never coming down (Oh)"
+      },
+      {
+        "time": 126.04,
+        "type": "singer",
+        "ko": "Close your eyes, count to three",
+        "translation": "閉上眼睛，數到三",
+        "phonetic": "Close your eyes, count to three",
+        "romanization": "Close your eyes, count to three"
+      },
+      {
+        "time": 135.61,
+        "type": "singer",
+        "ko": "이 순간",
+        "translation": "這一刻",
+        "phonetic": "伊 孫關",
+        "romanization": "I sungan"
+      },
+      {
+        "time": 139.78,
+        "type": "singer",
+        "ko": "This is meant to be",
+        "translation": "是命中注定的",
+        "phonetic": "This is meant to be",
+        "romanization": "This is meant to be"
+      },
+      {
+        "time": 145.04,
+        "type": "singer",
+        "ko": "(Huh oh) 다 함께 불러 All night long",
+        "translation": "一起唱上一整夜",
+        "phonetic": "(Huh oh) 搭 夯給 布囉 All night long",
+        "romanization": "(Huh oh) da hamkke bulleo All night long"
+      },
+      {
+        "time": 152.97,
+        "type": "singer",
+        "ko": "(Huh oh) 하늘 높이 소리쳐",
+        "translation": "向著高空大聲喊",
+        "phonetic": "(Huh oh) 哈嫩 諾皮 搜里秋",
+        "romanization": "(Huh oh) haneul nopi sorichyeo"
+      },
+      {
+        "time": 161.43,
+        "type": "singer",
+        "ko": "온몸을 맡겨 (Huh oh)",
+        "translation": "讓全身跟著節奏走",
+        "phonetic": "溫摸悶 馬ㄊ給唷 (Huh oh)",
+        "romanization": "Onmomeul matgyeo (Huh oh)"
+      },
+      {
+        "time": 164.11,
+        "type": "singer",
+        "ko": "더 크게 외쳐",
+        "translation": "再喊大聲一點",
+        "phonetic": "豆 可給 威秋",
+        "romanization": "Deo keuge oechyeo"
+      },
+      {
+        "time": 165.37,
+        "type": "singer",
+        "ko": "불러봐 마음껏",
+        "translation": "盡情唱吧",
+        "phonetic": "布囉爸 馬恩勾ㄊ",
+        "romanization": "Bulleobwa maeumkkeot"
+      },
+      {
+        "time": 167.77,
+        "type": "singer",
+        "ko": "All night long (Oh)",
+        "translation": "一整夜",
+        "phonetic": "All night long (Oh)",
+        "romanization": "All night long (Oh)"
+      },
+      {
+        "time": 170.49,
+        "type": "singer",
+        "ko": "Just sing it (Huh oh)",
+        "translation": "唱吧",
+        "phonetic": "Just sing it (Huh oh)",
+        "romanization": "Just sing it (Huh oh)"
+      },
+      {
+        "time": 174.28,
+        "type": "singer",
+        "ko": "Just sing it loud",
+        "translation": "放聲唱吧",
+        "phonetic": "Just sing it loud",
+        "romanization": "Just sing it loud"
+      },
+      {
+        "time": 175.57,
+        "type": "singer",
+        "ko": "Want you always with me",
+        "translation": "希望你一直在我身邊",
+        "phonetic": "Want you always with me",
+        "romanization": "Want you always with me"
+      }
+    ]
   },
   {
     "id": "concert-02-dumb-feat-penomeco",
@@ -15346,5 +16081,29 @@ window.CHEER_SEED=[
         "end": 162.25
       }
     ]
+  },
+  {
+    "id": "concert-23-5-minutes",
+    "artist": "都敬秀 D.O.",
+    "title": "5 minutes",
+    "album": "演唱會歌單",
+    "color": "#f18ab2",
+    "dataStatus": "missing-source",
+    "missing": [
+      "original-video",
+      "verified-timeline"
+    ],
+    "sources": [
+      {
+        "id": "pending",
+        "name": "待提供資料",
+        "kind": "unknown",
+        "youtube": "",
+        "lines": []
+      }
+    ],
+    "activeSource": "pending",
+    "lines": [],
+    "noChant": true
   }
 ];
