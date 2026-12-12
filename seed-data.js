@@ -5882,25 +5882,730 @@ window.CHEER_SEED=[
     "id": "concert-06-wonder",
     "artist": "都敬秀 D.O.",
     "title": "기적 (Wonder)",
-    "album": "演唱會歌單",
+    "album": "Expectation - The 2nd Mini Album",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "1cp6Oq1Zm34",
+        "sourceUrl": "https://www.youtube.com/watch?v=1cp6Oq1Zm34",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 13.53,
+            "type": "singer",
+            "ko": "아무것도 아닌 일에 새기는 의미",
+            "translation": "在微不足道的小事上刻下意義",
+            "phonetic": "阿木勾豆 阿寧 伊雷 賽基嫩 意米",
+            "romanization": "amugeotdo anin ire saegineun uimi"
+          },
+          {
+            "time": 16.95,
+            "type": "singer",
+            "ko": "바란 대로 써내린 소설의 글쓴이",
+            "translation": "我是照心願寫下這部小說的作者",
+            "phonetic": "巴蘭 得囉 搜內林 搜搜雷 可森尼",
+            "romanization": "baran daero sseonaerin soseorui geulsseuni"
+          },
+          {
+            "time": 20.1,
+            "type": "singer",
+            "ko": "끝없는 기대 너와의 미래",
+            "translation": "無盡的期待，和你的未來",
+            "phonetic": "根歐嫩 基得 諾哇欸 米雷",
+            "romanization": "kkeuteopneun gidae neowaui mirae"
+          },
+          {
+            "time": 23.12,
+            "type": "singer",
+            "ko": "이뤄질 수만 있다면, 몇 번을 다시 써내려",
+            "translation": "只要能實現，我願一再重寫",
+            "phonetic": "伊我吉兒 蘇曼 伊搭棉，謬 波嫩 搭西 搜內溜",
+            "romanization": "irwojil suman itdamyeon, myeot beoneul dasi sseonaeryeo"
+          },
+          {
+            "time": 26.82,
+            "type": "singer",
+            "ko": "작은 우연들에 넘긴 새로운 장면",
+            "translation": "小小的巧合翻開了新的場景",
+            "phonetic": "恰根 屋唷ㄋ得雷 農金 賽囉溫 場棉",
+            "romanization": "jageun uyeondeure neomgin saeroun jangmyeon"
+          },
+          {
+            "time": 30.35,
+            "type": "singer",
+            "ko": "커져가는 마음은 이미 눈치챘어",
+            "translation": "漸漸膨脹的心意，早就察覺了",
+            "phonetic": "可啾嘎嫩 馬恩悶 伊米 努七切搜",
+            "romanization": "keojyeoganeun maeumeun imi nunchichaesseo"
+          },
+          {
+            "time": 33.22,
+            "type": "singer",
+            "ko": "우리 이야기 어떤 마지막이?",
+            "translation": "我們的故事會有怎樣的結局？",
+            "phonetic": "屋里 伊呀基 歐東 馬基馬基",
+            "romanization": "uri iyagi eotteon majimagi?"
+          },
+          {
+            "time": 36.26,
+            "type": "singer",
+            "ko": "상상한 만큼 이뤄진다면, 이 밤을 다 새워",
+            "translation": "若能如想像般實現，我願徹夜不眠",
+            "phonetic": "桑桑韓 曼肯 伊我金搭棉 伊 巴悶 搭 賽我",
+            "romanization": "sangsanghan mankeum irwojindamyeon, i bameul da saewo"
+          },
+          {
+            "time": 40.1,
+            "type": "singer",
+            "ko": "후, 우우후",
+            "translation": "呼，嗚嗚呼",
+            "phonetic": "呼 屋屋呼",
+            "romanization": "hu, uuhu"
+          },
+          {
+            "time": 42.59,
+            "type": "singer",
+            "ko": "더 어렵기 전에 꺼내본 말들과",
+            "translation": "趁還能開口時說出的那些話",
+            "phonetic": "豆 歐留基 全欸 勾內本 馬兒得瓜",
+            "romanization": "deo eoryeopgi jeone kkeonaebon maldeulgwa"
+          },
+          {
+            "time": 46.56,
+            "type": "singer",
+            "ko": "후, 우우후",
+            "translation": "呼，嗚嗚呼",
+            "phonetic": "呼 屋屋呼",
+            "romanization": "hu, uuhu"
+          },
+          {
+            "time": 49.38,
+            "type": "singer",
+            "ko": "오, 꿈만 같던 대답",
+            "translation": "哦，如夢般的回答",
+            "phonetic": "歐 公曼 嘎東 得搭",
+            "romanization": "o, kkumman gatdeon daedap"
+          },
+          {
+            "time": 52.59,
+            "type": "singer",
+            "ko": "모든 게 다 설레지",
+            "translation": "一切都讓我心動",
+            "phonetic": "摸登 給 搭 搜雷基",
+            "romanization": "modeun ge da seolreji"
+          },
+          {
+            "time": 55.85,
+            "type": "singer",
+            "ko": "혼자서 바라던 맘이",
+            "translation": "獨自盼望的心願",
+            "phonetic": "婚加搜 巴拉東 馬米",
+            "romanization": "honjaseo baradeon mami"
+          },
+          {
+            "time": 59.14,
+            "type": "singer",
+            "ko": "하나 둘 이뤄질 날이",
+            "translation": "一個個實現的那一天",
+            "phonetic": "哈那 督兒 伊我吉兒 那里",
+            "romanization": "hana dul irwojil nari"
+          },
+          {
+            "time": 62.54,
+            "type": "singer",
+            "ko": "내겐 소설 같아, 너를 만난 기적",
+            "translation": "遇見你的奇蹟，對我來說像小說一樣",
+            "phonetic": "內根 搜搜兒 嘎他 諾勒 曼南 基啾克",
+            "romanization": "naegen soseol gata, neoreul mannan gijeok"
+          },
+          {
+            "time": 66.54,
+            "type": "singer",
+            "ko": "같은 생각 같은, 마음 둘만의 비밀",
+            "translation": "一樣的想法，一樣的心，兩個人的祕密",
+            "phonetic": "嘎吞 森嘎 嘎吞 馬恩 督兒馬內 比米兒",
+            "romanization": "gateun saenggak gateun, maeum dulmanui bimil"
+          },
+          {
+            "time": 69.74,
+            "type": "singer",
+            "ko": "너무나도 많은 것을 바라고 있나?",
+            "translation": "是我奢求太多了嗎？",
+            "phonetic": "諾木那豆 馬嫩 勾瑟 巴拉勾 因那",
+            "romanization": "neomunado maneun geoseul barago itna?"
+          },
+          {
+            "time": 72.98,
+            "type": "singer",
+            "ko": "나의 마음과, 너의 마음이",
+            "translation": "我的心和你的心",
+            "phonetic": "那欸 馬恩瓜 諾欸 馬厄米",
+            "romanization": "naui maeumgwa, neoui maeumi"
+          },
+          {
+            "time": 75.94,
+            "type": "singer",
+            "ko": "같아질 수만 있다면, 몇 번을 다시 써내려",
+            "translation": "只要能變得一樣，我願一再重寫",
+            "phonetic": "嘎他吉兒 蘇曼 伊搭棉 謬 波嫩 搭西 搜內溜",
+            "romanization": "gatajil suman itdamyeon, myeot beoneul dasi sseonaeryeo"
+          },
+          {
+            "time": 79.91,
+            "type": "singer",
+            "ko": "(우우) 모든 문장 속에다",
+            "translation": "（嗚嗚）在每一個句子裡",
+            "phonetic": "（屋屋）摸登 門江 搜給搭",
+            "romanization": "(uu) modeun munjang sogeda"
+          },
+          {
+            "time": 83.17,
+            "type": "singer",
+            "ko": "(우우) 예쁜 단어로 널 채워봐",
+            "translation": "（嗚嗚）用美好的字眼寫滿你",
+            "phonetic": "（屋屋）耶噴 丹歐囉 諾兒 切我爸",
+            "romanization": "(uu) yeppeun daneoro neol chaewobwa"
+          },
+          {
+            "time": 86.32,
+            "type": "singer",
+            "ko": "(우우) 다음 이야기 어떤 장면이?",
+            "translation": "（嗚嗚）下一段故事會是什麼場景？",
+            "phonetic": "（屋屋）搭恩 伊呀基 歐東 場棉尼",
+            "romanization": "(uu) daeum iyagi eotteon jangmyeoni?"
+          },
+          {
+            "time": 89.02,
+            "type": "singer",
+            "ko": "상상한 만큼 이뤄진다면, 이 밤을 다 새워",
+            "translation": "若能如想像般實現，我願徹夜不眠",
+            "phonetic": "桑桑韓 曼肯 伊我金搭棉 伊 巴悶 搭 賽我",
+            "romanization": "sangsanghan mankeum irwojindamyeon, i bameul da saewo"
+          },
+          {
+            "time": 93.15,
+            "type": "singer",
+            "ko": "후, 우우후",
+            "translation": "呼，嗚嗚呼",
+            "phonetic": "呼 屋屋呼",
+            "romanization": "hu, uuhu"
+          },
+          {
+            "time": 95.66,
+            "type": "singer",
+            "ko": "더 숨기기 싫은 솔직한 말들과",
+            "translation": "不想再隱藏的真心話",
+            "phonetic": "豆 孫基基 西冷 搜基刊 馬兒得瓜",
+            "romanization": "deo sumgigi sireun soljikhan maldeulgwa"
+          },
+          {
+            "time": 99.78,
+            "type": "singer",
+            "ko": "후, 우우후",
+            "translation": "呼，嗚嗚呼",
+            "phonetic": "呼 屋屋呼",
+            "romanization": "hu, uuhu"
+          },
+          {
+            "time": 102.39,
+            "type": "singer",
+            "ko": "오, 기적 같은 대답",
+            "translation": "哦，奇蹟般的回答",
+            "phonetic": "歐 基啾 嘎吞 得搭",
+            "romanization": "o, gijeok gateun daedap"
+          },
+          {
+            "time": 105.38,
+            "type": "singer",
+            "ko": "모든 게 다 설레지",
+            "translation": "一切都讓我心動",
+            "phonetic": "摸登 給 搭 搜雷基",
+            "romanization": "modeun ge da seolreji"
+          },
+          {
+            "time": 108.72,
+            "type": "singer",
+            "ko": "혼자서 바라던 맘이",
+            "translation": "獨自盼望的心願",
+            "phonetic": "婚加搜 巴拉東 馬米",
+            "romanization": "honjaseo baradeon mami"
+          },
+          {
+            "time": 111.92,
+            "type": "singer",
+            "ko": "하나 둘 이뤄질 날이",
+            "translation": "一個個實現的那一天",
+            "phonetic": "哈那 督兒 伊我吉兒 那里",
+            "romanization": "hana dul irwojil nari"
+          },
+          {
+            "time": 115.38,
+            "type": "singer",
+            "ko": "내겐 소설 같아, 너를 만난 기적",
+            "translation": "遇見你的奇蹟，對我來說像小說一樣",
+            "phonetic": "內根 搜搜兒 嘎他 諾勒 曼南 基啾克",
+            "romanization": "naegen soseol gata, neoreul mannan gijeok"
+          },
+          {
+            "time": 120.89,
+            "type": "singer",
+            "ko": "모든 순간에 이제는 의미를 담아, oh, yeah",
+            "translation": "現在為每個瞬間賦予意義，噢耶",
+            "phonetic": "摸登 孫嘎內 伊傑嫩 意米勒 搭馬 oh, yeah",
+            "romanization": "modeun sungane ijeneun uimireul dama, oh, yeah"
+          },
+          {
+            "time": 128.7,
+            "type": "singer",
+            "ko": "둘만의 추억을 만들어 가",
+            "translation": "一起創造只屬於我倆的回憶",
+            "phonetic": "督兒馬內 秋歐格 曼得囉 嘎",
+            "romanization": "dulmanui chueogeul mandeureo ga"
+          },
+          {
+            "time": 131.71,
+            "type": "singer",
+            "ko": "솔직한 사랑 진심으로 나의 하루를 채우네",
+            "translation": "坦率的愛，用真心填滿我的一天",
+            "phonetic": "搜基刊 撒朗 金西悶囉 那欸 哈嚕勒 切屋內",
+            "romanization": "soljikhan sarang jinsimeuro naui harureul chaeune"
+          },
+          {
+            "time": 139.06,
+            "type": "singer",
+            "ko": "어떻게, 어떻게 넌 날 웃게 해, 웃게 해 또",
+            "translation": "你怎麼又讓我笑了，笑了呢？",
+            "phonetic": "歐豆給 歐豆給 農 那兒 屋給 嘿 屋給 嘿 豆",
+            "romanization": "eotteoke, eotteoke neon nal utge hae, utge hae tto"
+          },
+          {
+            "time": 145.03,
+            "type": "singer",
+            "ko": "모든 게 다 새롭지 (모두 새롭지)",
+            "translation": "一切都好新鮮（一切都好新鮮）",
+            "phonetic": "摸登 給 搭 賽柔基（摸督 賽柔基）",
+            "romanization": "modeun ge da saeropji (modu saeropji)"
+          },
+          {
+            "time": 148.46,
+            "type": "singer",
+            "ko": "매일 바라던 날들이 (바라던 날들이)",
+            "translation": "每天盼望的日子（盼望的日子）",
+            "phonetic": "梅伊兒 巴拉東 那兒得里（巴拉東 那兒得里）",
+            "romanization": "maeil baradeon naldeuri (baradeon naldeuri)"
+          },
+          {
+            "time": 151.92,
+            "type": "singer",
+            "ko": "눈앞에 펼쳐진다니",
+            "translation": "竟然就在眼前展開",
+            "phonetic": "努納配 扁秋金搭尼",
+            "romanization": "nunape pyeolchyeojindani"
+          },
+          {
+            "time": 155.15,
+            "type": "singer",
+            "ko": "내겐 소설 같아, 너를 만난 기적 (기적 같은 일)",
+            "translation": "遇見你的奇蹟像小說一般（像奇蹟一樣）",
+            "phonetic": "內根 搜搜兒 嘎他 諾勒 曼南 基啾克（基啾 嘎吞 伊兒）",
+            "romanization": "naegen soseol gata, neoreul mannan gijeok (gijeok gateun il)"
+          },
+          {
+            "time": 159.45,
+            "type": "singer",
+            "ko": "길었던 이야기야 (우, 우우)",
+            "translation": "這是個漫長的故事（嗚，嗚嗚）",
+            "phonetic": "基囉東 伊呀基呀（屋 屋屋）",
+            "romanization": "gireotdeon iyagiya (u, uu)"
+          },
+          {
+            "time": 163.58,
+            "type": "singer",
+            "ko": "너와 내가 만나",
+            "translation": "你和我相遇",
+            "phonetic": "諾哇 內嘎 曼那",
+            "romanization": "neowa naega manna"
+          },
+          {
+            "time": 166.87,
+            "type": "singer",
+            "ko": "나의 마지막 대사",
+            "translation": "我最後一句台詞",
+            "phonetic": "那欸 馬基馬克 得撒",
+            "romanization": "naui majimak daesa"
+          },
+          {
+            "time": 168.66,
+            "type": "singer",
+            "ko": "이제 너에게, 난 나에게, 넌 기적",
+            "translation": "如今我對你、你對我，都是奇蹟",
+            "phonetic": "伊傑 諾欸給 南 那欸給 農 基啾克",
+            "romanization": "ije neoege, nan naege, neon gijeok",
+            "end": 173.57
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 13.53,
+        "type": "singer",
+        "ko": "아무것도 아닌 일에 새기는 의미",
+        "translation": "在微不足道的小事上刻下意義",
+        "phonetic": "阿木勾豆 阿寧 伊雷 賽基嫩 意米",
+        "romanization": "amugeotdo anin ire saegineun uimi"
+      },
+      {
+        "time": 16.95,
+        "type": "singer",
+        "ko": "바란 대로 써내린 소설의 글쓴이",
+        "translation": "我是照心願寫下這部小說的作者",
+        "phonetic": "巴蘭 得囉 搜內林 搜搜雷 可森尼",
+        "romanization": "baran daero sseonaerin soseorui geulsseuni"
+      },
+      {
+        "time": 20.1,
+        "type": "singer",
+        "ko": "끝없는 기대 너와의 미래",
+        "translation": "無盡的期待，和你的未來",
+        "phonetic": "根歐嫩 基得 諾哇欸 米雷",
+        "romanization": "kkeuteopneun gidae neowaui mirae"
+      },
+      {
+        "time": 23.12,
+        "type": "singer",
+        "ko": "이뤄질 수만 있다면, 몇 번을 다시 써내려",
+        "translation": "只要能實現，我願一再重寫",
+        "phonetic": "伊我吉兒 蘇曼 伊搭棉，謬 波嫩 搭西 搜內溜",
+        "romanization": "irwojil suman itdamyeon, myeot beoneul dasi sseonaeryeo"
+      },
+      {
+        "time": 26.82,
+        "type": "singer",
+        "ko": "작은 우연들에 넘긴 새로운 장면",
+        "translation": "小小的巧合翻開了新的場景",
+        "phonetic": "恰根 屋唷ㄋ得雷 農金 賽囉溫 場棉",
+        "romanization": "jageun uyeondeure neomgin saeroun jangmyeon"
+      },
+      {
+        "time": 30.35,
+        "type": "singer",
+        "ko": "커져가는 마음은 이미 눈치챘어",
+        "translation": "漸漸膨脹的心意，早就察覺了",
+        "phonetic": "可啾嘎嫩 馬恩悶 伊米 努七切搜",
+        "romanization": "keojyeoganeun maeumeun imi nunchichaesseo"
+      },
+      {
+        "time": 33.22,
+        "type": "singer",
+        "ko": "우리 이야기 어떤 마지막이?",
+        "translation": "我們的故事會有怎樣的結局？",
+        "phonetic": "屋里 伊呀基 歐東 馬基馬基",
+        "romanization": "uri iyagi eotteon majimagi?"
+      },
+      {
+        "time": 36.26,
+        "type": "singer",
+        "ko": "상상한 만큼 이뤄진다면, 이 밤을 다 새워",
+        "translation": "若能如想像般實現，我願徹夜不眠",
+        "phonetic": "桑桑韓 曼肯 伊我金搭棉 伊 巴悶 搭 賽我",
+        "romanization": "sangsanghan mankeum irwojindamyeon, i bameul da saewo"
+      },
+      {
+        "time": 40.1,
+        "type": "singer",
+        "ko": "후, 우우후",
+        "translation": "呼，嗚嗚呼",
+        "phonetic": "呼 屋屋呼",
+        "romanization": "hu, uuhu"
+      },
+      {
+        "time": 42.59,
+        "type": "singer",
+        "ko": "더 어렵기 전에 꺼내본 말들과",
+        "translation": "趁還能開口時說出的那些話",
+        "phonetic": "豆 歐留基 全欸 勾內本 馬兒得瓜",
+        "romanization": "deo eoryeopgi jeone kkeonaebon maldeulgwa"
+      },
+      {
+        "time": 46.56,
+        "type": "singer",
+        "ko": "후, 우우후",
+        "translation": "呼，嗚嗚呼",
+        "phonetic": "呼 屋屋呼",
+        "romanization": "hu, uuhu"
+      },
+      {
+        "time": 49.38,
+        "type": "singer",
+        "ko": "오, 꿈만 같던 대답",
+        "translation": "哦，如夢般的回答",
+        "phonetic": "歐 公曼 嘎東 得搭",
+        "romanization": "o, kkumman gatdeon daedap"
+      },
+      {
+        "time": 52.59,
+        "type": "singer",
+        "ko": "모든 게 다 설레지",
+        "translation": "一切都讓我心動",
+        "phonetic": "摸登 給 搭 搜雷基",
+        "romanization": "modeun ge da seolreji"
+      },
+      {
+        "time": 55.85,
+        "type": "singer",
+        "ko": "혼자서 바라던 맘이",
+        "translation": "獨自盼望的心願",
+        "phonetic": "婚加搜 巴拉東 馬米",
+        "romanization": "honjaseo baradeon mami"
+      },
+      {
+        "time": 59.14,
+        "type": "singer",
+        "ko": "하나 둘 이뤄질 날이",
+        "translation": "一個個實現的那一天",
+        "phonetic": "哈那 督兒 伊我吉兒 那里",
+        "romanization": "hana dul irwojil nari"
+      },
+      {
+        "time": 62.54,
+        "type": "singer",
+        "ko": "내겐 소설 같아, 너를 만난 기적",
+        "translation": "遇見你的奇蹟，對我來說像小說一樣",
+        "phonetic": "內根 搜搜兒 嘎他 諾勒 曼南 基啾克",
+        "romanization": "naegen soseol gata, neoreul mannan gijeok"
+      },
+      {
+        "time": 66.54,
+        "type": "singer",
+        "ko": "같은 생각 같은, 마음 둘만의 비밀",
+        "translation": "一樣的想法，一樣的心，兩個人的祕密",
+        "phonetic": "嘎吞 森嘎 嘎吞 馬恩 督兒馬內 比米兒",
+        "romanization": "gateun saenggak gateun, maeum dulmanui bimil"
+      },
+      {
+        "time": 69.74,
+        "type": "singer",
+        "ko": "너무나도 많은 것을 바라고 있나?",
+        "translation": "是我奢求太多了嗎？",
+        "phonetic": "諾木那豆 馬嫩 勾瑟 巴拉勾 因那",
+        "romanization": "neomunado maneun geoseul barago itna?"
+      },
+      {
+        "time": 72.98,
+        "type": "singer",
+        "ko": "나의 마음과, 너의 마음이",
+        "translation": "我的心和你的心",
+        "phonetic": "那欸 馬恩瓜 諾欸 馬厄米",
+        "romanization": "naui maeumgwa, neoui maeumi"
+      },
+      {
+        "time": 75.94,
+        "type": "singer",
+        "ko": "같아질 수만 있다면, 몇 번을 다시 써내려",
+        "translation": "只要能變得一樣，我願一再重寫",
+        "phonetic": "嘎他吉兒 蘇曼 伊搭棉 謬 波嫩 搭西 搜內溜",
+        "romanization": "gatajil suman itdamyeon, myeot beoneul dasi sseonaeryeo"
+      },
+      {
+        "time": 79.91,
+        "type": "singer",
+        "ko": "(우우) 모든 문장 속에다",
+        "translation": "（嗚嗚）在每一個句子裡",
+        "phonetic": "（屋屋）摸登 門江 搜給搭",
+        "romanization": "(uu) modeun munjang sogeda"
+      },
+      {
+        "time": 83.17,
+        "type": "singer",
+        "ko": "(우우) 예쁜 단어로 널 채워봐",
+        "translation": "（嗚嗚）用美好的字眼寫滿你",
+        "phonetic": "（屋屋）耶噴 丹歐囉 諾兒 切我爸",
+        "romanization": "(uu) yeppeun daneoro neol chaewobwa"
+      },
+      {
+        "time": 86.32,
+        "type": "singer",
+        "ko": "(우우) 다음 이야기 어떤 장면이?",
+        "translation": "（嗚嗚）下一段故事會是什麼場景？",
+        "phonetic": "（屋屋）搭恩 伊呀基 歐東 場棉尼",
+        "romanization": "(uu) daeum iyagi eotteon jangmyeoni?"
+      },
+      {
+        "time": 89.02,
+        "type": "singer",
+        "ko": "상상한 만큼 이뤄진다면, 이 밤을 다 새워",
+        "translation": "若能如想像般實現，我願徹夜不眠",
+        "phonetic": "桑桑韓 曼肯 伊我金搭棉 伊 巴悶 搭 賽我",
+        "romanization": "sangsanghan mankeum irwojindamyeon, i bameul da saewo"
+      },
+      {
+        "time": 93.15,
+        "type": "singer",
+        "ko": "후, 우우후",
+        "translation": "呼，嗚嗚呼",
+        "phonetic": "呼 屋屋呼",
+        "romanization": "hu, uuhu"
+      },
+      {
+        "time": 95.66,
+        "type": "singer",
+        "ko": "더 숨기기 싫은 솔직한 말들과",
+        "translation": "不想再隱藏的真心話",
+        "phonetic": "豆 孫基基 西冷 搜基刊 馬兒得瓜",
+        "romanization": "deo sumgigi sireun soljikhan maldeulgwa"
+      },
+      {
+        "time": 99.78,
+        "type": "singer",
+        "ko": "후, 우우후",
+        "translation": "呼，嗚嗚呼",
+        "phonetic": "呼 屋屋呼",
+        "romanization": "hu, uuhu"
+      },
+      {
+        "time": 102.39,
+        "type": "singer",
+        "ko": "오, 기적 같은 대답",
+        "translation": "哦，奇蹟般的回答",
+        "phonetic": "歐 基啾 嘎吞 得搭",
+        "romanization": "o, gijeok gateun daedap"
+      },
+      {
+        "time": 105.38,
+        "type": "singer",
+        "ko": "모든 게 다 설레지",
+        "translation": "一切都讓我心動",
+        "phonetic": "摸登 給 搭 搜雷基",
+        "romanization": "modeun ge da seolreji"
+      },
+      {
+        "time": 108.72,
+        "type": "singer",
+        "ko": "혼자서 바라던 맘이",
+        "translation": "獨自盼望的心願",
+        "phonetic": "婚加搜 巴拉東 馬米",
+        "romanization": "honjaseo baradeon mami"
+      },
+      {
+        "time": 111.92,
+        "type": "singer",
+        "ko": "하나 둘 이뤄질 날이",
+        "translation": "一個個實現的那一天",
+        "phonetic": "哈那 督兒 伊我吉兒 那里",
+        "romanization": "hana dul irwojil nari"
+      },
+      {
+        "time": 115.38,
+        "type": "singer",
+        "ko": "내겐 소설 같아, 너를 만난 기적",
+        "translation": "遇見你的奇蹟，對我來說像小說一樣",
+        "phonetic": "內根 搜搜兒 嘎他 諾勒 曼南 基啾克",
+        "romanization": "naegen soseol gata, neoreul mannan gijeok"
+      },
+      {
+        "time": 120.89,
+        "type": "singer",
+        "ko": "모든 순간에 이제는 의미를 담아, oh, yeah",
+        "translation": "現在為每個瞬間賦予意義，噢耶",
+        "phonetic": "摸登 孫嘎內 伊傑嫩 意米勒 搭馬 oh, yeah",
+        "romanization": "modeun sungane ijeneun uimireul dama, oh, yeah"
+      },
+      {
+        "time": 128.7,
+        "type": "singer",
+        "ko": "둘만의 추억을 만들어 가",
+        "translation": "一起創造只屬於我倆的回憶",
+        "phonetic": "督兒馬內 秋歐格 曼得囉 嘎",
+        "romanization": "dulmanui chueogeul mandeureo ga"
+      },
+      {
+        "time": 131.71,
+        "type": "singer",
+        "ko": "솔직한 사랑 진심으로 나의 하루를 채우네",
+        "translation": "坦率的愛，用真心填滿我的一天",
+        "phonetic": "搜基刊 撒朗 金西悶囉 那欸 哈嚕勒 切屋內",
+        "romanization": "soljikhan sarang jinsimeuro naui harureul chaeune"
+      },
+      {
+        "time": 139.06,
+        "type": "singer",
+        "ko": "어떻게, 어떻게 넌 날 웃게 해, 웃게 해 또",
+        "translation": "你怎麼又讓我笑了，笑了呢？",
+        "phonetic": "歐豆給 歐豆給 農 那兒 屋給 嘿 屋給 嘿 豆",
+        "romanization": "eotteoke, eotteoke neon nal utge hae, utge hae tto"
+      },
+      {
+        "time": 145.03,
+        "type": "singer",
+        "ko": "모든 게 다 새롭지 (모두 새롭지)",
+        "translation": "一切都好新鮮（一切都好新鮮）",
+        "phonetic": "摸登 給 搭 賽柔基（摸督 賽柔基）",
+        "romanization": "modeun ge da saeropji (modu saeropji)"
+      },
+      {
+        "time": 148.46,
+        "type": "singer",
+        "ko": "매일 바라던 날들이 (바라던 날들이)",
+        "translation": "每天盼望的日子（盼望的日子）",
+        "phonetic": "梅伊兒 巴拉東 那兒得里（巴拉東 那兒得里）",
+        "romanization": "maeil baradeon naldeuri (baradeon naldeuri)"
+      },
+      {
+        "time": 151.92,
+        "type": "singer",
+        "ko": "눈앞에 펼쳐진다니",
+        "translation": "竟然就在眼前展開",
+        "phonetic": "努納配 扁秋金搭尼",
+        "romanization": "nunape pyeolchyeojindani"
+      },
+      {
+        "time": 155.15,
+        "type": "singer",
+        "ko": "내겐 소설 같아, 너를 만난 기적 (기적 같은 일)",
+        "translation": "遇見你的奇蹟像小說一般（像奇蹟一樣）",
+        "phonetic": "內根 搜搜兒 嘎他 諾勒 曼南 基啾克（基啾 嘎吞 伊兒）",
+        "romanization": "naegen soseol gata, neoreul mannan gijeok (gijeok gateun il)"
+      },
+      {
+        "time": 159.45,
+        "type": "singer",
+        "ko": "길었던 이야기야 (우, 우우)",
+        "translation": "這是個漫長的故事（嗚，嗚嗚）",
+        "phonetic": "基囉東 伊呀基呀（屋 屋屋）",
+        "romanization": "gireotdeon iyagiya (u, uu)"
+      },
+      {
+        "time": 163.58,
+        "type": "singer",
+        "ko": "너와 내가 만나",
+        "translation": "你和我相遇",
+        "phonetic": "諾哇 內嘎 曼那",
+        "romanization": "neowa naega manna"
+      },
+      {
+        "time": 166.87,
+        "type": "singer",
+        "ko": "나의 마지막 대사",
+        "translation": "我最後一句台詞",
+        "phonetic": "那欸 馬基馬克 得撒",
+        "romanization": "naui majimak daesa"
+      },
+      {
+        "time": 168.66,
+        "type": "singer",
+        "ko": "이제 너에게, 난 나에게, 넌 기적",
+        "translation": "如今我對你、你對我，都是奇蹟",
+        "phonetic": "伊傑 諾欸給 南 那欸給 農 基啾克",
+        "romanization": "ije neoege, nan naege, neon gijeok",
+        "end": 173.57
+      }
+    ]
   },
   {
     "id": "concert-07-fit",
