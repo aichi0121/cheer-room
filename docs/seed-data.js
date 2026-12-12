@@ -13295,5 +13295,2056 @@ window.CHEER_SEED=[
     ],
     "activeSource": "pending",
     "lines": []
+  },
+  {
+    "id": "concert-22-sing-along",
+    "artist": "都敬秀 D.O.",
+    "title": "SING ALONG!",
+    "album": "The 1st full album [BLISS]",
+    "color": "#f18ab2",
+    "sources": [
+      {
+        "id": "tutorial",
+        "name": "Doh it！台灣應援團隊教學",
+        "kind": "tutorial",
+        "youtube": "k1x-mqbtKLI",
+        "sourceUrl": "https://www.youtube.com/watch?v=k1x-mqbtKLI",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 9.84,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l0"
+          },
+          {
+            "time": 11.48,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l0"
+          },
+          {
+            "time": 14.21,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l1"
+          },
+          {
+            "time": 16,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l1"
+          },
+          {
+            "time": 18.64,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l2"
+          },
+          {
+            "time": 20.54,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l2"
+          },
+          {
+            "time": 23.28,
+            "type": "singer",
+            "ko": "We're never solo (Uuh, uuh)",
+            "phonetic": "We're never solo (Uuh, uuh)",
+            "translation": "我們從不孤單（嗚，嗚）",
+            "romanization": "We're never solo (Uuh, uuh)",
+            "lineId": "l3"
+          },
+          {
+            "time": 25.03,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l3"
+          },
+          {
+            "time": 28.23,
+            "type": "singer",
+            "ko": "보통의 날들관",
+            "phonetic": "波通欸 納得關",
+            "translation": "和平常的日子相比",
+            "romanization": "botongui naldeulgwan",
+            "lineId": "l4"
+          },
+          {
+            "time": 30.12,
+            "type": "singer",
+            "ko": "차별을 둘 거야",
+            "phonetic": "差表勒 督兒 勾呀",
+            "translation": "今天要過得不一樣",
+            "romanization": "chabyeoreul dul geoya",
+            "lineId": "l5"
+          },
+          {
+            "time": 31.6,
+            "type": "singer",
+            "ko": "Ye yippie yai yo",
+            "phonetic": "Ye yippie yai yo",
+            "translation": "耶 咿皮呀咿唷",
+            "romanization": "Ye yippie yai yo",
+            "lineId": "l6"
+          },
+          {
+            "time": 31.6,
+            "type": "fan",
+            "ko": "ye yippie yai yo",
+            "phonetic": "ye yippie yai yo",
+            "translation": "耶 咿皮呀咿唷",
+            "romanization": "ye yippie yai yo",
+            "anchorLineId": "l6"
+          },
+          {
+            "time": 32.7,
+            "type": "singer",
+            "ko": "동그랗게 입 맞춰 Say O",
+            "phonetic": "東格拉給 音 馬秋 Say O",
+            "translation": "把嘴噘成圓形，喊聲 O",
+            "romanization": "donggeurake ip matchwo Say O",
+            "lineId": "l7"
+          },
+          {
+            "time": 35.75,
+            "type": "singer",
+            "ko": "O ye yippie yai yo",
+            "phonetic": "O ye yippie yai yo",
+            "translation": "喔 耶 咿皮呀咿唷",
+            "romanization": "O ye yippie yai yo",
+            "lineId": "l8"
+          },
+          {
+            "time": 35.75,
+            "type": "fan",
+            "ko": "ye yippie yai yo",
+            "phonetic": "ye yippie yai yo",
+            "translation": "耶 咿皮呀咿唷",
+            "romanization": "ye yippie yai yo",
+            "anchorLineId": "l8"
+          },
+          {
+            "time": 37.14,
+            "type": "singer",
+            "ko": "아직은 서로 멋쩍어도 돼",
+            "phonetic": "阿基根 搜囉 摸啾勾豆 堆",
+            "translation": "現在彼此還有些尷尬也沒關係",
+            "romanization": "ajigeun seoro meotjjeogeodo dwae",
+            "lineId": "l9"
+          },
+          {
+            "time": 41.85,
+            "type": "singer",
+            "ko": "여럿이면 혼잣말도",
+            "phonetic": "唷囉西棉 魂醬馬兒豆",
+            "translation": "人一多，連自言自語",
+            "romanization": "yeoreosimyeon honjanmaldo",
+            "lineId": "l10"
+          },
+          {
+            "time": 44.16,
+            "type": "singer",
+            "ko": "곧 함성이 될 테니까",
+            "phonetic": "勾 齁松一 退 ㄊㄟ你嘎",
+            "translation": "很快也會變成歡呼聲",
+            "romanization": "got hamseongi doel tenikka",
+            "lineId": "l11"
+          },
+          {
+            "time": 44.46,
+            "type": "together",
+            "ko": "함성이 될 테니까",
+            "phonetic": "齁松一 退 ㄊㄟ你嘎",
+            "translation": "會變成歡呼聲",
+            "romanization": "hamseongi doel tenikka",
+            "anchorLineId": "l11"
+          },
+          {
+            "time": 46.14,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l12"
+          },
+          {
+            "time": 47.76,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l12"
+          },
+          {
+            "time": 50.45,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l13"
+          },
+          {
+            "time": 52.24,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l13"
+          },
+          {
+            "time": 54.86,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l14"
+          },
+          {
+            "time": 56.78,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l14"
+          },
+          {
+            "time": 59.5,
+            "type": "singer",
+            "ko": "We're never solo (Uuh, uuh)",
+            "phonetic": "We're never solo (Uuh, uuh)",
+            "translation": "我們從不孤單（嗚，嗚）",
+            "romanization": "We're never solo (Uuh, uuh)",
+            "lineId": "l15"
+          },
+          {
+            "time": 61.32,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l15"
+          },
+          {
+            "time": 63.31,
+            "type": "singer",
+            "ko": "Baby, I can't sing alone",
+            "phonetic": "Baby, I can't sing alone",
+            "translation": "寶貝，我沒辦法獨自唱下去",
+            "romanization": "Baby, I can't sing alone",
+            "lineId": "l16"
+          },
+          {
+            "time": 64.77,
+            "type": "singer",
+            "ko": "멍하니 스크롤을 넘길 동안",
+            "phonetic": "矇哈尼 斯可囉勒 農吉兒 東安",
+            "translation": "在發著呆滑螢幕的時候",
+            "romanization": "meonghani seukeuroreul neomgil dongan",
+            "lineId": "l17"
+          },
+          {
+            "time": 66.76,
+            "type": "singer",
+            "ko": "야금야금 도둑맞던 시간",
+            "phonetic": "呀根呀根 都頓媽東 西甘",
+            "translation": "時間一點一點被偷走",
+            "romanization": "yageumyageum dodungmatdeon sigan",
+            "lineId": "l18"
+          },
+          {
+            "time": 68.77,
+            "type": "fan",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!",
+            "anchorLineId": "l18"
+          },
+          {
+            "time": 69.28,
+            "type": "together",
+            "ko": "Phone keeps buzzing",
+            "phonetic": "Phone keeps buzzing",
+            "translation": "手機一直震動",
+            "romanization": "Phone keeps buzzing",
+            "lineId": "l19"
+          },
+          {
+            "time": 70.24,
+            "type": "together",
+            "ko": "But no rushing",
+            "phonetic": "But no rushing",
+            "translation": "先別急",
+            "romanization": "But no rushing",
+            "lineId": "l20"
+          },
+          {
+            "time": 71.28,
+            "type": "singer",
+            "ko": "빽빽한 삶에 빈틈을 줘",
+            "phonetic": "貝貝刊 薩梅 賓特悶 啾",
+            "translation": "給排得滿滿的生活留點空隙",
+            "romanization": "ppaekppaekhan same bintteumeul jwo",
+            "lineId": "l21"
+          },
+          {
+            "time": 74.1,
+            "type": "singer",
+            "ko": "다들 가끔 그럴 때 있잖아",
+            "phonetic": "塔得 卡更 可囉兒 待 伊恰那",
+            "translation": "大家偶爾都會這樣吧",
+            "romanization": "dadeul gakkeum geureol ttae itjana",
+            "lineId": "l22"
+          },
+          {
+            "time": 76.07,
+            "type": "singer",
+            "ko": "자기 전 풉 하고 떠올린 상상",
+            "phonetic": "恰基 全 噗 哈勾 偷歐林 桑桑",
+            "translation": "睡前想到就噗哧一笑的幻想",
+            "romanization": "jagi jeon pup hago tteoollin sangsang",
+            "lineId": "l23"
+          },
+          {
+            "time": 78.9,
+            "type": "singer",
+            "ko": "이제 현실로 옮겨 Why not?",
+            "phonetic": "易傑 現實囉 翁給唷 Why not?",
+            "translation": "現在就讓它成真，何樂不為？",
+            "romanization": "ije hyeonsillo omgyeo Why not?",
+            "lineId": "l24"
+          },
+          {
+            "time": 80.28,
+            "type": "together",
+            "ko": "Why not?",
+            "phonetic": "Why not?",
+            "translation": "何樂不為？",
+            "romanization": "Why not?",
+            "anchorLineId": "l24"
+          },
+          {
+            "time": 81.18,
+            "type": "singer",
+            "ko": "미라클 모닝은 초저녁에 와",
+            "phonetic": "米拉可兒 摸寧恩 秋怎妞給 哇",
+            "translation": "我的奇蹟早晨在傍晚就來了",
+            "romanization": "mirakeul moningeun chojeonyeoge wa",
+            "lineId": "l25"
+          },
+          {
+            "time": 83.74,
+            "type": "singer",
+            "ko": "행복까진 아니어도",
+            "phonetic": "很波嘎金 阿尼歐豆",
+            "translation": "就算還稱不上幸福",
+            "romanization": "haengbokkkajin anieodo",
+            "lineId": "l26"
+          },
+          {
+            "time": 85.77,
+            "type": "fan",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!",
+            "anchorLineId": "l26"
+          },
+          {
+            "time": 86.26,
+            "type": "singer",
+            "ko": "기분은 좀 낼래 Oh",
+            "phonetic": "基布嫩 宗 內雷 Oh",
+            "translation": "也想盡興一下，喔",
+            "romanization": "gibuneun jom naellae Oh",
+            "lineId": "l27"
+          },
+          {
+            "time": 88.62,
+            "type": "fan",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!",
+            "anchorLineId": "l27"
+          },
+          {
+            "time": 89.83,
+            "type": "singer",
+            "ko": "단지 오늘을 위해",
+            "phonetic": "丹基 歐嫩 威嘿",
+            "translation": "只為了今天",
+            "romanization": "danji oneureul wihae",
+            "lineId": "l28"
+          },
+          {
+            "time": 91.36,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l29"
+          },
+          {
+            "time": 93.02,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l29"
+          },
+          {
+            "time": 95.73,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l30"
+          },
+          {
+            "time": 97.6,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l30"
+          },
+          {
+            "time": 100.1,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l31"
+          },
+          {
+            "time": 102.11,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l31"
+          },
+          {
+            "time": 104.8,
+            "type": "singer",
+            "ko": "We're never solo",
+            "phonetic": "We're never solo",
+            "translation": "我們從不孤單",
+            "romanization": "We're never solo",
+            "lineId": "l32"
+          },
+          {
+            "time": 106.64,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l32"
+          },
+          {
+            "time": 107.05,
+            "type": "singer",
+            "ko": "Now, I can't sing alone",
+            "phonetic": "Now, I can't sing alone",
+            "translation": "現在我沒辦法獨自唱下去",
+            "romanization": "Now, I can't sing alone",
+            "lineId": "l33"
+          },
+          {
+            "time": 110.04,
+            "type": "together",
+            "ko": "Look, Look",
+            "phonetic": "Look, Look",
+            "translation": "看呀，快看",
+            "romanization": "Look, Look",
+            "lineId": "l34"
+          },
+          {
+            "time": 111.15,
+            "type": "singer",
+            "ko": "크림빛 조명 Full moon",
+            "phonetic": "可林必 糾明 Full moon",
+            "translation": "奶油色的燈光，滿月",
+            "romanization": "keurimbit jomyeong Full moon",
+            "lineId": "l35"
+          },
+          {
+            "time": 112.66,
+            "type": "together",
+            "ko": "Full moon",
+            "phonetic": "Full moon",
+            "translation": "滿月",
+            "romanization": "Full moon",
+            "anchorLineId": "l35"
+          },
+          {
+            "time": 113.44,
+            "type": "singer",
+            "ko": "소원을 머금고 들숨",
+            "phonetic": "搜我嫩 摸更勾 特損",
+            "translation": "懷著心願，吸一口氣",
+            "romanization": "sowoneul meogeumgo deulsum",
+            "lineId": "l36"
+          },
+          {
+            "time": 114.55,
+            "type": "together",
+            "ko": "들숨",
+            "phonetic": "特損",
+            "translation": "吸氣",
+            "romanization": "deulsum",
+            "anchorLineId": "l36"
+          },
+          {
+            "time": 115.68,
+            "type": "singer",
+            "ko": "운을 떼면 노랫말을 붙여줄게",
+            "phonetic": "屋嫩 得棉 挪連馬勒 普秋朱給",
+            "translation": "你起個頭，我就為你填上歌詞",
+            "romanization": "uneul ttemyeon noraenmareul buchyeojulge",
+            "lineId": "l37"
+          },
+          {
+            "time": 119.1,
+            "type": "singer",
+            "ko": "To you - to all of us",
+            "phonetic": "To you - to all of us",
+            "translation": "獻給你，獻給我們所有人",
+            "romanization": "To you - to all of us",
+            "lineId": "l38",
+            "end": 121.41
+          },
+          {
+            "time": 119.1,
+            "type": "together",
+            "ko": "To you",
+            "phonetic": "To you",
+            "translation": "獻給你",
+            "romanization": "To you",
+            "end": 120.14,
+            "anchorLineId": "l38"
+          },
+          {
+            "time": 121.41,
+            "type": "singer",
+            "ko": "춤출 자신이 생겨",
+            "phonetic": "窮秋 恰西尼 森給唷",
+            "translation": "我有信心跳舞了",
+            "romanization": "chumchul jasini saenggyeo",
+            "lineId": "l39",
+            "end": 123.89
+          },
+          {
+            "time": 121.41,
+            "type": "together",
+            "ko": "춤출",
+            "phonetic": "窮秋",
+            "translation": "跳舞",
+            "romanization": "chumchul",
+            "end": 122.45,
+            "anchorLineId": "l39"
+          },
+          {
+            "time": 123.89,
+            "type": "singer",
+            "ko": "누구도 소외될 수 없는 날",
+            "phonetic": "努古豆 搜外堆兒 蘇 歐嫩 納兒",
+            "translation": "今天誰都不會被冷落",
+            "romanization": "nugudo sooedoel su eomneun nal",
+            "lineId": "l40"
+          },
+          {
+            "time": 127.54,
+            "type": "singer",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "lineId": "l41"
+          },
+          {
+            "time": 128.91,
+            "type": "fan",
+            "ko": "尖叫聲！！",
+            "phonetic": "尖叫聲！！",
+            "translation": "尖叫聲！！",
+            "romanization": "尖叫聲！！",
+            "end": 130.41,
+            "anchorLineId": "l41"
+          },
+          {
+            "time": 145.7,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l42"
+          },
+          {
+            "time": 147.43,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l42"
+          },
+          {
+            "time": 150.07,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l43"
+          },
+          {
+            "time": 151.91,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l43"
+          },
+          {
+            "time": 154.46,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l44"
+          },
+          {
+            "time": 156.44,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l44"
+          },
+          {
+            "time": 159.17,
+            "type": "singer",
+            "ko": "We're never solo (Uuh, uuh)",
+            "phonetic": "We're never solo (Uuh, uuh)",
+            "translation": "我們從不孤單（嗚，嗚）",
+            "romanization": "We're never solo (Uuh, uuh)",
+            "lineId": "l45",
+            "end": 162.85
+          },
+          {
+            "time": 160.95,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l45",
+            "end": 162.25
+          }
+        ]
+      },
+      {
+        "id": "original",
+        "name": "D.O. 官方音源",
+        "kind": "original",
+        "youtube": "10jtg4-SNF4",
+        "sourceUrl": "https://www.youtube.com/watch?v=10jtg4-SNF4",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 0.38,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l0"
+          },
+          {
+            "time": 2.02,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l0"
+          },
+          {
+            "time": 4.76,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l1"
+          },
+          {
+            "time": 6.55,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l1"
+          },
+          {
+            "time": 9.16,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l2"
+          },
+          {
+            "time": 11.08,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l2"
+          },
+          {
+            "time": 13.82,
+            "type": "singer",
+            "ko": "We're never solo (Uuh, uuh)",
+            "phonetic": "We're never solo (Uuh, uuh)",
+            "translation": "我們從不孤單（嗚，嗚）",
+            "romanization": "We're never solo (Uuh, uuh)",
+            "lineId": "l3"
+          },
+          {
+            "time": 15.59,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l3"
+          },
+          {
+            "time": 18.78,
+            "type": "singer",
+            "ko": "보통의 날들관",
+            "phonetic": "波通欸 納得關",
+            "translation": "和平常的日子相比",
+            "romanization": "botongui naldeulgwan",
+            "lineId": "l4"
+          },
+          {
+            "time": 20.66,
+            "type": "singer",
+            "ko": "차별을 둘 거야",
+            "phonetic": "差表勒 督兒 勾呀",
+            "translation": "今天要過得不一樣",
+            "romanization": "chabyeoreul dul geoya",
+            "lineId": "l5"
+          },
+          {
+            "time": 22.16,
+            "type": "singer",
+            "ko": "Ye yippie yai yo",
+            "phonetic": "Ye yippie yai yo",
+            "translation": "耶 咿皮呀咿唷",
+            "romanization": "Ye yippie yai yo",
+            "lineId": "l6"
+          },
+          {
+            "time": 22.16,
+            "type": "fan",
+            "ko": "ye yippie yai yo",
+            "phonetic": "ye yippie yai yo",
+            "translation": "耶 咿皮呀咿唷",
+            "romanization": "ye yippie yai yo",
+            "anchorLineId": "l6"
+          },
+          {
+            "time": 23.24,
+            "type": "singer",
+            "ko": "동그랗게 입 맞춰 Say O",
+            "phonetic": "東格拉給 音 馬秋 Say O",
+            "translation": "把嘴噘成圓形，喊聲 O",
+            "romanization": "donggeurake ip matchwo Say O",
+            "lineId": "l7"
+          },
+          {
+            "time": 26.14,
+            "type": "singer",
+            "ko": "O ye yippie yai yo",
+            "phonetic": "O ye yippie yai yo",
+            "translation": "喔 耶 咿皮呀咿唷",
+            "romanization": "O ye yippie yai yo",
+            "lineId": "l8"
+          },
+          {
+            "time": 26.14,
+            "type": "fan",
+            "ko": "ye yippie yai yo",
+            "phonetic": "ye yippie yai yo",
+            "translation": "耶 咿皮呀咿唷",
+            "romanization": "ye yippie yai yo",
+            "anchorLineId": "l8"
+          },
+          {
+            "time": 27.75,
+            "type": "singer",
+            "ko": "아직은 서로 멋쩍어도 돼",
+            "phonetic": "阿基根 搜囉 摸啾勾豆 堆",
+            "translation": "現在彼此還有些尷尬也沒關係",
+            "romanization": "ajigeun seoro meotjjeogeodo dwae",
+            "lineId": "l9"
+          },
+          {
+            "time": 32.38,
+            "type": "singer",
+            "ko": "여럿이면 혼잣말도",
+            "phonetic": "唷囉西棉 魂醬馬兒豆",
+            "translation": "人一多，連自言自語",
+            "romanization": "yeoreosimyeon honjanmaldo",
+            "lineId": "l10"
+          },
+          {
+            "time": 34.7,
+            "type": "singer",
+            "ko": "곧 함성이 될 테니까",
+            "phonetic": "勾 齁松一 退 ㄊㄟ你嘎",
+            "translation": "很快也會變成歡呼聲",
+            "romanization": "got hamseongi doel tenikka",
+            "lineId": "l11"
+          },
+          {
+            "time": 35.02,
+            "type": "together",
+            "ko": "함성이 될 테니까",
+            "phonetic": "齁松一 退 ㄊㄟ你嘎",
+            "translation": "會變成歡呼聲",
+            "romanization": "hamseongi doel tenikka",
+            "anchorLineId": "l11"
+          },
+          {
+            "time": 36.64,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l12"
+          },
+          {
+            "time": 38.29,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l12"
+          },
+          {
+            "time": 41,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l13"
+          },
+          {
+            "time": 42.81,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l13"
+          },
+          {
+            "time": 45.38,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l14"
+          },
+          {
+            "time": 47.35,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l14"
+          },
+          {
+            "time": 50.09,
+            "type": "singer",
+            "ko": "We're never solo (Uuh, uuh)",
+            "phonetic": "We're never solo (Uuh, uuh)",
+            "translation": "我們從不孤單（嗚，嗚）",
+            "romanization": "We're never solo (Uuh, uuh)",
+            "lineId": "l15"
+          },
+          {
+            "time": 51.88,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l15"
+          },
+          {
+            "time": 53.88,
+            "type": "singer",
+            "ko": "Baby, I can't sing alone",
+            "phonetic": "Baby, I can't sing alone",
+            "translation": "寶貝，我沒辦法獨自唱下去",
+            "romanization": "Baby, I can't sing alone",
+            "lineId": "l16"
+          },
+          {
+            "time": 55.32,
+            "type": "singer",
+            "ko": "멍하니 스크롤을 넘길 동안",
+            "phonetic": "矇哈尼 斯可囉勒 農吉兒 東安",
+            "translation": "在發著呆滑螢幕的時候",
+            "romanization": "meonghani seukeuroreul neomgil dongan",
+            "lineId": "l17"
+          },
+          {
+            "time": 57.29,
+            "type": "singer",
+            "ko": "야금야금 도둑맞던 시간",
+            "phonetic": "呀根呀根 都頓媽東 西甘",
+            "translation": "時間一點一點被偷走",
+            "romanization": "yageumyageum dodungmatdeon sigan",
+            "lineId": "l18"
+          },
+          {
+            "time": 59.34,
+            "type": "fan",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!",
+            "anchorLineId": "l18"
+          },
+          {
+            "time": 59.82,
+            "type": "together",
+            "ko": "Phone keeps buzzing",
+            "phonetic": "Phone keeps buzzing",
+            "translation": "手機一直震動",
+            "romanization": "Phone keeps buzzing",
+            "lineId": "l19"
+          },
+          {
+            "time": 60.78,
+            "type": "together",
+            "ko": "But no rushing",
+            "phonetic": "But no rushing",
+            "translation": "先別急",
+            "romanization": "But no rushing",
+            "lineId": "l20"
+          },
+          {
+            "time": 61.82,
+            "type": "singer",
+            "ko": "빽빽한 삶에 빈틈을 줘",
+            "phonetic": "貝貝刊 薩梅 賓特悶 啾",
+            "translation": "給排得滿滿的生活留點空隙",
+            "romanization": "ppaekppaekhan same bintteumeul jwo",
+            "lineId": "l21"
+          },
+          {
+            "time": 64.64,
+            "type": "singer",
+            "ko": "다들 가끔 그럴 때 있잖아",
+            "phonetic": "塔得 卡更 可囉兒 待 伊恰那",
+            "translation": "大家偶爾都會這樣吧",
+            "romanization": "dadeul gakkeum geureol ttae itjana",
+            "lineId": "l22"
+          },
+          {
+            "time": 66.61,
+            "type": "singer",
+            "ko": "자기 전 풉 하고 떠올린 상상",
+            "phonetic": "恰基 全 噗 哈勾 偷歐林 桑桑",
+            "translation": "睡前想到就噗哧一笑的幻想",
+            "romanization": "jagi jeon pup hago tteoollin sangsang",
+            "lineId": "l23"
+          },
+          {
+            "time": 69.44,
+            "type": "singer",
+            "ko": "이제 현실로 옮겨 Why not?",
+            "phonetic": "易傑 現實囉 翁給唷 Why not?",
+            "translation": "現在就讓它成真，何樂不為？",
+            "romanization": "ije hyeonsillo omgyeo Why not?",
+            "lineId": "l24"
+          },
+          {
+            "time": 70.85,
+            "type": "together",
+            "ko": "Why not?",
+            "phonetic": "Why not?",
+            "translation": "何樂不為？",
+            "romanization": "Why not?",
+            "anchorLineId": "l24"
+          },
+          {
+            "time": 71.72,
+            "type": "singer",
+            "ko": "미라클 모닝은 초저녁에 와",
+            "phonetic": "米拉可兒 摸寧恩 秋怎妞給 哇",
+            "translation": "我的奇蹟早晨在傍晚就來了",
+            "romanization": "mirakeul moningeun chojeonyeoge wa",
+            "lineId": "l25"
+          },
+          {
+            "time": 74.28,
+            "type": "singer",
+            "ko": "행복까진 아니어도",
+            "phonetic": "很波嘎金 阿尼歐豆",
+            "translation": "就算還稱不上幸福",
+            "romanization": "haengbokkkajin anieodo",
+            "lineId": "l26"
+          },
+          {
+            "time": 76.34,
+            "type": "fan",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!",
+            "anchorLineId": "l26"
+          },
+          {
+            "time": 76.8,
+            "type": "singer",
+            "ko": "기분은 좀 낼래 Oh",
+            "phonetic": "基布嫩 宗 內雷 Oh",
+            "translation": "也想盡興一下，喔",
+            "romanization": "gibuneun jom naellae Oh",
+            "lineId": "l27"
+          },
+          {
+            "time": 79.19,
+            "type": "fan",
+            "ko": "Hey!",
+            "phonetic": "Hey!",
+            "translation": "嘿！",
+            "romanization": "Hey!",
+            "anchorLineId": "l27"
+          },
+          {
+            "time": 80.37,
+            "type": "singer",
+            "ko": "단지 오늘을 위해",
+            "phonetic": "丹基 歐嫩 威嘿",
+            "translation": "只為了今天",
+            "romanization": "danji oneureul wihae",
+            "lineId": "l28"
+          },
+          {
+            "time": 81.9,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l29"
+          },
+          {
+            "time": 83.64,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l29"
+          },
+          {
+            "time": 86.27,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l30"
+          },
+          {
+            "time": 88.19,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l30"
+          },
+          {
+            "time": 90.64,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l31"
+          },
+          {
+            "time": 92.72,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l31"
+          },
+          {
+            "time": 95.34,
+            "type": "singer",
+            "ko": "We're never solo",
+            "phonetic": "We're never solo",
+            "translation": "我們從不孤單",
+            "romanization": "We're never solo",
+            "lineId": "l32"
+          },
+          {
+            "time": 97.23,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l32"
+          },
+          {
+            "time": 97.59,
+            "type": "singer",
+            "ko": "Now, I can't sing alone",
+            "phonetic": "Now, I can't sing alone",
+            "translation": "現在我沒辦法獨自唱下去",
+            "romanization": "Now, I can't sing alone",
+            "lineId": "l33"
+          },
+          {
+            "time": 100.58,
+            "type": "together",
+            "ko": "Look, Look",
+            "phonetic": "Look, Look",
+            "translation": "看呀，快看",
+            "romanization": "Look, Look",
+            "lineId": "l34"
+          },
+          {
+            "time": 101.69,
+            "type": "singer",
+            "ko": "크림빛 조명 Full moon",
+            "phonetic": "可林必 糾明 Full moon",
+            "translation": "奶油色的燈光，滿月",
+            "romanization": "keurimbit jomyeong Full moon",
+            "lineId": "l35"
+          },
+          {
+            "time": 103.27,
+            "type": "together",
+            "ko": "Full moon",
+            "phonetic": "Full moon",
+            "translation": "滿月",
+            "romanization": "Full moon",
+            "anchorLineId": "l35"
+          },
+          {
+            "time": 103.98,
+            "type": "singer",
+            "ko": "소원을 머금고 들숨",
+            "phonetic": "搜我嫩 摸更勾 特損",
+            "translation": "懷著心願，吸一口氣",
+            "romanization": "sowoneul meogeumgo deulsum",
+            "lineId": "l36"
+          },
+          {
+            "time": 105.15,
+            "type": "together",
+            "ko": "들숨",
+            "phonetic": "特損",
+            "translation": "吸氣",
+            "romanization": "deulsum",
+            "anchorLineId": "l36"
+          },
+          {
+            "time": 106.22,
+            "type": "singer",
+            "ko": "운을 떼면 노랫말을 붙여줄게",
+            "phonetic": "屋嫩 得棉 挪連馬勒 普秋朱給",
+            "translation": "你起個頭，我就為你填上歌詞",
+            "romanization": "uneul ttemyeon noraenmareul buchyeojulge",
+            "lineId": "l37"
+          },
+          {
+            "time": 109.64,
+            "type": "singer",
+            "ko": "To you - to all of us",
+            "phonetic": "To you - to all of us",
+            "translation": "獻給你，獻給我們所有人",
+            "romanization": "To you - to all of us",
+            "lineId": "l38",
+            "end": 111.95
+          },
+          {
+            "time": 109.64,
+            "type": "together",
+            "ko": "To you",
+            "phonetic": "To you",
+            "translation": "獻給你",
+            "romanization": "To you",
+            "end": 110.68,
+            "anchorLineId": "l38"
+          },
+          {
+            "time": 111.95,
+            "type": "singer",
+            "ko": "춤출 자신이 생겨",
+            "phonetic": "窮秋 恰西尼 森給唷",
+            "translation": "我有信心跳舞了",
+            "romanization": "chumchul jasini saenggyeo",
+            "lineId": "l39",
+            "end": 114.43
+          },
+          {
+            "time": 111.95,
+            "type": "together",
+            "ko": "춤출",
+            "phonetic": "窮秋",
+            "translation": "跳舞",
+            "romanization": "chumchul",
+            "end": 112.99,
+            "anchorLineId": "l39"
+          },
+          {
+            "time": 114.43,
+            "type": "singer",
+            "ko": "누구도 소외될 수 없는 날",
+            "phonetic": "努古豆 搜外堆兒 蘇 歐嫩 納兒",
+            "translation": "今天誰都不會被冷落",
+            "romanization": "nugudo sooedoel su eomneun nal",
+            "lineId": "l40"
+          },
+          {
+            "time": 118.08,
+            "type": "singer",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "lineId": "l41"
+          },
+          {
+            "time": 119.35,
+            "type": "fan",
+            "ko": "尖叫聲！！",
+            "phonetic": "尖叫聲！！",
+            "translation": "尖叫聲！！",
+            "romanization": "尖叫聲！！",
+            "end": 120.85,
+            "anchorLineId": "l41"
+          },
+          {
+            "time": 136.24,
+            "type": "singer",
+            "ko": "Make sing along! (Uuh, uuh)",
+            "phonetic": "Make sing along! (Uuh, uuh)",
+            "translation": "一起唱吧！（嗚，嗚）",
+            "romanization": "Make sing along! (Uuh, uuh)",
+            "lineId": "l42"
+          },
+          {
+            "time": 138.05,
+            "type": "fan",
+            "ko": "Make sing along!",
+            "phonetic": "Make sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "Make sing along!",
+            "anchorLineId": "l42"
+          },
+          {
+            "time": 140.61,
+            "type": "singer",
+            "ko": "Forget tomorrow (Uuh, uuh)",
+            "phonetic": "Forget tomorrow (Uuh, uuh)",
+            "translation": "忘掉明天（嗚，嗚）",
+            "romanization": "Forget tomorrow (Uuh, uuh)",
+            "lineId": "l43"
+          },
+          {
+            "time": 142.55,
+            "type": "fan",
+            "ko": "Forget tomorrow",
+            "phonetic": "Forget tomorrow",
+            "translation": "忘掉明天",
+            "romanization": "Forget tomorrow",
+            "anchorLineId": "l43"
+          },
+          {
+            "time": 145,
+            "type": "singer",
+            "ko": "Bring that sing along! (Uuh, uuh)",
+            "phonetic": "Bring that sing along! (Uuh, uuh)",
+            "translation": "來一起唱吧！（嗚，嗚）",
+            "romanization": "Bring that sing along! (Uuh, uuh)",
+            "lineId": "l44"
+          },
+          {
+            "time": 147.08,
+            "type": "fan",
+            "ko": "That sing along!",
+            "phonetic": "That sing along!",
+            "translation": "一起唱吧！",
+            "romanization": "That sing along!",
+            "anchorLineId": "l44"
+          },
+          {
+            "time": 149.71,
+            "type": "singer",
+            "ko": "We're never solo (Uuh, uuh)",
+            "phonetic": "We're never solo (Uuh, uuh)",
+            "translation": "我們從不孤單（嗚，嗚）",
+            "romanization": "We're never solo (Uuh, uuh)",
+            "lineId": "l45",
+            "end": 153.2
+          },
+          {
+            "time": 151.6,
+            "type": "fan",
+            "ko": "Never solo",
+            "phonetic": "Never solo",
+            "translation": "從不孤單",
+            "romanization": "Never solo",
+            "anchorLineId": "l45",
+            "end": 152.8
+          }
+        ]
+      }
+    ],
+    "activeSource": "tutorial",
+    "lines": [
+      {
+        "time": 9.84,
+        "type": "singer",
+        "ko": "Make sing along! (Uuh, uuh)",
+        "phonetic": "Make sing along! (Uuh, uuh)",
+        "translation": "一起唱吧！（嗚，嗚）",
+        "romanization": "Make sing along! (Uuh, uuh)",
+        "lineId": "l0"
+      },
+      {
+        "time": 11.48,
+        "type": "fan",
+        "ko": "Make sing along!",
+        "phonetic": "Make sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "Make sing along!",
+        "anchorLineId": "l0"
+      },
+      {
+        "time": 14.21,
+        "type": "singer",
+        "ko": "Forget tomorrow (Uuh, uuh)",
+        "phonetic": "Forget tomorrow (Uuh, uuh)",
+        "translation": "忘掉明天（嗚，嗚）",
+        "romanization": "Forget tomorrow (Uuh, uuh)",
+        "lineId": "l1"
+      },
+      {
+        "time": 16,
+        "type": "fan",
+        "ko": "Forget tomorrow",
+        "phonetic": "Forget tomorrow",
+        "translation": "忘掉明天",
+        "romanization": "Forget tomorrow",
+        "anchorLineId": "l1"
+      },
+      {
+        "time": 18.64,
+        "type": "singer",
+        "ko": "Bring that sing along! (Uuh, uuh)",
+        "phonetic": "Bring that sing along! (Uuh, uuh)",
+        "translation": "來一起唱吧！（嗚，嗚）",
+        "romanization": "Bring that sing along! (Uuh, uuh)",
+        "lineId": "l2"
+      },
+      {
+        "time": 20.54,
+        "type": "fan",
+        "ko": "That sing along!",
+        "phonetic": "That sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "That sing along!",
+        "anchorLineId": "l2"
+      },
+      {
+        "time": 23.28,
+        "type": "singer",
+        "ko": "We're never solo (Uuh, uuh)",
+        "phonetic": "We're never solo (Uuh, uuh)",
+        "translation": "我們從不孤單（嗚，嗚）",
+        "romanization": "We're never solo (Uuh, uuh)",
+        "lineId": "l3"
+      },
+      {
+        "time": 25.03,
+        "type": "fan",
+        "ko": "Never solo",
+        "phonetic": "Never solo",
+        "translation": "從不孤單",
+        "romanization": "Never solo",
+        "anchorLineId": "l3"
+      },
+      {
+        "time": 28.23,
+        "type": "singer",
+        "ko": "보통의 날들관",
+        "phonetic": "波通欸 納得關",
+        "translation": "和平常的日子相比",
+        "romanization": "botongui naldeulgwan",
+        "lineId": "l4"
+      },
+      {
+        "time": 30.12,
+        "type": "singer",
+        "ko": "차별을 둘 거야",
+        "phonetic": "差表勒 督兒 勾呀",
+        "translation": "今天要過得不一樣",
+        "romanization": "chabyeoreul dul geoya",
+        "lineId": "l5"
+      },
+      {
+        "time": 31.6,
+        "type": "singer",
+        "ko": "Ye yippie yai yo",
+        "phonetic": "Ye yippie yai yo",
+        "translation": "耶 咿皮呀咿唷",
+        "romanization": "Ye yippie yai yo",
+        "lineId": "l6"
+      },
+      {
+        "time": 31.6,
+        "type": "fan",
+        "ko": "ye yippie yai yo",
+        "phonetic": "ye yippie yai yo",
+        "translation": "耶 咿皮呀咿唷",
+        "romanization": "ye yippie yai yo",
+        "anchorLineId": "l6"
+      },
+      {
+        "time": 32.7,
+        "type": "singer",
+        "ko": "동그랗게 입 맞춰 Say O",
+        "phonetic": "東格拉給 音 馬秋 Say O",
+        "translation": "把嘴噘成圓形，喊聲 O",
+        "romanization": "donggeurake ip matchwo Say O",
+        "lineId": "l7"
+      },
+      {
+        "time": 35.75,
+        "type": "singer",
+        "ko": "O ye yippie yai yo",
+        "phonetic": "O ye yippie yai yo",
+        "translation": "喔 耶 咿皮呀咿唷",
+        "romanization": "O ye yippie yai yo",
+        "lineId": "l8"
+      },
+      {
+        "time": 35.75,
+        "type": "fan",
+        "ko": "ye yippie yai yo",
+        "phonetic": "ye yippie yai yo",
+        "translation": "耶 咿皮呀咿唷",
+        "romanization": "ye yippie yai yo",
+        "anchorLineId": "l8"
+      },
+      {
+        "time": 37.14,
+        "type": "singer",
+        "ko": "아직은 서로 멋쩍어도 돼",
+        "phonetic": "阿基根 搜囉 摸啾勾豆 堆",
+        "translation": "現在彼此還有些尷尬也沒關係",
+        "romanization": "ajigeun seoro meotjjeogeodo dwae",
+        "lineId": "l9"
+      },
+      {
+        "time": 41.85,
+        "type": "singer",
+        "ko": "여럿이면 혼잣말도",
+        "phonetic": "唷囉西棉 魂醬馬兒豆",
+        "translation": "人一多，連自言自語",
+        "romanization": "yeoreosimyeon honjanmaldo",
+        "lineId": "l10"
+      },
+      {
+        "time": 44.16,
+        "type": "singer",
+        "ko": "곧 함성이 될 테니까",
+        "phonetic": "勾 齁松一 退 ㄊㄟ你嘎",
+        "translation": "很快也會變成歡呼聲",
+        "romanization": "got hamseongi doel tenikka",
+        "lineId": "l11"
+      },
+      {
+        "time": 44.46,
+        "type": "together",
+        "ko": "함성이 될 테니까",
+        "phonetic": "齁松一 退 ㄊㄟ你嘎",
+        "translation": "會變成歡呼聲",
+        "romanization": "hamseongi doel tenikka",
+        "anchorLineId": "l11"
+      },
+      {
+        "time": 46.14,
+        "type": "singer",
+        "ko": "Make sing along! (Uuh, uuh)",
+        "phonetic": "Make sing along! (Uuh, uuh)",
+        "translation": "一起唱吧！（嗚，嗚）",
+        "romanization": "Make sing along! (Uuh, uuh)",
+        "lineId": "l12"
+      },
+      {
+        "time": 47.76,
+        "type": "fan",
+        "ko": "Make sing along!",
+        "phonetic": "Make sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "Make sing along!",
+        "anchorLineId": "l12"
+      },
+      {
+        "time": 50.45,
+        "type": "singer",
+        "ko": "Forget tomorrow (Uuh, uuh)",
+        "phonetic": "Forget tomorrow (Uuh, uuh)",
+        "translation": "忘掉明天（嗚，嗚）",
+        "romanization": "Forget tomorrow (Uuh, uuh)",
+        "lineId": "l13"
+      },
+      {
+        "time": 52.24,
+        "type": "fan",
+        "ko": "Forget tomorrow",
+        "phonetic": "Forget tomorrow",
+        "translation": "忘掉明天",
+        "romanization": "Forget tomorrow",
+        "anchorLineId": "l13"
+      },
+      {
+        "time": 54.86,
+        "type": "singer",
+        "ko": "Bring that sing along! (Uuh, uuh)",
+        "phonetic": "Bring that sing along! (Uuh, uuh)",
+        "translation": "來一起唱吧！（嗚，嗚）",
+        "romanization": "Bring that sing along! (Uuh, uuh)",
+        "lineId": "l14"
+      },
+      {
+        "time": 56.78,
+        "type": "fan",
+        "ko": "That sing along!",
+        "phonetic": "That sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "That sing along!",
+        "anchorLineId": "l14"
+      },
+      {
+        "time": 59.5,
+        "type": "singer",
+        "ko": "We're never solo (Uuh, uuh)",
+        "phonetic": "We're never solo (Uuh, uuh)",
+        "translation": "我們從不孤單（嗚，嗚）",
+        "romanization": "We're never solo (Uuh, uuh)",
+        "lineId": "l15"
+      },
+      {
+        "time": 61.32,
+        "type": "fan",
+        "ko": "Never solo",
+        "phonetic": "Never solo",
+        "translation": "從不孤單",
+        "romanization": "Never solo",
+        "anchorLineId": "l15"
+      },
+      {
+        "time": 63.31,
+        "type": "singer",
+        "ko": "Baby, I can't sing alone",
+        "phonetic": "Baby, I can't sing alone",
+        "translation": "寶貝，我沒辦法獨自唱下去",
+        "romanization": "Baby, I can't sing alone",
+        "lineId": "l16"
+      },
+      {
+        "time": 64.77,
+        "type": "singer",
+        "ko": "멍하니 스크롤을 넘길 동안",
+        "phonetic": "矇哈尼 斯可囉勒 農吉兒 東安",
+        "translation": "在發著呆滑螢幕的時候",
+        "romanization": "meonghani seukeuroreul neomgil dongan",
+        "lineId": "l17"
+      },
+      {
+        "time": 66.76,
+        "type": "singer",
+        "ko": "야금야금 도둑맞던 시간",
+        "phonetic": "呀根呀根 都頓媽東 西甘",
+        "translation": "時間一點一點被偷走",
+        "romanization": "yageumyageum dodungmatdeon sigan",
+        "lineId": "l18"
+      },
+      {
+        "time": 68.77,
+        "type": "fan",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!",
+        "anchorLineId": "l18"
+      },
+      {
+        "time": 69.28,
+        "type": "together",
+        "ko": "Phone keeps buzzing",
+        "phonetic": "Phone keeps buzzing",
+        "translation": "手機一直震動",
+        "romanization": "Phone keeps buzzing",
+        "lineId": "l19"
+      },
+      {
+        "time": 70.24,
+        "type": "together",
+        "ko": "But no rushing",
+        "phonetic": "But no rushing",
+        "translation": "先別急",
+        "romanization": "But no rushing",
+        "lineId": "l20"
+      },
+      {
+        "time": 71.28,
+        "type": "singer",
+        "ko": "빽빽한 삶에 빈틈을 줘",
+        "phonetic": "貝貝刊 薩梅 賓特悶 啾",
+        "translation": "給排得滿滿的生活留點空隙",
+        "romanization": "ppaekppaekhan same bintteumeul jwo",
+        "lineId": "l21"
+      },
+      {
+        "time": 74.1,
+        "type": "singer",
+        "ko": "다들 가끔 그럴 때 있잖아",
+        "phonetic": "塔得 卡更 可囉兒 待 伊恰那",
+        "translation": "大家偶爾都會這樣吧",
+        "romanization": "dadeul gakkeum geureol ttae itjana",
+        "lineId": "l22"
+      },
+      {
+        "time": 76.07,
+        "type": "singer",
+        "ko": "자기 전 풉 하고 떠올린 상상",
+        "phonetic": "恰基 全 噗 哈勾 偷歐林 桑桑",
+        "translation": "睡前想到就噗哧一笑的幻想",
+        "romanization": "jagi jeon pup hago tteoollin sangsang",
+        "lineId": "l23"
+      },
+      {
+        "time": 78.9,
+        "type": "singer",
+        "ko": "이제 현실로 옮겨 Why not?",
+        "phonetic": "易傑 現實囉 翁給唷 Why not?",
+        "translation": "現在就讓它成真，何樂不為？",
+        "romanization": "ije hyeonsillo omgyeo Why not?",
+        "lineId": "l24"
+      },
+      {
+        "time": 80.28,
+        "type": "together",
+        "ko": "Why not?",
+        "phonetic": "Why not?",
+        "translation": "何樂不為？",
+        "romanization": "Why not?",
+        "anchorLineId": "l24"
+      },
+      {
+        "time": 81.18,
+        "type": "singer",
+        "ko": "미라클 모닝은 초저녁에 와",
+        "phonetic": "米拉可兒 摸寧恩 秋怎妞給 哇",
+        "translation": "我的奇蹟早晨在傍晚就來了",
+        "romanization": "mirakeul moningeun chojeonyeoge wa",
+        "lineId": "l25"
+      },
+      {
+        "time": 83.74,
+        "type": "singer",
+        "ko": "행복까진 아니어도",
+        "phonetic": "很波嘎金 阿尼歐豆",
+        "translation": "就算還稱不上幸福",
+        "romanization": "haengbokkkajin anieodo",
+        "lineId": "l26"
+      },
+      {
+        "time": 85.77,
+        "type": "fan",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!",
+        "anchorLineId": "l26"
+      },
+      {
+        "time": 86.26,
+        "type": "singer",
+        "ko": "기분은 좀 낼래 Oh",
+        "phonetic": "基布嫩 宗 內雷 Oh",
+        "translation": "也想盡興一下，喔",
+        "romanization": "gibuneun jom naellae Oh",
+        "lineId": "l27"
+      },
+      {
+        "time": 88.62,
+        "type": "fan",
+        "ko": "Hey!",
+        "phonetic": "Hey!",
+        "translation": "嘿！",
+        "romanization": "Hey!",
+        "anchorLineId": "l27"
+      },
+      {
+        "time": 89.83,
+        "type": "singer",
+        "ko": "단지 오늘을 위해",
+        "phonetic": "丹基 歐嫩 威嘿",
+        "translation": "只為了今天",
+        "romanization": "danji oneureul wihae",
+        "lineId": "l28"
+      },
+      {
+        "time": 91.36,
+        "type": "singer",
+        "ko": "Make sing along! (Uuh, uuh)",
+        "phonetic": "Make sing along! (Uuh, uuh)",
+        "translation": "一起唱吧！（嗚，嗚）",
+        "romanization": "Make sing along! (Uuh, uuh)",
+        "lineId": "l29"
+      },
+      {
+        "time": 93.02,
+        "type": "fan",
+        "ko": "Make sing along!",
+        "phonetic": "Make sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "Make sing along!",
+        "anchorLineId": "l29"
+      },
+      {
+        "time": 95.73,
+        "type": "singer",
+        "ko": "Forget tomorrow (Uuh, uuh)",
+        "phonetic": "Forget tomorrow (Uuh, uuh)",
+        "translation": "忘掉明天（嗚，嗚）",
+        "romanization": "Forget tomorrow (Uuh, uuh)",
+        "lineId": "l30"
+      },
+      {
+        "time": 97.6,
+        "type": "fan",
+        "ko": "Forget tomorrow",
+        "phonetic": "Forget tomorrow",
+        "translation": "忘掉明天",
+        "romanization": "Forget tomorrow",
+        "anchorLineId": "l30"
+      },
+      {
+        "time": 100.1,
+        "type": "singer",
+        "ko": "Bring that sing along! (Uuh, uuh)",
+        "phonetic": "Bring that sing along! (Uuh, uuh)",
+        "translation": "來一起唱吧！（嗚，嗚）",
+        "romanization": "Bring that sing along! (Uuh, uuh)",
+        "lineId": "l31"
+      },
+      {
+        "time": 102.11,
+        "type": "fan",
+        "ko": "That sing along!",
+        "phonetic": "That sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "That sing along!",
+        "anchorLineId": "l31"
+      },
+      {
+        "time": 104.8,
+        "type": "singer",
+        "ko": "We're never solo",
+        "phonetic": "We're never solo",
+        "translation": "我們從不孤單",
+        "romanization": "We're never solo",
+        "lineId": "l32"
+      },
+      {
+        "time": 106.64,
+        "type": "fan",
+        "ko": "Never solo",
+        "phonetic": "Never solo",
+        "translation": "從不孤單",
+        "romanization": "Never solo",
+        "anchorLineId": "l32"
+      },
+      {
+        "time": 107.05,
+        "type": "singer",
+        "ko": "Now, I can't sing alone",
+        "phonetic": "Now, I can't sing alone",
+        "translation": "現在我沒辦法獨自唱下去",
+        "romanization": "Now, I can't sing alone",
+        "lineId": "l33"
+      },
+      {
+        "time": 110.04,
+        "type": "together",
+        "ko": "Look, Look",
+        "phonetic": "Look, Look",
+        "translation": "看呀，快看",
+        "romanization": "Look, Look",
+        "lineId": "l34"
+      },
+      {
+        "time": 111.15,
+        "type": "singer",
+        "ko": "크림빛 조명 Full moon",
+        "phonetic": "可林必 糾明 Full moon",
+        "translation": "奶油色的燈光，滿月",
+        "romanization": "keurimbit jomyeong Full moon",
+        "lineId": "l35"
+      },
+      {
+        "time": 112.66,
+        "type": "together",
+        "ko": "Full moon",
+        "phonetic": "Full moon",
+        "translation": "滿月",
+        "romanization": "Full moon",
+        "anchorLineId": "l35"
+      },
+      {
+        "time": 113.44,
+        "type": "singer",
+        "ko": "소원을 머금고 들숨",
+        "phonetic": "搜我嫩 摸更勾 特損",
+        "translation": "懷著心願，吸一口氣",
+        "romanization": "sowoneul meogeumgo deulsum",
+        "lineId": "l36"
+      },
+      {
+        "time": 114.55,
+        "type": "together",
+        "ko": "들숨",
+        "phonetic": "特損",
+        "translation": "吸氣",
+        "romanization": "deulsum",
+        "anchorLineId": "l36"
+      },
+      {
+        "time": 115.68,
+        "type": "singer",
+        "ko": "운을 떼면 노랫말을 붙여줄게",
+        "phonetic": "屋嫩 得棉 挪連馬勒 普秋朱給",
+        "translation": "你起個頭，我就為你填上歌詞",
+        "romanization": "uneul ttemyeon noraenmareul buchyeojulge",
+        "lineId": "l37"
+      },
+      {
+        "time": 119.1,
+        "type": "singer",
+        "ko": "To you - to all of us",
+        "phonetic": "To you - to all of us",
+        "translation": "獻給你，獻給我們所有人",
+        "romanization": "To you - to all of us",
+        "lineId": "l38",
+        "end": 121.41
+      },
+      {
+        "time": 119.1,
+        "type": "together",
+        "ko": "To you",
+        "phonetic": "To you",
+        "translation": "獻給你",
+        "romanization": "To you",
+        "end": 120.14,
+        "anchorLineId": "l38"
+      },
+      {
+        "time": 121.41,
+        "type": "singer",
+        "ko": "춤출 자신이 생겨",
+        "phonetic": "窮秋 恰西尼 森給唷",
+        "translation": "我有信心跳舞了",
+        "romanization": "chumchul jasini saenggyeo",
+        "lineId": "l39",
+        "end": 123.89
+      },
+      {
+        "time": 121.41,
+        "type": "together",
+        "ko": "춤출",
+        "phonetic": "窮秋",
+        "translation": "跳舞",
+        "romanization": "chumchul",
+        "end": 122.45,
+        "anchorLineId": "l39"
+      },
+      {
+        "time": 123.89,
+        "type": "singer",
+        "ko": "누구도 소외될 수 없는 날",
+        "phonetic": "努古豆 搜外堆兒 蘇 歐嫩 納兒",
+        "translation": "今天誰都不會被冷落",
+        "romanization": "nugudo sooedoel su eomneun nal",
+        "lineId": "l40"
+      },
+      {
+        "time": 127.54,
+        "type": "singer",
+        "ko": "Make sing along!",
+        "phonetic": "Make sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "Make sing along!",
+        "lineId": "l41"
+      },
+      {
+        "time": 128.91,
+        "type": "fan",
+        "ko": "尖叫聲！！",
+        "phonetic": "尖叫聲！！",
+        "translation": "尖叫聲！！",
+        "romanization": "尖叫聲！！",
+        "end": 130.41,
+        "anchorLineId": "l41"
+      },
+      {
+        "time": 145.7,
+        "type": "singer",
+        "ko": "Make sing along! (Uuh, uuh)",
+        "phonetic": "Make sing along! (Uuh, uuh)",
+        "translation": "一起唱吧！（嗚，嗚）",
+        "romanization": "Make sing along! (Uuh, uuh)",
+        "lineId": "l42"
+      },
+      {
+        "time": 147.43,
+        "type": "fan",
+        "ko": "Make sing along!",
+        "phonetic": "Make sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "Make sing along!",
+        "anchorLineId": "l42"
+      },
+      {
+        "time": 150.07,
+        "type": "singer",
+        "ko": "Forget tomorrow (Uuh, uuh)",
+        "phonetic": "Forget tomorrow (Uuh, uuh)",
+        "translation": "忘掉明天（嗚，嗚）",
+        "romanization": "Forget tomorrow (Uuh, uuh)",
+        "lineId": "l43"
+      },
+      {
+        "time": 151.91,
+        "type": "fan",
+        "ko": "Forget tomorrow",
+        "phonetic": "Forget tomorrow",
+        "translation": "忘掉明天",
+        "romanization": "Forget tomorrow",
+        "anchorLineId": "l43"
+      },
+      {
+        "time": 154.46,
+        "type": "singer",
+        "ko": "Bring that sing along! (Uuh, uuh)",
+        "phonetic": "Bring that sing along! (Uuh, uuh)",
+        "translation": "來一起唱吧！（嗚，嗚）",
+        "romanization": "Bring that sing along! (Uuh, uuh)",
+        "lineId": "l44"
+      },
+      {
+        "time": 156.44,
+        "type": "fan",
+        "ko": "That sing along!",
+        "phonetic": "That sing along!",
+        "translation": "一起唱吧！",
+        "romanization": "That sing along!",
+        "anchorLineId": "l44"
+      },
+      {
+        "time": 159.17,
+        "type": "singer",
+        "ko": "We're never solo (Uuh, uuh)",
+        "phonetic": "We're never solo (Uuh, uuh)",
+        "translation": "我們從不孤單（嗚，嗚）",
+        "romanization": "We're never solo (Uuh, uuh)",
+        "lineId": "l45",
+        "end": 162.85
+      },
+      {
+        "time": 160.95,
+        "type": "fan",
+        "ko": "Never solo",
+        "phonetic": "Never solo",
+        "translation": "從不孤單",
+        "romanization": "Never solo",
+        "anchorLineId": "l45",
+        "end": 162.25
+      }
+    ]
   }
 ];
