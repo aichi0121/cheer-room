@@ -763,25 +763,650 @@ window.CHEER_SEED=[
     "id": "concert-02-dumb-feat-penomeco",
     "artist": "都敬秀 D.O.",
     "title": "DUMB (feat. PENOMECO)",
-    "album": "演唱會歌單",
+    "album": "DUMB (feat. PENOMECO) - Single",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "psc3AT3OgRI",
+        "sourceUrl": "https://www.youtube.com/watch?v=psc3AT3OgRI",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 1.32,
+            "type": "singer",
+            "ko": "Told you I just want it to... what the f",
+            "translation": "就說我只是想要它……搞什麼鬼",
+            "phonetic": "Told you I just want it to... what the f",
+            "romanization": "Told you I just want it to... what the f",
+            "end": 4.48
+          },
+          {
+            "time": 4.9,
+            "type": "singer",
+            "ko": "두리뭉실한 말투부터",
+            "translation": "從我含糊的語氣開始",
+            "phonetic": "督里蒙西蘭 馬兒吐布偷",
+            "romanization": "durimungsilhan maltubuteo"
+          },
+          {
+            "time": 6.74,
+            "type": "singer",
+            "ko": "내 몸짓 하나하나가 아니꼽지",
+            "translation": "我一舉一動你都看不順眼吧",
+            "phonetic": "內 摸季 哈那哈那嘎 阿尼購基",
+            "romanization": "nae momjit hanahanaga anikkopji"
+          },
+          {
+            "time": 9.6,
+            "type": "singer",
+            "ko": "Fake faces 억텐 And fake reaction",
+            "translation": "假面孔、硬炒氣氛和虛假的反應",
+            "phonetic": "Fake faces 歐天 And fake reaction",
+            "romanization": "Fake faces eokten And fake reaction",
+            "end": 12.32
+          },
+          {
+            "time": 14.17,
+            "type": "singer",
+            "ko": "별다른 기대도 하지 않을 걸 알아",
+            "translation": "我知道你也沒抱什麼期待",
+            "phonetic": "表兒搭冷 基得豆 哈基 阿嫩 勾兒 阿拉",
+            "romanization": "byeoldareun gidaedo haji aneul geol ara"
+          },
+          {
+            "time": 16.94,
+            "type": "singer",
+            "ko": "그래도 다시 뒤엎는 테이블",
+            "translation": "我還是會再把桌子掀翻",
+            "phonetic": "可雷豆 搭西 堆翁嫩 特伊布兒",
+            "romanization": "geuraedo dasi dwieopneun teibeul"
+          },
+          {
+            "time": 18.68,
+            "type": "singer",
+            "ko": "역시 이건 Toxic, I'm so unstable",
+            "translation": "果然有毒，我的情緒搖擺不定",
+            "phonetic": "約西 伊跟 Toxic, I'm so unstable",
+            "romanization": "yeoksi igeon Toxic, I'm so unstable",
+            "end": 22.02
+          },
+          {
+            "time": 22.67,
+            "type": "singer",
+            "ko": "내 꼴을 봐 바보 되기 직전",
+            "translation": "看看我的樣子，差點就成了傻瓜",
+            "phonetic": "內 勾勒 爸 巴波 堆基 基全",
+            "romanization": "nae kkoreul bwa babo doegi jikjeon"
+          },
+          {
+            "time": 25.13,
+            "type": "singer",
+            "ko": "답 없는 망상 Stupid fiction",
+            "translation": "無解的妄想，愚蠢的幻想",
+            "phonetic": "搭 歐嫩 芒桑 Stupid fiction",
+            "romanization": "dap eopneun mangsang Stupid fiction"
+          },
+          {
+            "time": 27.54,
+            "type": "singer",
+            "ko": "피곤한 타입인 건 인정",
+            "translation": "我承認跟我相處很累",
+            "phonetic": "皮勾南 他伊賓 勾ㄋ 因瓊",
+            "romanization": "pigonhan taibin geon injeong"
+          },
+          {
+            "time": 29.89,
+            "type": "singer",
+            "ko": "Show is over, we can take it",
+            "translation": "表演結束了，我們扛得住",
+            "phonetic": "Show is over, we can take it",
+            "romanization": "Show is over, we can take it"
+          },
+          {
+            "time": 32.29,
+            "type": "singer",
+            "ko": "Don't care, we all OK",
+            "translation": "別在意，我們都沒事",
+            "phonetic": "Don't care, we all OK",
+            "romanization": "Don't care, we all OK"
+          },
+          {
+            "time": 40.36,
+            "type": "singer",
+            "ko": "어쨌든 어지럽힐래",
+            "translation": "反正我就想把一切搞亂",
+            "phonetic": "歐傑登 歐基囉皮雷",
+            "romanization": "eojjaetdeun eojireophilrae"
+          },
+          {
+            "time": 42.83,
+            "type": "singer",
+            "ko": "꼬우면 너도 하던가",
+            "translation": "看不順眼，你也來啊",
+            "phonetic": "勾屋棉 諾豆 哈登嘎",
+            "romanization": "kkoumyeon neodo hadeonga"
+          },
+          {
+            "time": 45.23,
+            "type": "singer",
+            "ko": "We're not dying anyways",
+            "translation": "反正又死不了",
+            "phonetic": "We're not dying anyways",
+            "romanization": "We're not dying anyways",
+            "end": 48.78
+          },
+          {
+            "time": 49.01,
+            "type": "singer",
+            "ko": "So dumb 뭐 어쩔래",
+            "translation": "傻透了，那又怎樣",
+            "phonetic": "So dumb 摸 歐啾兒雷",
+            "romanization": "So dumb mwo eojjeolrae",
+            "end": 51.98
+          },
+          {
+            "time": 61.22,
+            "type": "singer",
+            "ko": "제대로 바닥을 쳤지",
+            "translation": "這次真的跌到谷底了",
+            "phonetic": "切得囉 巴搭格 秋基",
+            "romanization": "jedaero badageul chyeotji"
+          },
+          {
+            "time": 62.73,
+            "type": "singer",
+            "ko": "난 겁쟁이라서 그리 센 척을 한 건지",
+            "translation": "我是不是因為膽小才那麼愛逞強",
+            "phonetic": "南 勾將伊拉搜 可里 森 秋格 韓 勾ㄋ基",
+            "romanization": "nan geopjaengiraseo geuri sen cheogeul han geonji"
+          },
+          {
+            "time": 66.07,
+            "type": "singer",
+            "ko": "꿈은 무슨 All they say is bullshit",
+            "translation": "談什麼夢想，他們說的全是鬼話",
+            "phonetic": "古悶 木森 All they say is bullshit",
+            "romanization": "kkumeun museun All they say is bullshit"
+          },
+          {
+            "time": 68.57,
+            "type": "singer",
+            "ko": "어울리지 않아 넌 역시",
+            "translation": "果然還是不適合你",
+            "phonetic": "歐屋里基 阿那 農 約西",
+            "romanization": "eoulriji ana neon yeoksi",
+            "end": 70.57
+          },
+          {
+            "time": 70.8,
+            "type": "singer",
+            "ko": "도망쳐 답답한 이곳에서",
+            "translation": "逃離這令人窒息的地方",
+            "phonetic": "都芒秋 搭搭潘 伊勾誰搜",
+            "romanization": "domangchyeo dapdaphan igoseseo"
+          },
+          {
+            "time": 73.21,
+            "type": "singer",
+            "ko": "난 찾을 거야 내 Exit",
+            "translation": "我會找到自己的出口",
+            "phonetic": "南 差澤 勾呀 內 Exit",
+            "romanization": "nan chajeul geoya nae Exit"
+          },
+          {
+            "time": 75.12,
+            "type": "singer",
+            "ko": "낭만은 개뿔 내 대답은 X",
+            "translation": "浪漫個鬼，我的答案是打叉",
+            "phonetic": "囊馬嫩 給布兒 內 得搭奔 X",
+            "romanization": "nangmaneun gaeppul nae daedabeun X"
+          },
+          {
+            "time": 77.33,
+            "type": "singer",
+            "ko": "그래서 어쩌라고",
+            "translation": "所以要我怎樣",
+            "phonetic": "可雷搜 歐啾拉勾",
+            "romanization": "geuraeseo eojjeorago"
+          },
+          {
+            "time": 78.44,
+            "type": "singer",
+            "ko": "I will show you the next",
+            "translation": "接下來就讓你瞧瞧",
+            "phonetic": "I will show you the next",
+            "romanization": "I will show you the next"
+          },
+          {
+            "time": 79.2,
+            "type": "singer",
+            "ko": "똑바로 봐 바보가 여기서",
+            "translation": "看清楚，這個傻瓜在這裡",
+            "phonetic": "兜巴囉 爸 巴波嘎 唷基搜",
+            "romanization": "ttokbaro bwa baboga yeogiseo"
+          },
+          {
+            "time": 81.57,
+            "type": "singer",
+            "ko": "되뇌이는 상상이 이루어져 있어",
+            "translation": "反覆想像的畫面已經成真",
+            "phonetic": "堆捏伊嫩 桑桑伊 伊嚕歐啾 伊搜",
+            "romanization": "doenoeineun sangsangi irueojyeo isseo"
+          },
+          {
+            "time": 84.06,
+            "type": "singer",
+            "ko": "더 크게 외치고 싶어",
+            "translation": "我想更大聲地喊出來",
+            "phonetic": "豆 可給 威七勾 西坡",
+            "romanization": "deo keuge oechigo sipeo"
+          },
+          {
+            "time": 86.36,
+            "type": "singer",
+            "ko": "Show is over we can take it",
+            "translation": "表演結束了，我們扛得住",
+            "phonetic": "Show is over we can take it",
+            "romanization": "Show is over we can take it",
+            "end": 88.64
+          },
+          {
+            "time": 88.76,
+            "type": "singer",
+            "ko": "Don't care, we all OK",
+            "translation": "別在意，我們都沒事",
+            "phonetic": "Don't care, we all OK",
+            "romanization": "Don't care, we all OK"
+          },
+          {
+            "time": 96.75,
+            "type": "singer",
+            "ko": "어쨌든 어지럽힐래",
+            "translation": "反正我就想把一切搞亂",
+            "phonetic": "歐傑登 歐基囉皮雷",
+            "romanization": "eojjaetdeun eojireophilrae"
+          },
+          {
+            "time": 99.32,
+            "type": "singer",
+            "ko": "꼬우면 너도 하던가",
+            "translation": "看不順眼，你也來啊",
+            "phonetic": "勾屋棉 諾豆 哈登嘎",
+            "romanization": "kkoumyeon neodo hadeonga"
+          },
+          {
+            "time": 101.67,
+            "type": "singer",
+            "ko": "We're not dying anyways",
+            "translation": "反正又死不了",
+            "phonetic": "We're not dying anyways",
+            "romanization": "We're not dying anyways",
+            "end": 105.26
+          },
+          {
+            "time": 105.48,
+            "type": "singer",
+            "ko": "So dumb 뭐 어쩔 건데",
+            "translation": "傻透了，你又能怎樣",
+            "phonetic": "So dumb 摸 歐啾兒 勾ㄋ得",
+            "romanization": "So dumb mwo eojjeol geonde"
+          },
+          {
+            "time": 111.36,
+            "type": "singer",
+            "ko": "So dumb 뭐 어쩔래",
+            "translation": "傻透了，那又怎樣",
+            "phonetic": "So dumb 摸 歐啾兒雷",
+            "romanization": "So dumb mwo eojjeolrae"
+          },
+          {
+            "time": 116.07,
+            "type": "singer",
+            "ko": "So dumb 뭐 어떡해",
+            "translation": "傻透了，怎麼辦",
+            "phonetic": "So dumb 摸 歐豆給",
+            "romanization": "So dumb mwo eotteokhae"
+          },
+          {
+            "time": 120.77,
+            "type": "singer",
+            "ko": "So dumb 뭐 어쩔래",
+            "translation": "傻透了，那又怎樣",
+            "phonetic": "So dumb 摸 歐啾兒雷",
+            "romanization": "So dumb mwo eojjeolrae"
+          },
+          {
+            "time": 125.5,
+            "type": "singer",
+            "ko": "So dumb, it's OK",
+            "translation": "傻透了，也沒關係",
+            "phonetic": "So dumb, it's OK",
+            "romanization": "So dumb, it's OK",
+            "end": 127.36
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 1.32,
+        "type": "singer",
+        "ko": "Told you I just want it to... what the f",
+        "translation": "就說我只是想要它……搞什麼鬼",
+        "phonetic": "Told you I just want it to... what the f",
+        "romanization": "Told you I just want it to... what the f",
+        "end": 4.48
+      },
+      {
+        "time": 4.9,
+        "type": "singer",
+        "ko": "두리뭉실한 말투부터",
+        "translation": "從我含糊的語氣開始",
+        "phonetic": "督里蒙西蘭 馬兒吐布偷",
+        "romanization": "durimungsilhan maltubuteo"
+      },
+      {
+        "time": 6.74,
+        "type": "singer",
+        "ko": "내 몸짓 하나하나가 아니꼽지",
+        "translation": "我一舉一動你都看不順眼吧",
+        "phonetic": "內 摸季 哈那哈那嘎 阿尼購基",
+        "romanization": "nae momjit hanahanaga anikkopji"
+      },
+      {
+        "time": 9.6,
+        "type": "singer",
+        "ko": "Fake faces 억텐 And fake reaction",
+        "translation": "假面孔、硬炒氣氛和虛假的反應",
+        "phonetic": "Fake faces 歐天 And fake reaction",
+        "romanization": "Fake faces eokten And fake reaction",
+        "end": 12.32
+      },
+      {
+        "time": 14.17,
+        "type": "singer",
+        "ko": "별다른 기대도 하지 않을 걸 알아",
+        "translation": "我知道你也沒抱什麼期待",
+        "phonetic": "表兒搭冷 基得豆 哈基 阿嫩 勾兒 阿拉",
+        "romanization": "byeoldareun gidaedo haji aneul geol ara"
+      },
+      {
+        "time": 16.94,
+        "type": "singer",
+        "ko": "그래도 다시 뒤엎는 테이블",
+        "translation": "我還是會再把桌子掀翻",
+        "phonetic": "可雷豆 搭西 堆翁嫩 特伊布兒",
+        "romanization": "geuraedo dasi dwieopneun teibeul"
+      },
+      {
+        "time": 18.68,
+        "type": "singer",
+        "ko": "역시 이건 Toxic, I'm so unstable",
+        "translation": "果然有毒，我的情緒搖擺不定",
+        "phonetic": "約西 伊跟 Toxic, I'm so unstable",
+        "romanization": "yeoksi igeon Toxic, I'm so unstable",
+        "end": 22.02
+      },
+      {
+        "time": 22.67,
+        "type": "singer",
+        "ko": "내 꼴을 봐 바보 되기 직전",
+        "translation": "看看我的樣子，差點就成了傻瓜",
+        "phonetic": "內 勾勒 爸 巴波 堆基 基全",
+        "romanization": "nae kkoreul bwa babo doegi jikjeon"
+      },
+      {
+        "time": 25.13,
+        "type": "singer",
+        "ko": "답 없는 망상 Stupid fiction",
+        "translation": "無解的妄想，愚蠢的幻想",
+        "phonetic": "搭 歐嫩 芒桑 Stupid fiction",
+        "romanization": "dap eopneun mangsang Stupid fiction"
+      },
+      {
+        "time": 27.54,
+        "type": "singer",
+        "ko": "피곤한 타입인 건 인정",
+        "translation": "我承認跟我相處很累",
+        "phonetic": "皮勾南 他伊賓 勾ㄋ 因瓊",
+        "romanization": "pigonhan taibin geon injeong"
+      },
+      {
+        "time": 29.89,
+        "type": "singer",
+        "ko": "Show is over, we can take it",
+        "translation": "表演結束了，我們扛得住",
+        "phonetic": "Show is over, we can take it",
+        "romanization": "Show is over, we can take it"
+      },
+      {
+        "time": 32.29,
+        "type": "singer",
+        "ko": "Don't care, we all OK",
+        "translation": "別在意，我們都沒事",
+        "phonetic": "Don't care, we all OK",
+        "romanization": "Don't care, we all OK"
+      },
+      {
+        "time": 40.36,
+        "type": "singer",
+        "ko": "어쨌든 어지럽힐래",
+        "translation": "反正我就想把一切搞亂",
+        "phonetic": "歐傑登 歐基囉皮雷",
+        "romanization": "eojjaetdeun eojireophilrae"
+      },
+      {
+        "time": 42.83,
+        "type": "singer",
+        "ko": "꼬우면 너도 하던가",
+        "translation": "看不順眼，你也來啊",
+        "phonetic": "勾屋棉 諾豆 哈登嘎",
+        "romanization": "kkoumyeon neodo hadeonga"
+      },
+      {
+        "time": 45.23,
+        "type": "singer",
+        "ko": "We're not dying anyways",
+        "translation": "反正又死不了",
+        "phonetic": "We're not dying anyways",
+        "romanization": "We're not dying anyways",
+        "end": 48.78
+      },
+      {
+        "time": 49.01,
+        "type": "singer",
+        "ko": "So dumb 뭐 어쩔래",
+        "translation": "傻透了，那又怎樣",
+        "phonetic": "So dumb 摸 歐啾兒雷",
+        "romanization": "So dumb mwo eojjeolrae",
+        "end": 51.98
+      },
+      {
+        "time": 61.22,
+        "type": "singer",
+        "ko": "제대로 바닥을 쳤지",
+        "translation": "這次真的跌到谷底了",
+        "phonetic": "切得囉 巴搭格 秋基",
+        "romanization": "jedaero badageul chyeotji"
+      },
+      {
+        "time": 62.73,
+        "type": "singer",
+        "ko": "난 겁쟁이라서 그리 센 척을 한 건지",
+        "translation": "我是不是因為膽小才那麼愛逞強",
+        "phonetic": "南 勾將伊拉搜 可里 森 秋格 韓 勾ㄋ基",
+        "romanization": "nan geopjaengiraseo geuri sen cheogeul han geonji"
+      },
+      {
+        "time": 66.07,
+        "type": "singer",
+        "ko": "꿈은 무슨 All they say is bullshit",
+        "translation": "談什麼夢想，他們說的全是鬼話",
+        "phonetic": "古悶 木森 All they say is bullshit",
+        "romanization": "kkumeun museun All they say is bullshit"
+      },
+      {
+        "time": 68.57,
+        "type": "singer",
+        "ko": "어울리지 않아 넌 역시",
+        "translation": "果然還是不適合你",
+        "phonetic": "歐屋里基 阿那 農 約西",
+        "romanization": "eoulriji ana neon yeoksi",
+        "end": 70.57
+      },
+      {
+        "time": 70.8,
+        "type": "singer",
+        "ko": "도망쳐 답답한 이곳에서",
+        "translation": "逃離這令人窒息的地方",
+        "phonetic": "都芒秋 搭搭潘 伊勾誰搜",
+        "romanization": "domangchyeo dapdaphan igoseseo"
+      },
+      {
+        "time": 73.21,
+        "type": "singer",
+        "ko": "난 찾을 거야 내 Exit",
+        "translation": "我會找到自己的出口",
+        "phonetic": "南 差澤 勾呀 內 Exit",
+        "romanization": "nan chajeul geoya nae Exit"
+      },
+      {
+        "time": 75.12,
+        "type": "singer",
+        "ko": "낭만은 개뿔 내 대답은 X",
+        "translation": "浪漫個鬼，我的答案是打叉",
+        "phonetic": "囊馬嫩 給布兒 內 得搭奔 X",
+        "romanization": "nangmaneun gaeppul nae daedabeun X"
+      },
+      {
+        "time": 77.33,
+        "type": "singer",
+        "ko": "그래서 어쩌라고",
+        "translation": "所以要我怎樣",
+        "phonetic": "可雷搜 歐啾拉勾",
+        "romanization": "geuraeseo eojjeorago"
+      },
+      {
+        "time": 78.44,
+        "type": "singer",
+        "ko": "I will show you the next",
+        "translation": "接下來就讓你瞧瞧",
+        "phonetic": "I will show you the next",
+        "romanization": "I will show you the next"
+      },
+      {
+        "time": 79.2,
+        "type": "singer",
+        "ko": "똑바로 봐 바보가 여기서",
+        "translation": "看清楚，這個傻瓜在這裡",
+        "phonetic": "兜巴囉 爸 巴波嘎 唷基搜",
+        "romanization": "ttokbaro bwa baboga yeogiseo"
+      },
+      {
+        "time": 81.57,
+        "type": "singer",
+        "ko": "되뇌이는 상상이 이루어져 있어",
+        "translation": "反覆想像的畫面已經成真",
+        "phonetic": "堆捏伊嫩 桑桑伊 伊嚕歐啾 伊搜",
+        "romanization": "doenoeineun sangsangi irueojyeo isseo"
+      },
+      {
+        "time": 84.06,
+        "type": "singer",
+        "ko": "더 크게 외치고 싶어",
+        "translation": "我想更大聲地喊出來",
+        "phonetic": "豆 可給 威七勾 西坡",
+        "romanization": "deo keuge oechigo sipeo"
+      },
+      {
+        "time": 86.36,
+        "type": "singer",
+        "ko": "Show is over we can take it",
+        "translation": "表演結束了，我們扛得住",
+        "phonetic": "Show is over we can take it",
+        "romanization": "Show is over we can take it",
+        "end": 88.64
+      },
+      {
+        "time": 88.76,
+        "type": "singer",
+        "ko": "Don't care, we all OK",
+        "translation": "別在意，我們都沒事",
+        "phonetic": "Don't care, we all OK",
+        "romanization": "Don't care, we all OK"
+      },
+      {
+        "time": 96.75,
+        "type": "singer",
+        "ko": "어쨌든 어지럽힐래",
+        "translation": "反正我就想把一切搞亂",
+        "phonetic": "歐傑登 歐基囉皮雷",
+        "romanization": "eojjaetdeun eojireophilrae"
+      },
+      {
+        "time": 99.32,
+        "type": "singer",
+        "ko": "꼬우면 너도 하던가",
+        "translation": "看不順眼，你也來啊",
+        "phonetic": "勾屋棉 諾豆 哈登嘎",
+        "romanization": "kkoumyeon neodo hadeonga"
+      },
+      {
+        "time": 101.67,
+        "type": "singer",
+        "ko": "We're not dying anyways",
+        "translation": "反正又死不了",
+        "phonetic": "We're not dying anyways",
+        "romanization": "We're not dying anyways",
+        "end": 105.26
+      },
+      {
+        "time": 105.48,
+        "type": "singer",
+        "ko": "So dumb 뭐 어쩔 건데",
+        "translation": "傻透了，你又能怎樣",
+        "phonetic": "So dumb 摸 歐啾兒 勾ㄋ得",
+        "romanization": "So dumb mwo eojjeol geonde"
+      },
+      {
+        "time": 111.36,
+        "type": "singer",
+        "ko": "So dumb 뭐 어쩔래",
+        "translation": "傻透了，那又怎樣",
+        "phonetic": "So dumb 摸 歐啾兒雷",
+        "romanization": "So dumb mwo eojjeolrae"
+      },
+      {
+        "time": 116.07,
+        "type": "singer",
+        "ko": "So dumb 뭐 어떡해",
+        "translation": "傻透了，怎麼辦",
+        "phonetic": "So dumb 摸 歐豆給",
+        "romanization": "So dumb mwo eotteokhae"
+      },
+      {
+        "time": 120.77,
+        "type": "singer",
+        "ko": "So dumb 뭐 어쩔래",
+        "translation": "傻透了，那又怎樣",
+        "phonetic": "So dumb 摸 歐啾兒雷",
+        "romanization": "So dumb mwo eojjeolrae"
+      },
+      {
+        "time": 125.5,
+        "type": "singer",
+        "ko": "So dumb, it's OK",
+        "translation": "傻透了，也沒關係",
+        "phonetic": "So dumb, it's OK",
+        "romanization": "So dumb, it's OK",
+        "end": 127.36
+      }
+    ]
   },
   {
     "id": "c008d205-0c7b-40b4-8860-6b521966838a",
