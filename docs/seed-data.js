@@ -7851,25 +7851,872 @@ window.CHEER_SEED=[
     "id": "concert-09-don-t-you",
     "artist": "都敬秀 D.O.",
     "title": "Don't You",
-    "album": "演唱會歌單",
+    "album": "Dopamine",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "PAm4-0BMKek",
+        "sourceUrl": "https://www.youtube.com/watch?v=PAm4-0BMKek",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 9.62,
+            "type": "singer",
+            "ko": "Oh, I'm just watching your eyes",
+            "translation": "噢，我只是看著你的眼睛",
+            "phonetic": "Oh, I'm just watching your eyes",
+            "romanization": "Oh, I'm just watching your eyes"
+          },
+          {
+            "time": 11.74,
+            "type": "singer",
+            "ko": "손끝이 맞닿으면",
+            "translation": "當指尖相觸",
+            "phonetic": "松格七 馬塔烏麵",
+            "romanization": "sonkkeuchi matdaeumyeon"
+          },
+          {
+            "time": 13.71,
+            "type": "singer",
+            "ko": "다 보여, 넌 그다음을 상상해",
+            "translation": "我全看得出來，你在想像接下來的事",
+            "phonetic": "塔 波游 諾恩 可達恩悶 桑桑嘿",
+            "romanization": "da boyeo, neon geudaeumeul sangsanghae"
+          },
+          {
+            "time": 17.65,
+            "type": "singer",
+            "ko": "You'll never change who I am",
+            "translation": "你永遠改變不了我",
+            "phonetic": "You'll never change who I am",
+            "romanization": "You'll never change who I am"
+          },
+          {
+            "time": 20.5,
+            "type": "singer",
+            "ko": "오늘도 모른 척해",
+            "translation": "今天我也裝作不知道",
+            "phonetic": "喔訥兒都 摸倫 秋開",
+            "romanization": "oneuldo moreun cheokhae"
+          },
+          {
+            "time": 22.29,
+            "type": "singer",
+            "ko": "맞춰줄 생각 따윈 없는 Game",
+            "translation": "這場遊戲，我壓根沒打算配合你",
+            "phonetic": "馬秋朱兒 森嘎 打溫 歐姆嫩 Game",
+            "romanization": "matchwojul saenggak ttawin eomneun Game"
+          },
+          {
+            "time": 26.31,
+            "type": "singer",
+            "ko": "Do it my own way",
+            "translation": "我照自己的方式來",
+            "phonetic": "Do it my own way",
+            "romanization": "Do it my own way"
+          },
+          {
+            "time": 28.88,
+            "type": "singer",
+            "ko": "내 리드대로 Movin'",
+            "translation": "由我帶著節奏走",
+            "phonetic": "內 里德得囉 Movin'",
+            "romanization": "nae rideudaero Movin'"
+          },
+          {
+            "time": 31.1,
+            "type": "singer",
+            "ko": "I just love to mess with your head",
+            "translation": "我就是喜歡讓你猜不透",
+            "phonetic": "I just love to mess with your head",
+            "romanization": "I just love to mess with your head"
+          },
+          {
+            "time": 34.77,
+            "type": "singer",
+            "ko": "널 좋아하는 이유",
+            "translation": "我喜歡你的理由",
+            "phonetic": "諾兒 秋阿哈嫩 伊由",
+            "romanization": "neol joahaneun iyu"
+          },
+          {
+            "time": 37.3,
+            "type": "singer",
+            "ko": "나를 부르는 입술",
+            "translation": "是你呼喚我時的雙唇",
+            "phonetic": "那勒兒 布勒嫩 伊普蘇兒",
+            "romanization": "nareul bureuneun ipsul"
+          },
+          {
+            "time": 39.82,
+            "type": "singer",
+            "ko": "딱 그 정도, 그거면 돼",
+            "translation": "就這樣，這就夠了",
+            "phonetic": "搭 可 炯多 可勾麵 堆",
+            "romanization": "ttak geu jeongdo, geugeomyeon dwae"
+          },
+          {
+            "time": 44.38,
+            "type": "singer",
+            "ko": "Don't say what you want",
+            "translation": "別說出你想要什麼",
+            "phonetic": "Don't say what you want",
+            "romanization": "Don't say what you want"
+          },
+          {
+            "time": 46.66,
+            "type": "singer",
+            "ko": "네가 뭐래도 내게 바라도",
+            "translation": "不管你說什麼，對我有什麼期待",
+            "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+            "romanization": "nega mworaedo naege barado"
+          },
+          {
+            "time": 49.85,
+            "type": "singer",
+            "ko": "I will do it my way",
+            "translation": "我都會照自己的方式來",
+            "phonetic": "I will do it my way",
+            "romanization": "I will do it my way"
+          },
+          {
+            "time": 53.23,
+            "type": "singer",
+            "ko": "입맛대로 날 꾸며내진 마",
+            "translation": "別把我塑造成你喜歡的樣子",
+            "phonetic": "音媽得囉 那兒 古謬內金 馬",
+            "romanization": "immatdaero nal kkumyeonaejin ma"
+          },
+          {
+            "time": 56.9,
+            "type": "singer",
+            "ko": "Wasting time on me",
+            "translation": "你只是在我身上浪費時間",
+            "phonetic": "Wasting time on me",
+            "romanization": "Wasting time on me"
+          },
+          {
+            "time": 58.76,
+            "type": "singer",
+            "ko": "You don't know who I am",
+            "translation": "你根本不了解我",
+            "phonetic": "You don't know who I am",
+            "romanization": "You don't know who I am"
+          },
+          {
+            "time": 62.37,
+            "type": "singer",
+            "ko": "기대 가득했던 Face",
+            "translation": "你那張滿懷期待的臉",
+            "phonetic": "基得 嘎得開吞 Face",
+            "romanization": "gidae gadeukaetdeon Face"
+          },
+          {
+            "time": 64.9,
+            "type": "singer",
+            "ko": "금세 얼룩져 With pain",
+            "translation": "轉眼就染上了痛苦",
+            "phonetic": "金塞 歐兒鹿久 With pain",
+            "romanization": "geumse eollukjyeo With pain"
+          },
+          {
+            "time": 67.22,
+            "type": "singer",
+            "ko": "미안하지만 I can't change myself",
+            "translation": "對不起，我沒辦法改變自己",
+            "phonetic": "米安哈基蠻 I can't change myself",
+            "romanization": "mianhajiman I can't change myself"
+          },
+          {
+            "time": 71.45,
+            "type": "singer",
+            "ko": "날 반하게 했던 Smile",
+            "translation": "曾讓我心動的笑容",
+            "phonetic": "那兒 班哈給 黑吞 Smile",
+            "romanization": "nal banhage haetdeon Smile"
+          },
+          {
+            "time": 73.59,
+            "type": "singer",
+            "ko": "원망이 없던 Eyes",
+            "translation": "還有那雙沒有怨懟的眼睛",
+            "phonetic": "溫忙伊 歐普吞 Eyes",
+            "romanization": "wonmangi eopdeon Eyes"
+          },
+          {
+            "time": 76.03,
+            "type": "singer",
+            "ko": "그 모습으로만 널 담을게",
+            "translation": "我只想記住你那時的模樣",
+            "phonetic": "可 摸瑟布囉蠻 諾兒 塔悶給",
+            "romanization": "geu moseubeuroman neol dameulge"
+          },
+          {
+            "time": 79.89,
+            "type": "singer",
+            "ko": "말뿐인 Promise",
+            "translation": "只是嘴上說說的承諾",
+            "phonetic": "馬兒布寧 Promise",
+            "romanization": "malppunin Promise"
+          },
+          {
+            "time": 82.25,
+            "type": "singer",
+            "ko": "넌 그거라도 Wanted",
+            "translation": "就連那樣的承諾，你也想要",
+            "phonetic": "諾恩 可勾拉都 Wanted",
+            "romanization": "neon geugeorado Wanted"
+          },
+          {
+            "time": 84.74,
+            "type": "singer",
+            "ko": "그럴수록 상처만 돼",
+            "translation": "越是這樣，就越受傷",
+            "phonetic": "可囉兒蘇囉 桑秋蠻 堆",
+            "romanization": "geureolsurok sangcheoman dwae"
+          },
+          {
+            "time": 88.7,
+            "type": "singer",
+            "ko": "반복된 Fighting",
+            "translation": "一次又一次的爭吵",
+            "phonetic": "班波堆恩 Fighting",
+            "romanization": "banbokdoen Fighting"
+          },
+          {
+            "time": 90.87,
+            "type": "singer",
+            "ko": "잘 알잖아 I'm selfish",
+            "translation": "你明明知道，我很自私",
+            "phonetic": "恰兒 阿兒加那 I'm selfish",
+            "romanization": "jal aljana I'm selfish"
+          },
+          {
+            "time": 93.51,
+            "type": "singer",
+            "ko": "You will never have it your way",
+            "translation": "你永遠無法如願",
+            "phonetic": "You will never have it your way",
+            "romanization": "You will never have it your way"
+          },
+          {
+            "time": 97.71,
+            "type": "singer",
+            "ko": "Don't say what you want",
+            "translation": "別說出你想要什麼",
+            "phonetic": "Don't say what you want",
+            "romanization": "Don't say what you want"
+          },
+          {
+            "time": 99.99,
+            "type": "singer",
+            "ko": "네가 뭐래도 내게 바라도",
+            "translation": "不管你說什麼，對我有什麼期待",
+            "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+            "romanization": "nega mworaedo naege barado"
+          },
+          {
+            "time": 103.18,
+            "type": "singer",
+            "ko": "I will do it my way",
+            "translation": "我都會照自己的方式來",
+            "phonetic": "I will do it my way",
+            "romanization": "I will do it my way"
+          },
+          {
+            "time": 106.56,
+            "type": "singer",
+            "ko": "입맛대로 날 꾸며내진 마",
+            "translation": "別把我塑造成你喜歡的樣子",
+            "phonetic": "音媽得囉 那兒 古謬內金 馬",
+            "romanization": "immatdaero nal kkumyeonaejin ma"
+          },
+          {
+            "time": 109.97,
+            "type": "singer",
+            "ko": "Wasting time on me",
+            "translation": "你只是在我身上浪費時間",
+            "phonetic": "Wasting time on me",
+            "romanization": "Wasting time on me"
+          },
+          {
+            "time": 111.75,
+            "type": "singer",
+            "ko": "You don't know who I am",
+            "translation": "你根本不了解我",
+            "phonetic": "You don't know who I am",
+            "romanization": "You don't know who I am"
+          },
+          {
+            "time": 115.56,
+            "type": "singer",
+            "ko": "That's how I love you, my babe",
+            "translation": "我就是這樣愛你的，寶貝",
+            "phonetic": "That's how I love you, my babe",
+            "romanization": "That's how I love you, my babe"
+          },
+          {
+            "time": 118.37,
+            "type": "singer",
+            "ko": "You know I cannot change",
+            "translation": "你知道我改不了",
+            "phonetic": "You know I cannot change",
+            "romanization": "You know I cannot change"
+          },
+          {
+            "time": 120.85,
+            "type": "singer",
+            "ko": "I will do it my way",
+            "translation": "我都會照自己的方式來",
+            "phonetic": "I will do it my way",
+            "romanization": "I will do it my way"
+          },
+          {
+            "time": 124.02,
+            "type": "singer",
+            "ko": "That's how I love you, my babe",
+            "translation": "我就是這樣愛你的，寶貝",
+            "phonetic": "That's how I love you, my babe",
+            "romanization": "That's how I love you, my babe"
+          },
+          {
+            "time": 127.29,
+            "type": "singer",
+            "ko": "You know I cannot change",
+            "translation": "你知道我改不了",
+            "phonetic": "You know I cannot change",
+            "romanization": "You know I cannot change"
+          },
+          {
+            "time": 129.45,
+            "type": "singer",
+            "ko": "I will do it my way",
+            "translation": "我都會照自己的方式來",
+            "phonetic": "I will do it my way",
+            "romanization": "I will do it my way"
+          },
+          {
+            "time": 133.27,
+            "type": "singer",
+            "ko": "Don't say what you want",
+            "translation": "別說出你想要什麼",
+            "phonetic": "Don't say what you want",
+            "romanization": "Don't say what you want"
+          },
+          {
+            "time": 135.55,
+            "type": "singer",
+            "ko": "네가 뭐래도 내게 바라도",
+            "translation": "不管你說什麼，對我有什麼期待",
+            "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+            "romanization": "nega mworaedo naege barado"
+          },
+          {
+            "time": 138.74,
+            "type": "singer",
+            "ko": "I will do it my way",
+            "translation": "我都會照自己的方式來",
+            "phonetic": "I will do it my way",
+            "romanization": "I will do it my way"
+          },
+          {
+            "time": 142.12,
+            "type": "singer",
+            "ko": "날 원할수록 아플 거란 걸 알면서도 왜",
+            "translation": "你明知越想要我就越痛，為什麼還要這樣？",
+            "phonetic": "那兒 溫哈兒蘇囉 阿噗兒 勾蘭 勾兒 阿兒麵搜都 威",
+            "romanization": "nal wonhalsurok apeul georan geol almyeonseodo wae"
+          },
+          {
+            "time": 147.21,
+            "type": "singer",
+            "ko": "Why you want me so bad",
+            "translation": "為什麼你這麼想要我？",
+            "phonetic": "Why you want me so bad",
+            "romanization": "Why you want me so bad"
+          },
+          {
+            "time": 151.04,
+            "type": "singer",
+            "ko": "Don't say what you want",
+            "translation": "別說出你想要什麼",
+            "phonetic": "Don't say what you want",
+            "romanization": "Don't say what you want"
+          },
+          {
+            "time": 153.32,
+            "type": "singer",
+            "ko": "네가 뭐래도 내게 바라도",
+            "translation": "不管你說什麼，對我有什麼期待",
+            "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+            "romanization": "nega mworaedo naege barado"
+          },
+          {
+            "time": 156.51,
+            "type": "singer",
+            "ko": "I will do it my way",
+            "translation": "我都會照自己的方式來",
+            "phonetic": "I will do it my way",
+            "romanization": "I will do it my way"
+          },
+          {
+            "time": 159.89,
+            "type": "singer",
+            "ko": "입맛대로 날 꾸며내진 마",
+            "translation": "別把我塑造成你喜歡的樣子",
+            "phonetic": "音媽得囉 那兒 古謬內金 馬",
+            "romanization": "immatdaero nal kkumyeonaejin ma"
+          },
+          {
+            "time": 163.46,
+            "type": "singer",
+            "ko": "Wasting time on me",
+            "translation": "你只是在我身上浪費時間",
+            "phonetic": "Wasting time on me",
+            "romanization": "Wasting time on me"
+          },
+          {
+            "time": 165.34,
+            "type": "singer",
+            "ko": "You don't know who I am",
+            "translation": "你根本不了解我",
+            "phonetic": "You don't know who I am",
+            "romanization": "You don't know who I am"
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 9.62,
+        "type": "singer",
+        "ko": "Oh, I'm just watching your eyes",
+        "translation": "噢，我只是看著你的眼睛",
+        "phonetic": "Oh, I'm just watching your eyes",
+        "romanization": "Oh, I'm just watching your eyes"
+      },
+      {
+        "time": 11.74,
+        "type": "singer",
+        "ko": "손끝이 맞닿으면",
+        "translation": "當指尖相觸",
+        "phonetic": "松格七 馬塔烏麵",
+        "romanization": "sonkkeuchi matdaeumyeon"
+      },
+      {
+        "time": 13.71,
+        "type": "singer",
+        "ko": "다 보여, 넌 그다음을 상상해",
+        "translation": "我全看得出來，你在想像接下來的事",
+        "phonetic": "塔 波游 諾恩 可達恩悶 桑桑嘿",
+        "romanization": "da boyeo, neon geudaeumeul sangsanghae"
+      },
+      {
+        "time": 17.65,
+        "type": "singer",
+        "ko": "You'll never change who I am",
+        "translation": "你永遠改變不了我",
+        "phonetic": "You'll never change who I am",
+        "romanization": "You'll never change who I am"
+      },
+      {
+        "time": 20.5,
+        "type": "singer",
+        "ko": "오늘도 모른 척해",
+        "translation": "今天我也裝作不知道",
+        "phonetic": "喔訥兒都 摸倫 秋開",
+        "romanization": "oneuldo moreun cheokhae"
+      },
+      {
+        "time": 22.29,
+        "type": "singer",
+        "ko": "맞춰줄 생각 따윈 없는 Game",
+        "translation": "這場遊戲，我壓根沒打算配合你",
+        "phonetic": "馬秋朱兒 森嘎 打溫 歐姆嫩 Game",
+        "romanization": "matchwojul saenggak ttawin eomneun Game"
+      },
+      {
+        "time": 26.31,
+        "type": "singer",
+        "ko": "Do it my own way",
+        "translation": "我照自己的方式來",
+        "phonetic": "Do it my own way",
+        "romanization": "Do it my own way"
+      },
+      {
+        "time": 28.88,
+        "type": "singer",
+        "ko": "내 리드대로 Movin'",
+        "translation": "由我帶著節奏走",
+        "phonetic": "內 里德得囉 Movin'",
+        "romanization": "nae rideudaero Movin'"
+      },
+      {
+        "time": 31.1,
+        "type": "singer",
+        "ko": "I just love to mess with your head",
+        "translation": "我就是喜歡讓你猜不透",
+        "phonetic": "I just love to mess with your head",
+        "romanization": "I just love to mess with your head"
+      },
+      {
+        "time": 34.77,
+        "type": "singer",
+        "ko": "널 좋아하는 이유",
+        "translation": "我喜歡你的理由",
+        "phonetic": "諾兒 秋阿哈嫩 伊由",
+        "romanization": "neol joahaneun iyu"
+      },
+      {
+        "time": 37.3,
+        "type": "singer",
+        "ko": "나를 부르는 입술",
+        "translation": "是你呼喚我時的雙唇",
+        "phonetic": "那勒兒 布勒嫩 伊普蘇兒",
+        "romanization": "nareul bureuneun ipsul"
+      },
+      {
+        "time": 39.82,
+        "type": "singer",
+        "ko": "딱 그 정도, 그거면 돼",
+        "translation": "就這樣，這就夠了",
+        "phonetic": "搭 可 炯多 可勾麵 堆",
+        "romanization": "ttak geu jeongdo, geugeomyeon dwae"
+      },
+      {
+        "time": 44.38,
+        "type": "singer",
+        "ko": "Don't say what you want",
+        "translation": "別說出你想要什麼",
+        "phonetic": "Don't say what you want",
+        "romanization": "Don't say what you want"
+      },
+      {
+        "time": 46.66,
+        "type": "singer",
+        "ko": "네가 뭐래도 내게 바라도",
+        "translation": "不管你說什麼，對我有什麼期待",
+        "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+        "romanization": "nega mworaedo naege barado"
+      },
+      {
+        "time": 49.85,
+        "type": "singer",
+        "ko": "I will do it my way",
+        "translation": "我都會照自己的方式來",
+        "phonetic": "I will do it my way",
+        "romanization": "I will do it my way"
+      },
+      {
+        "time": 53.23,
+        "type": "singer",
+        "ko": "입맛대로 날 꾸며내진 마",
+        "translation": "別把我塑造成你喜歡的樣子",
+        "phonetic": "音媽得囉 那兒 古謬內金 馬",
+        "romanization": "immatdaero nal kkumyeonaejin ma"
+      },
+      {
+        "time": 56.9,
+        "type": "singer",
+        "ko": "Wasting time on me",
+        "translation": "你只是在我身上浪費時間",
+        "phonetic": "Wasting time on me",
+        "romanization": "Wasting time on me"
+      },
+      {
+        "time": 58.76,
+        "type": "singer",
+        "ko": "You don't know who I am",
+        "translation": "你根本不了解我",
+        "phonetic": "You don't know who I am",
+        "romanization": "You don't know who I am"
+      },
+      {
+        "time": 62.37,
+        "type": "singer",
+        "ko": "기대 가득했던 Face",
+        "translation": "你那張滿懷期待的臉",
+        "phonetic": "基得 嘎得開吞 Face",
+        "romanization": "gidae gadeukaetdeon Face"
+      },
+      {
+        "time": 64.9,
+        "type": "singer",
+        "ko": "금세 얼룩져 With pain",
+        "translation": "轉眼就染上了痛苦",
+        "phonetic": "金塞 歐兒鹿久 With pain",
+        "romanization": "geumse eollukjyeo With pain"
+      },
+      {
+        "time": 67.22,
+        "type": "singer",
+        "ko": "미안하지만 I can't change myself",
+        "translation": "對不起，我沒辦法改變自己",
+        "phonetic": "米安哈基蠻 I can't change myself",
+        "romanization": "mianhajiman I can't change myself"
+      },
+      {
+        "time": 71.45,
+        "type": "singer",
+        "ko": "날 반하게 했던 Smile",
+        "translation": "曾讓我心動的笑容",
+        "phonetic": "那兒 班哈給 黑吞 Smile",
+        "romanization": "nal banhage haetdeon Smile"
+      },
+      {
+        "time": 73.59,
+        "type": "singer",
+        "ko": "원망이 없던 Eyes",
+        "translation": "還有那雙沒有怨懟的眼睛",
+        "phonetic": "溫忙伊 歐普吞 Eyes",
+        "romanization": "wonmangi eopdeon Eyes"
+      },
+      {
+        "time": 76.03,
+        "type": "singer",
+        "ko": "그 모습으로만 널 담을게",
+        "translation": "我只想記住你那時的模樣",
+        "phonetic": "可 摸瑟布囉蠻 諾兒 塔悶給",
+        "romanization": "geu moseubeuroman neol dameulge"
+      },
+      {
+        "time": 79.89,
+        "type": "singer",
+        "ko": "말뿐인 Promise",
+        "translation": "只是嘴上說說的承諾",
+        "phonetic": "馬兒布寧 Promise",
+        "romanization": "malppunin Promise"
+      },
+      {
+        "time": 82.25,
+        "type": "singer",
+        "ko": "넌 그거라도 Wanted",
+        "translation": "就連那樣的承諾，你也想要",
+        "phonetic": "諾恩 可勾拉都 Wanted",
+        "romanization": "neon geugeorado Wanted"
+      },
+      {
+        "time": 84.74,
+        "type": "singer",
+        "ko": "그럴수록 상처만 돼",
+        "translation": "越是這樣，就越受傷",
+        "phonetic": "可囉兒蘇囉 桑秋蠻 堆",
+        "romanization": "geureolsurok sangcheoman dwae"
+      },
+      {
+        "time": 88.7,
+        "type": "singer",
+        "ko": "반복된 Fighting",
+        "translation": "一次又一次的爭吵",
+        "phonetic": "班波堆恩 Fighting",
+        "romanization": "banbokdoen Fighting"
+      },
+      {
+        "time": 90.87,
+        "type": "singer",
+        "ko": "잘 알잖아 I'm selfish",
+        "translation": "你明明知道，我很自私",
+        "phonetic": "恰兒 阿兒加那 I'm selfish",
+        "romanization": "jal aljana I'm selfish"
+      },
+      {
+        "time": 93.51,
+        "type": "singer",
+        "ko": "You will never have it your way",
+        "translation": "你永遠無法如願",
+        "phonetic": "You will never have it your way",
+        "romanization": "You will never have it your way"
+      },
+      {
+        "time": 97.71,
+        "type": "singer",
+        "ko": "Don't say what you want",
+        "translation": "別說出你想要什麼",
+        "phonetic": "Don't say what you want",
+        "romanization": "Don't say what you want"
+      },
+      {
+        "time": 99.99,
+        "type": "singer",
+        "ko": "네가 뭐래도 내게 바라도",
+        "translation": "不管你說什麼，對我有什麼期待",
+        "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+        "romanization": "nega mworaedo naege barado"
+      },
+      {
+        "time": 103.18,
+        "type": "singer",
+        "ko": "I will do it my way",
+        "translation": "我都會照自己的方式來",
+        "phonetic": "I will do it my way",
+        "romanization": "I will do it my way"
+      },
+      {
+        "time": 106.56,
+        "type": "singer",
+        "ko": "입맛대로 날 꾸며내진 마",
+        "translation": "別把我塑造成你喜歡的樣子",
+        "phonetic": "音媽得囉 那兒 古謬內金 馬",
+        "romanization": "immatdaero nal kkumyeonaejin ma"
+      },
+      {
+        "time": 109.97,
+        "type": "singer",
+        "ko": "Wasting time on me",
+        "translation": "你只是在我身上浪費時間",
+        "phonetic": "Wasting time on me",
+        "romanization": "Wasting time on me"
+      },
+      {
+        "time": 111.75,
+        "type": "singer",
+        "ko": "You don't know who I am",
+        "translation": "你根本不了解我",
+        "phonetic": "You don't know who I am",
+        "romanization": "You don't know who I am"
+      },
+      {
+        "time": 115.56,
+        "type": "singer",
+        "ko": "That's how I love you, my babe",
+        "translation": "我就是這樣愛你的，寶貝",
+        "phonetic": "That's how I love you, my babe",
+        "romanization": "That's how I love you, my babe"
+      },
+      {
+        "time": 118.37,
+        "type": "singer",
+        "ko": "You know I cannot change",
+        "translation": "你知道我改不了",
+        "phonetic": "You know I cannot change",
+        "romanization": "You know I cannot change"
+      },
+      {
+        "time": 120.85,
+        "type": "singer",
+        "ko": "I will do it my way",
+        "translation": "我都會照自己的方式來",
+        "phonetic": "I will do it my way",
+        "romanization": "I will do it my way"
+      },
+      {
+        "time": 124.02,
+        "type": "singer",
+        "ko": "That's how I love you, my babe",
+        "translation": "我就是這樣愛你的，寶貝",
+        "phonetic": "That's how I love you, my babe",
+        "romanization": "That's how I love you, my babe"
+      },
+      {
+        "time": 127.29,
+        "type": "singer",
+        "ko": "You know I cannot change",
+        "translation": "你知道我改不了",
+        "phonetic": "You know I cannot change",
+        "romanization": "You know I cannot change"
+      },
+      {
+        "time": 129.45,
+        "type": "singer",
+        "ko": "I will do it my way",
+        "translation": "我都會照自己的方式來",
+        "phonetic": "I will do it my way",
+        "romanization": "I will do it my way"
+      },
+      {
+        "time": 133.27,
+        "type": "singer",
+        "ko": "Don't say what you want",
+        "translation": "別說出你想要什麼",
+        "phonetic": "Don't say what you want",
+        "romanization": "Don't say what you want"
+      },
+      {
+        "time": 135.55,
+        "type": "singer",
+        "ko": "네가 뭐래도 내게 바라도",
+        "translation": "不管你說什麼，對我有什麼期待",
+        "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+        "romanization": "nega mworaedo naege barado"
+      },
+      {
+        "time": 138.74,
+        "type": "singer",
+        "ko": "I will do it my way",
+        "translation": "我都會照自己的方式來",
+        "phonetic": "I will do it my way",
+        "romanization": "I will do it my way"
+      },
+      {
+        "time": 142.12,
+        "type": "singer",
+        "ko": "날 원할수록 아플 거란 걸 알면서도 왜",
+        "translation": "你明知越想要我就越痛，為什麼還要這樣？",
+        "phonetic": "那兒 溫哈兒蘇囉 阿噗兒 勾蘭 勾兒 阿兒麵搜都 威",
+        "romanization": "nal wonhalsurok apeul georan geol almyeonseodo wae"
+      },
+      {
+        "time": 147.21,
+        "type": "singer",
+        "ko": "Why you want me so bad",
+        "translation": "為什麼你這麼想要我？",
+        "phonetic": "Why you want me so bad",
+        "romanization": "Why you want me so bad"
+      },
+      {
+        "time": 151.04,
+        "type": "singer",
+        "ko": "Don't say what you want",
+        "translation": "別說出你想要什麼",
+        "phonetic": "Don't say what you want",
+        "romanization": "Don't say what you want"
+      },
+      {
+        "time": 153.32,
+        "type": "singer",
+        "ko": "네가 뭐래도 내게 바라도",
+        "translation": "不管你說什麼，對我有什麼期待",
+        "phonetic": "尼嘎 摸雷都 內給 巴拉都",
+        "romanization": "nega mworaedo naege barado"
+      },
+      {
+        "time": 156.51,
+        "type": "singer",
+        "ko": "I will do it my way",
+        "translation": "我都會照自己的方式來",
+        "phonetic": "I will do it my way",
+        "romanization": "I will do it my way"
+      },
+      {
+        "time": 159.89,
+        "type": "singer",
+        "ko": "입맛대로 날 꾸며내진 마",
+        "translation": "別把我塑造成你喜歡的樣子",
+        "phonetic": "音媽得囉 那兒 古謬內金 馬",
+        "romanization": "immatdaero nal kkumyeonaejin ma"
+      },
+      {
+        "time": 163.46,
+        "type": "singer",
+        "ko": "Wasting time on me",
+        "translation": "你只是在我身上浪費時間",
+        "phonetic": "Wasting time on me",
+        "romanization": "Wasting time on me"
+      },
+      {
+        "time": 165.34,
+        "type": "singer",
+        "ko": "You don't know who I am",
+        "translation": "你根本不了解我",
+        "phonetic": "You don't know who I am",
+        "romanization": "You don't know who I am"
+      }
+    ]
   },
   {
     "id": "concert-10-dear",
