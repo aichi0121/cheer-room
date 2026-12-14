@@ -7315,26 +7315,537 @@ window.CHEER_SEED=[
   {
     "id": "concert-08-lost",
     "artist": "都敬秀 D.O.",
-    "title": "Lost",
-    "album": "演唱會歌單",
+    "title": "Lost (Acoustic Version)",
+    "album": "기대 Expectation - The 2nd Mini Album",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "MBG9HRDhMDw",
+        "sourceUrl": "https://www.youtube.com/watch?v=MBG9HRDhMDw",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 1.52,
+            "type": "singer",
+            "ko": "전부 기억이 나 우리의 얘기",
+            "translation": "我全都記得，我們的故事",
+            "phonetic": "瓊布 基喔基 那 烏里耶 耶基",
+            "romanization": "jeonbu gieogi na uriui yaegi"
+          },
+          {
+            "time": 9.04,
+            "type": "singer",
+            "ko": "서툰 고백에 마지막 기념일까지",
+            "translation": "從笨拙的告白，到最後一個紀念日",
+            "phonetic": "蒐吞 告貝給 馬基馬克 基扭米兒嘎基",
+            "romanization": "seotun gobaege majimak ginyeomilkkaji"
+          },
+          {
+            "time": 16.4,
+            "type": "singer",
+            "ko": "이젠 뒤돌아 잊으면 되는데 왠지",
+            "translation": "如今只要轉身忘了就好，可不知為何",
+            "phonetic": "伊間 堆多拉 伊茲麵 堆嫩得 溫基",
+            "romanization": "ijen dwidora ijeumyeon doeneunde waenji"
+          },
+          {
+            "time": 22.48,
+            "type": "singer",
+            "ko": "Hmm, 낯설기만 해 혼자가 돼버린 길이",
+            "translation": "Hmm，獨自走在這條路上，竟如此陌生",
+            "phonetic": "Hmm, 那瑟兒基蠻 嘿 魂加嘎 堆波林 基里",
+            "romanization": "Hmm, natseolgiman hae honjaga dwaebeorin giri"
+          },
+          {
+            "time": 31.07,
+            "type": "singer",
+            "ko": "온통 너로 번진 세상 속에",
+            "translation": "整個世界都染上了你的色彩",
+            "phonetic": "溫通 諾囉 奔金 塞桑 搜給",
+            "romanization": "ontong neoro beonjin sesang soge"
+          },
+          {
+            "time": 34.93,
+            "type": "singer",
+            "ko": "네가 아닌 길을 찾지 못해",
+            "translation": "我找不到一條不通往你的路",
+            "phonetic": "尼嘎 阿寧 基勒兒 恰基 莫泰",
+            "romanization": "nega anin gireul chatji motae"
+          },
+          {
+            "time": 38.63,
+            "type": "singer",
+            "ko": "I'm lost, I'm lost now, I'm lost in you",
+            "translation": "我迷路了，此刻迷失在你心裡",
+            "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+            "romanization": "I'm lost, I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 42.22,
+            "type": "singer",
+            "ko": "끝없이 제자릴 맴돌 뿐",
+            "translation": "只是不停在原地打轉",
+            "phonetic": "格多普西 切加里兒 咩姆多兒 奔",
+            "romanization": "kkeuteopsi jejaril maemdol ppun"
+          },
+          {
+            "time": 46.11,
+            "type": "singer",
+            "ko": "네게로도 이별로도 나아갈 수 없어",
+            "translation": "走不向你，也走不向離別",
+            "phonetic": "內給囉多 伊別囉多 那阿嘎兒 蘇 歐搜",
+            "romanization": "negerodo ibyeollodo naagal su eopseo"
+          },
+          {
+            "time": 49.89,
+            "type": "singer",
+            "ko": "I'm lost, I'm lost now, I'm lost in you",
+            "translation": "我迷路了，此刻迷失在你心裡",
+            "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+            "romanization": "I'm lost, I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 57.51,
+            "type": "singer",
+            "ko": "I'm lost now, I'm lost in you",
+            "translation": "此刻我迷失了方向，迷失在你心裡",
+            "phonetic": "I'm lost now, I'm lost in you",
+            "romanization": "I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 65.14,
+            "type": "singer",
+            "ko": "I'm lost now, I'm lost in you",
+            "translation": "此刻我迷失了方向，迷失在你心裡",
+            "phonetic": "I'm lost now, I'm lost in you",
+            "romanization": "I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 69.87,
+            "type": "singer",
+            "ko": "우리 앞에만 유난히 많던 기적이",
+            "translation": "那些唯獨在我們眼前頻頻出現的奇蹟",
+            "phonetic": "烏里 阿佩蠻 油南希 曼吞 基九基",
+            "romanization": "uri apeman yunanhi manteon gijeogi"
+          },
+          {
+            "time": 77.35,
+            "type": "singer",
+            "ko": "거짓이라 해도 나는 상관없었어",
+            "translation": "就算是假的，我也不在乎",
+            "phonetic": "勾基西拉 嘿多 那嫩 桑瓜諾普搜搜",
+            "romanization": "geojisira haedo naneun sanggwaneopseosseo"
+          },
+          {
+            "time": 84.52,
+            "type": "singer",
+            "ko": "사랑이라고 확신했는데 운명이길 믿고 바랬는데",
+            "translation": "我曾篤定那是愛，深信也盼望那是命中注定",
+            "phonetic": "撒朗伊拉勾 華信黑嫩得 溫明伊基兒 米勾 巴連嫩得",
+            "romanization": "sarangirago hwaksinhaenneunde unmyeongigil mitgo baraenneunde"
+          },
+          {
+            "time": 91.92,
+            "type": "singer",
+            "ko": "결국 우리도 다르지 않았던 이별",
+            "translation": "到頭來，我們也和別人一樣走到了離別",
+            "phonetic": "結古 烏里多 塔勒基 阿那吞 伊別",
+            "romanization": "gyeolguk urido dareuji anatdeon ibyeol"
+          },
+          {
+            "time": 99.48,
+            "type": "singer",
+            "ko": "흔해 빠진 현실이 참 독해",
+            "translation": "這再平常不過的現實，真殘酷",
+            "phonetic": "痕嘿 巴金 玄西里 參 偷開",
+            "romanization": "heunhae ppajin hyeonsiri cham dokae"
+          },
+          {
+            "time": 103.24,
+            "type": "singer",
+            "ko": "I'm lost, I'm lost now, I'm lost in you",
+            "translation": "我迷路了，此刻迷失在你心裡",
+            "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+            "romanization": "I'm lost, I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 106.9,
+            "type": "singer",
+            "ko": "끝없이 제자릴 맴돌 뿐",
+            "translation": "只是不停在原地打轉",
+            "phonetic": "格多普西 切加里兒 咩姆多兒 奔",
+            "romanization": "kkeuteopsi jejaril maemdol ppun"
+          },
+          {
+            "time": 110.73,
+            "type": "singer",
+            "ko": "네게로도 이별로도 나아갈 수 없어",
+            "translation": "走不向你，也走不向離別",
+            "phonetic": "內給囉多 伊別囉多 那阿嘎兒 蘇 歐搜",
+            "romanization": "negerodo ibyeollodo naagal su eopseo"
+          },
+          {
+            "time": 114.56,
+            "type": "singer",
+            "ko": "I'm lost, I'm lost now, I'm lost in you",
+            "translation": "我迷路了，此刻迷失在你心裡",
+            "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+            "romanization": "I'm lost, I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 122.26,
+            "type": "singer",
+            "ko": "I'm lost now, I'm lost in you",
+            "translation": "此刻我迷失了方向，迷失在你心裡",
+            "phonetic": "I'm lost now, I'm lost in you",
+            "romanization": "I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 129.69,
+            "type": "singer",
+            "ko": "I'm lost now, I'm lost in you",
+            "translation": "此刻我迷失了方向，迷失在你心裡",
+            "phonetic": "I'm lost now, I'm lost in you",
+            "romanization": "I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 133.12,
+            "type": "singer",
+            "ko": "지난 기억 위를 헤매 난 길을 알려줘",
+            "translation": "我在回憶裡徘徊，請告訴我該往哪走",
+            "phonetic": "基南 基奧克 威勒兒 黑咩 南 基勒兒 阿兒柳啾",
+            "romanization": "jinan gieok wireul hemae nan gireul allyeojwo"
+          },
+          {
+            "time": 143.78,
+            "type": "singer",
+            "ko": "What can I do? Oh, what can I do, do?",
+            "translation": "我能怎麼辦？噢，我還能怎麼辦？",
+            "phonetic": "What can I do? Oh, what can I do, do?",
+            "romanization": "What can I do? Oh, what can I do, do?"
+          },
+          {
+            "time": 147.48,
+            "type": "singer",
+            "ko": "아름다운 결말은 없어 이별에",
+            "translation": "離別沒有美好的結局",
+            "phonetic": "阿勒姆達溫 結馬倫 歐普搜 伊別雷",
+            "romanization": "areumdaun gyeolmareun eopseo ibyeore"
+          },
+          {
+            "time": 154.86,
+            "type": "singer",
+            "ko": "I'm lost, I'm lost now, I'm lost in you",
+            "translation": "我迷路了，此刻迷失在你心裡",
+            "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+            "romanization": "I'm lost, I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 158.43,
+            "type": "singer",
+            "ko": "끝없이 제자릴 맴돌 뿐",
+            "translation": "只是不停在原地打轉",
+            "phonetic": "格多普西 切加里兒 咩姆多兒 奔",
+            "romanization": "kkeuteopsi jejaril maemdol ppun"
+          },
+          {
+            "time": 162.34,
+            "type": "singer",
+            "ko": "네게로도 이별로도 나아갈 수 없어",
+            "translation": "走不向你，也走不向離別",
+            "phonetic": "內給囉多 伊別囉多 那阿嘎兒 蘇 歐搜",
+            "romanization": "negerodo ibyeollodo naagal su eopseo"
+          },
+          {
+            "time": 166.14,
+            "type": "singer",
+            "ko": "I'm lost, I'm lost now, I'm lost in you",
+            "translation": "我迷路了，此刻迷失在你心裡",
+            "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+            "romanization": "I'm lost, I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 173.87,
+            "type": "singer",
+            "ko": "I'm lost now, I'm lost in you",
+            "translation": "此刻我迷失了方向，迷失在你心裡",
+            "phonetic": "I'm lost now, I'm lost in you",
+            "romanization": "I'm lost now, I'm lost in you"
+          },
+          {
+            "time": 180.95,
+            "type": "singer",
+            "ko": "I'm lost now, I'm lost in you",
+            "translation": "此刻我迷失了方向，迷失在你心裡",
+            "phonetic": "I'm lost now, I'm lost in you",
+            "romanization": "I'm lost now, I'm lost in you"
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 1.52,
+        "type": "singer",
+        "ko": "전부 기억이 나 우리의 얘기",
+        "translation": "我全都記得，我們的故事",
+        "phonetic": "瓊布 基喔基 那 烏里耶 耶基",
+        "romanization": "jeonbu gieogi na uriui yaegi"
+      },
+      {
+        "time": 9.04,
+        "type": "singer",
+        "ko": "서툰 고백에 마지막 기념일까지",
+        "translation": "從笨拙的告白，到最後一個紀念日",
+        "phonetic": "蒐吞 告貝給 馬基馬克 基扭米兒嘎基",
+        "romanization": "seotun gobaege majimak ginyeomilkkaji"
+      },
+      {
+        "time": 16.4,
+        "type": "singer",
+        "ko": "이젠 뒤돌아 잊으면 되는데 왠지",
+        "translation": "如今只要轉身忘了就好，可不知為何",
+        "phonetic": "伊間 堆多拉 伊茲麵 堆嫩得 溫基",
+        "romanization": "ijen dwidora ijeumyeon doeneunde waenji"
+      },
+      {
+        "time": 22.48,
+        "type": "singer",
+        "ko": "Hmm, 낯설기만 해 혼자가 돼버린 길이",
+        "translation": "Hmm，獨自走在這條路上，竟如此陌生",
+        "phonetic": "Hmm, 那瑟兒基蠻 嘿 魂加嘎 堆波林 基里",
+        "romanization": "Hmm, natseolgiman hae honjaga dwaebeorin giri"
+      },
+      {
+        "time": 31.07,
+        "type": "singer",
+        "ko": "온통 너로 번진 세상 속에",
+        "translation": "整個世界都染上了你的色彩",
+        "phonetic": "溫通 諾囉 奔金 塞桑 搜給",
+        "romanization": "ontong neoro beonjin sesang soge"
+      },
+      {
+        "time": 34.93,
+        "type": "singer",
+        "ko": "네가 아닌 길을 찾지 못해",
+        "translation": "我找不到一條不通往你的路",
+        "phonetic": "尼嘎 阿寧 基勒兒 恰基 莫泰",
+        "romanization": "nega anin gireul chatji motae"
+      },
+      {
+        "time": 38.63,
+        "type": "singer",
+        "ko": "I'm lost, I'm lost now, I'm lost in you",
+        "translation": "我迷路了，此刻迷失在你心裡",
+        "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+        "romanization": "I'm lost, I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 42.22,
+        "type": "singer",
+        "ko": "끝없이 제자릴 맴돌 뿐",
+        "translation": "只是不停在原地打轉",
+        "phonetic": "格多普西 切加里兒 咩姆多兒 奔",
+        "romanization": "kkeuteopsi jejaril maemdol ppun"
+      },
+      {
+        "time": 46.11,
+        "type": "singer",
+        "ko": "네게로도 이별로도 나아갈 수 없어",
+        "translation": "走不向你，也走不向離別",
+        "phonetic": "內給囉多 伊別囉多 那阿嘎兒 蘇 歐搜",
+        "romanization": "negerodo ibyeollodo naagal su eopseo"
+      },
+      {
+        "time": 49.89,
+        "type": "singer",
+        "ko": "I'm lost, I'm lost now, I'm lost in you",
+        "translation": "我迷路了，此刻迷失在你心裡",
+        "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+        "romanization": "I'm lost, I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 57.51,
+        "type": "singer",
+        "ko": "I'm lost now, I'm lost in you",
+        "translation": "此刻我迷失了方向，迷失在你心裡",
+        "phonetic": "I'm lost now, I'm lost in you",
+        "romanization": "I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 65.14,
+        "type": "singer",
+        "ko": "I'm lost now, I'm lost in you",
+        "translation": "此刻我迷失了方向，迷失在你心裡",
+        "phonetic": "I'm lost now, I'm lost in you",
+        "romanization": "I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 69.87,
+        "type": "singer",
+        "ko": "우리 앞에만 유난히 많던 기적이",
+        "translation": "那些唯獨在我們眼前頻頻出現的奇蹟",
+        "phonetic": "烏里 阿佩蠻 油南希 曼吞 基九基",
+        "romanization": "uri apeman yunanhi manteon gijeogi"
+      },
+      {
+        "time": 77.35,
+        "type": "singer",
+        "ko": "거짓이라 해도 나는 상관없었어",
+        "translation": "就算是假的，我也不在乎",
+        "phonetic": "勾基西拉 嘿多 那嫩 桑瓜諾普搜搜",
+        "romanization": "geojisira haedo naneun sanggwaneopseosseo"
+      },
+      {
+        "time": 84.52,
+        "type": "singer",
+        "ko": "사랑이라고 확신했는데 운명이길 믿고 바랬는데",
+        "translation": "我曾篤定那是愛，深信也盼望那是命中注定",
+        "phonetic": "撒朗伊拉勾 華信黑嫩得 溫明伊基兒 米勾 巴連嫩得",
+        "romanization": "sarangirago hwaksinhaenneunde unmyeongigil mitgo baraenneunde"
+      },
+      {
+        "time": 91.92,
+        "type": "singer",
+        "ko": "결국 우리도 다르지 않았던 이별",
+        "translation": "到頭來，我們也和別人一樣走到了離別",
+        "phonetic": "結古 烏里多 塔勒基 阿那吞 伊別",
+        "romanization": "gyeolguk urido dareuji anatdeon ibyeol"
+      },
+      {
+        "time": 99.48,
+        "type": "singer",
+        "ko": "흔해 빠진 현실이 참 독해",
+        "translation": "這再平常不過的現實，真殘酷",
+        "phonetic": "痕嘿 巴金 玄西里 參 偷開",
+        "romanization": "heunhae ppajin hyeonsiri cham dokae"
+      },
+      {
+        "time": 103.24,
+        "type": "singer",
+        "ko": "I'm lost, I'm lost now, I'm lost in you",
+        "translation": "我迷路了，此刻迷失在你心裡",
+        "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+        "romanization": "I'm lost, I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 106.9,
+        "type": "singer",
+        "ko": "끝없이 제자릴 맴돌 뿐",
+        "translation": "只是不停在原地打轉",
+        "phonetic": "格多普西 切加里兒 咩姆多兒 奔",
+        "romanization": "kkeuteopsi jejaril maemdol ppun"
+      },
+      {
+        "time": 110.73,
+        "type": "singer",
+        "ko": "네게로도 이별로도 나아갈 수 없어",
+        "translation": "走不向你，也走不向離別",
+        "phonetic": "內給囉多 伊別囉多 那阿嘎兒 蘇 歐搜",
+        "romanization": "negerodo ibyeollodo naagal su eopseo"
+      },
+      {
+        "time": 114.56,
+        "type": "singer",
+        "ko": "I'm lost, I'm lost now, I'm lost in you",
+        "translation": "我迷路了，此刻迷失在你心裡",
+        "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+        "romanization": "I'm lost, I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 122.26,
+        "type": "singer",
+        "ko": "I'm lost now, I'm lost in you",
+        "translation": "此刻我迷失了方向，迷失在你心裡",
+        "phonetic": "I'm lost now, I'm lost in you",
+        "romanization": "I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 129.69,
+        "type": "singer",
+        "ko": "I'm lost now, I'm lost in you",
+        "translation": "此刻我迷失了方向，迷失在你心裡",
+        "phonetic": "I'm lost now, I'm lost in you",
+        "romanization": "I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 133.12,
+        "type": "singer",
+        "ko": "지난 기억 위를 헤매 난 길을 알려줘",
+        "translation": "我在回憶裡徘徊，請告訴我該往哪走",
+        "phonetic": "基南 基奧克 威勒兒 黑咩 南 基勒兒 阿兒柳啾",
+        "romanization": "jinan gieok wireul hemae nan gireul allyeojwo"
+      },
+      {
+        "time": 143.78,
+        "type": "singer",
+        "ko": "What can I do? Oh, what can I do, do?",
+        "translation": "我能怎麼辦？噢，我還能怎麼辦？",
+        "phonetic": "What can I do? Oh, what can I do, do?",
+        "romanization": "What can I do? Oh, what can I do, do?"
+      },
+      {
+        "time": 147.48,
+        "type": "singer",
+        "ko": "아름다운 결말은 없어 이별에",
+        "translation": "離別沒有美好的結局",
+        "phonetic": "阿勒姆達溫 結馬倫 歐普搜 伊別雷",
+        "romanization": "areumdaun gyeolmareun eopseo ibyeore"
+      },
+      {
+        "time": 154.86,
+        "type": "singer",
+        "ko": "I'm lost, I'm lost now, I'm lost in you",
+        "translation": "我迷路了，此刻迷失在你心裡",
+        "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+        "romanization": "I'm lost, I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 158.43,
+        "type": "singer",
+        "ko": "끝없이 제자릴 맴돌 뿐",
+        "translation": "只是不停在原地打轉",
+        "phonetic": "格多普西 切加里兒 咩姆多兒 奔",
+        "romanization": "kkeuteopsi jejaril maemdol ppun"
+      },
+      {
+        "time": 162.34,
+        "type": "singer",
+        "ko": "네게로도 이별로도 나아갈 수 없어",
+        "translation": "走不向你，也走不向離別",
+        "phonetic": "內給囉多 伊別囉多 那阿嘎兒 蘇 歐搜",
+        "romanization": "negerodo ibyeollodo naagal su eopseo"
+      },
+      {
+        "time": 166.14,
+        "type": "singer",
+        "ko": "I'm lost, I'm lost now, I'm lost in you",
+        "translation": "我迷路了，此刻迷失在你心裡",
+        "phonetic": "I'm lost, I'm lost now, I'm lost in you",
+        "romanization": "I'm lost, I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 173.87,
+        "type": "singer",
+        "ko": "I'm lost now, I'm lost in you",
+        "translation": "此刻我迷失了方向，迷失在你心裡",
+        "phonetic": "I'm lost now, I'm lost in you",
+        "romanization": "I'm lost now, I'm lost in you"
+      },
+      {
+        "time": 180.95,
+        "type": "singer",
+        "ko": "I'm lost now, I'm lost in you",
+        "translation": "此刻我迷失了方向，迷失在你心裡",
+        "phonetic": "I'm lost now, I'm lost in you",
+        "romanization": "I'm lost now, I'm lost in you"
+      }
+    ]
   },
   {
     "id": "concert-09-don-t-you",
