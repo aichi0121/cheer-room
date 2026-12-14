@@ -6611,25 +6611,706 @@ window.CHEER_SEED=[
     "id": "concert-07-fit",
     "artist": "都敬秀 D.O.",
     "title": "Fit",
-    "album": "演唱會歌單",
+    "album": "The 1st full album [BLISS]",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "w8FVYR6Lgrc",
+        "sourceUrl": "https://www.youtube.com/watch?v=w8FVYR6Lgrc",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 10.44,
+            "type": "singer",
+            "ko": "Paris in the rain",
+            "translation": "雨中的巴黎",
+            "phonetic": "Paris in the rain",
+            "romanization": "Paris in the rain"
+          },
+          {
+            "time": 12.99,
+            "type": "singer",
+            "ko": "Need no conversations",
+            "translation": "無須交談",
+            "phonetic": "Need no conversations",
+            "romanization": "Need no conversations"
+          },
+          {
+            "time": 15.5,
+            "type": "singer",
+            "ko": "같이 있을 때",
+            "translation": "在一起的時候",
+            "phonetic": "嘎七 伊瑟兒 得",
+            "romanization": "gati isseul ttae"
+          },
+          {
+            "time": 17.78,
+            "type": "singer",
+            "ko": "뭐 하고 싶은지",
+            "translation": "想做些什麼呢",
+            "phonetic": "摸 哈勾 西噴基",
+            "romanization": "mwo hago sipeunji"
+          },
+          {
+            "time": 19.59,
+            "type": "singer",
+            "ko": "이 밤은 비밀로 해둘게",
+            "translation": "今晚的事我會保密",
+            "phonetic": "伊 巴悶 比米兒囉 嘿督給",
+            "romanization": "i bameun bimilro haedulge"
+          },
+          {
+            "time": 22.73,
+            "type": "singer",
+            "ko": "짓궂은 너의 리액션",
+            "translation": "你那調皮的反應",
+            "phonetic": "基鼓怎 諾欸 里欸勛",
+            "romanization": "jitgujeun neoui riaeksyeon"
+          },
+          {
+            "time": 25.59,
+            "type": "singer",
+            "ko": "Calm and steady",
+            "translation": "平靜而安穩",
+            "phonetic": "Calm and steady",
+            "romanization": "Calm and steady"
+          },
+          {
+            "time": 28.12,
+            "type": "singer",
+            "ko": "천천히 Replay it",
+            "translation": "慢慢地再播放一次",
+            "phonetic": "寸寸希 Replay it",
+            "romanization": "cheoncheonhi Replay it",
+            "end": 31.75
+          },
+          {
+            "time": 31.89,
+            "type": "singer",
+            "ko": "올라가 놀라지 마",
+            "translation": "往上升吧，別嚇一跳",
+            "phonetic": "歐拉嘎 諾拉基 馬",
+            "romanization": "olraga nolraji ma"
+          },
+          {
+            "time": 33.82,
+            "type": "singer",
+            "ko": "이건 No magic",
+            "translation": "這可不是魔法",
+            "phonetic": "伊跟 No magic",
+            "romanization": "igeon No magic"
+          },
+          {
+            "time": 36.27,
+            "type": "singer",
+            "ko": "Please 숨거나 감추거나",
+            "translation": "拜託，要是躲起來或藏起來",
+            "phonetic": "Please 孫勾那 甘秋勾那",
+            "romanization": "Please sumgeona gamchugeona"
+          },
+          {
+            "time": 38.87,
+            "type": "singer",
+            "ko": "한다면 반칙",
+            "translation": "那就犯規了",
+            "phonetic": "韓搭棉 班七克",
+            "romanization": "handamyeon banchik"
+          },
+          {
+            "time": 41.37,
+            "type": "singer",
+            "ko": "Big ocean, emotion",
+            "translation": "像海洋般遼闊的情感",
+            "phonetic": "Big ocean, emotion",
+            "romanization": "Big ocean, emotion"
+          },
+          {
+            "time": 43.63,
+            "type": "singer",
+            "ko": "나도 모르게 Drowning",
+            "translation": "我不知不覺沉溺其中",
+            "phonetic": "那豆 摸勒給 Drowning",
+            "romanization": "nado moreuge Drowning"
+          },
+          {
+            "time": 46.43,
+            "type": "singer",
+            "ko": "내 오늘의 빅뉴스",
+            "translation": "我今天的大新聞",
+            "phonetic": "內 歐奴雷 兵紐斯",
+            "romanization": "nae oneurui biknyuseu"
+          },
+          {
+            "time": 48.83,
+            "type": "singer",
+            "ko": "My only headline is you",
+            "translation": "你是我唯一的頭條",
+            "phonetic": "My only headline is you",
+            "romanization": "My only headline is you",
+            "end": 51.18
+          },
+          {
+            "time": 51.49,
+            "type": "singer",
+            "ko": "It fits, it fits, it fits perfect",
+            "translation": "好契合，好契合，完美契合",
+            "phonetic": "It fits, it fits, it fits perfect",
+            "romanization": "It fits, it fits, it fits perfect"
+          },
+          {
+            "time": 56.05,
+            "type": "singer",
+            "ko": "It fits perfect",
+            "translation": "完美契合",
+            "phonetic": "It fits perfect",
+            "romanization": "It fits perfect"
+          },
+          {
+            "time": 61.56,
+            "type": "singer",
+            "ko": "It fits, it fits, it fits perfect",
+            "translation": "好契合，好契合，完美契合",
+            "phonetic": "It fits, it fits, it fits perfect",
+            "romanization": "It fits, it fits, it fits perfect"
+          },
+          {
+            "time": 66.64,
+            "type": "singer",
+            "ko": "It fits perfect",
+            "translation": "完美契合",
+            "phonetic": "It fits perfect",
+            "romanization": "It fits perfect",
+            "end": 68.89
+          },
+          {
+            "time": 73.26,
+            "type": "singer",
+            "ko": "네 목에 걸어줄 클로버",
+            "translation": "要掛在你頸上的幸運草",
+            "phonetic": "尼 摸給 勾囉朱兒 可囉波",
+            "romanization": "ne moge georeojul keulrobeo"
+          },
+          {
+            "time": 75.83,
+            "type": "singer",
+            "ko": "Be my goddess for the day",
+            "translation": "今天就當我的女神吧",
+            "phonetic": "Be my goddess for the day",
+            "romanization": "Be my goddess for the day"
+          },
+          {
+            "time": 78.31,
+            "type": "singer",
+            "ko": "원하는 곳에 Pullover",
+            "translation": "在你想停的地方靠邊停下",
+            "phonetic": "我那嫩 勾誰 Pullover",
+            "romanization": "wonhaneun gose Pullover"
+          },
+          {
+            "time": 81,
+            "type": "singer",
+            "ko": "여기저기",
+            "translation": "這裡那裡",
+            "phonetic": "唷基啾基",
+            "romanization": "yeogijeogi"
+          },
+          {
+            "time": 83,
+            "type": "singer",
+            "ko": "내 흔적이 남길 원해 Bae",
+            "translation": "寶貝，我想處處留下我的痕跡",
+            "phonetic": "內 痕啾基 南基兒 我內 Bae",
+            "romanization": "nae heunjeogi namgil wonhae Bae"
+          },
+          {
+            "time": 88.71,
+            "type": "singer",
+            "ko": "더 어둡게 색칠해",
+            "translation": "再塗深一點",
+            "phonetic": "豆 歐督給 賽七雷",
+            "romanization": "deo eodupge saekchilhae"
+          },
+          {
+            "time": 92.53,
+            "type": "singer",
+            "ko": "올라와 놀라워",
+            "translation": "湧上來，真不可思議",
+            "phonetic": "歐拉哇 諾拉我",
+            "romanization": "olrawa nolrawo"
+          },
+          {
+            "time": 94.31,
+            "type": "singer",
+            "ko": "지금 이건 Magic",
+            "translation": "現在這就是魔法",
+            "phonetic": "基更 伊跟 Magic",
+            "romanization": "jigeum igeon Magic"
+          },
+          {
+            "time": 96.93,
+            "type": "singer",
+            "ko": "Please 참거나 멈추거나",
+            "translation": "拜託，要是忍住或停下",
+            "phonetic": "Please 參勾那 蒙秋勾那",
+            "romanization": "Please chamgeona meomchugeona"
+          },
+          {
+            "time": 99.54,
+            "type": "singer",
+            "ko": "한다면 반칙",
+            "translation": "那就犯規了",
+            "phonetic": "韓搭棉 班七克",
+            "romanization": "handamyeon banchik"
+          },
+          {
+            "time": 101.96,
+            "type": "singer",
+            "ko": "Big ocean, emotion",
+            "translation": "像海洋般遼闊的情感",
+            "phonetic": "Big ocean, emotion",
+            "romanization": "Big ocean, emotion"
+          },
+          {
+            "time": 104.27,
+            "type": "singer",
+            "ko": "서로를 맞대고 Drowning",
+            "translation": "彼此緊貼著沉溺其中",
+            "phonetic": "搜囉勒 馬得勾 Drowning",
+            "romanization": "seororeul matdaego Drowning"
+          },
+          {
+            "time": 106.99,
+            "type": "singer",
+            "ko": "내 오늘의 빅뉴스",
+            "translation": "我今天的大新聞",
+            "phonetic": "內 歐奴雷 兵紐斯",
+            "romanization": "nae oneurui biknyuseu"
+          },
+          {
+            "time": 109.37,
+            "type": "singer",
+            "ko": "My only headline is you",
+            "translation": "你是我唯一的頭條",
+            "phonetic": "My only headline is you",
+            "romanization": "My only headline is you"
+          },
+          {
+            "time": 112.06,
+            "type": "singer",
+            "ko": "It fits, it fits, it fits perfect",
+            "translation": "好契合，好契合，完美契合",
+            "phonetic": "It fits, it fits, it fits perfect",
+            "romanization": "It fits, it fits, it fits perfect",
+            "end": 112.94
+          },
+          {
+            "time": 117.16,
+            "type": "singer",
+            "ko": "It fits perfect",
+            "translation": "完美契合",
+            "phonetic": "It fits perfect",
+            "romanization": "It fits perfect"
+          },
+          {
+            "time": 122.17,
+            "type": "singer",
+            "ko": "It fits, it fits, it fits perfect",
+            "translation": "好契合，好契合，完美契合",
+            "phonetic": "It fits, it fits, it fits perfect",
+            "romanization": "It fits, it fits, it fits perfect"
+          },
+          {
+            "time": 127.26,
+            "type": "singer",
+            "ko": "It fits perfect",
+            "translation": "完美契合",
+            "phonetic": "It fits perfect",
+            "romanization": "It fits perfect"
+          },
+          {
+            "time": 132.29,
+            "type": "singer",
+            "ko": "It fits, it fits, it fits perfect",
+            "translation": "好契合，好契合，完美契合",
+            "phonetic": "It fits, it fits, it fits perfect",
+            "romanization": "It fits, it fits, it fits perfect"
+          },
+          {
+            "time": 137.33,
+            "type": "singer",
+            "ko": "It fits perfect",
+            "translation": "完美契合",
+            "phonetic": "It fits perfect",
+            "romanization": "It fits perfect"
+          },
+          {
+            "time": 142.39,
+            "type": "singer",
+            "ko": "It fits, it fits, it fits perfect",
+            "translation": "好契合，好契合，完美契合",
+            "phonetic": "It fits, it fits, it fits perfect",
+            "romanization": "It fits, it fits, it fits perfect"
+          },
+          {
+            "time": 147.46,
+            "type": "singer",
+            "ko": "It fits perfect",
+            "translation": "完美契合",
+            "phonetic": "It fits perfect",
+            "romanization": "It fits perfect",
+            "end": 149.78
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 10.44,
+        "type": "singer",
+        "ko": "Paris in the rain",
+        "translation": "雨中的巴黎",
+        "phonetic": "Paris in the rain",
+        "romanization": "Paris in the rain"
+      },
+      {
+        "time": 12.99,
+        "type": "singer",
+        "ko": "Need no conversations",
+        "translation": "無須交談",
+        "phonetic": "Need no conversations",
+        "romanization": "Need no conversations"
+      },
+      {
+        "time": 15.5,
+        "type": "singer",
+        "ko": "같이 있을 때",
+        "translation": "在一起的時候",
+        "phonetic": "嘎七 伊瑟兒 得",
+        "romanization": "gati isseul ttae"
+      },
+      {
+        "time": 17.78,
+        "type": "singer",
+        "ko": "뭐 하고 싶은지",
+        "translation": "想做些什麼呢",
+        "phonetic": "摸 哈勾 西噴基",
+        "romanization": "mwo hago sipeunji"
+      },
+      {
+        "time": 19.59,
+        "type": "singer",
+        "ko": "이 밤은 비밀로 해둘게",
+        "translation": "今晚的事我會保密",
+        "phonetic": "伊 巴悶 比米兒囉 嘿督給",
+        "romanization": "i bameun bimilro haedulge"
+      },
+      {
+        "time": 22.73,
+        "type": "singer",
+        "ko": "짓궂은 너의 리액션",
+        "translation": "你那調皮的反應",
+        "phonetic": "基鼓怎 諾欸 里欸勛",
+        "romanization": "jitgujeun neoui riaeksyeon"
+      },
+      {
+        "time": 25.59,
+        "type": "singer",
+        "ko": "Calm and steady",
+        "translation": "平靜而安穩",
+        "phonetic": "Calm and steady",
+        "romanization": "Calm and steady"
+      },
+      {
+        "time": 28.12,
+        "type": "singer",
+        "ko": "천천히 Replay it",
+        "translation": "慢慢地再播放一次",
+        "phonetic": "寸寸希 Replay it",
+        "romanization": "cheoncheonhi Replay it",
+        "end": 31.75
+      },
+      {
+        "time": 31.89,
+        "type": "singer",
+        "ko": "올라가 놀라지 마",
+        "translation": "往上升吧，別嚇一跳",
+        "phonetic": "歐拉嘎 諾拉基 馬",
+        "romanization": "olraga nolraji ma"
+      },
+      {
+        "time": 33.82,
+        "type": "singer",
+        "ko": "이건 No magic",
+        "translation": "這可不是魔法",
+        "phonetic": "伊跟 No magic",
+        "romanization": "igeon No magic"
+      },
+      {
+        "time": 36.27,
+        "type": "singer",
+        "ko": "Please 숨거나 감추거나",
+        "translation": "拜託，要是躲起來或藏起來",
+        "phonetic": "Please 孫勾那 甘秋勾那",
+        "romanization": "Please sumgeona gamchugeona"
+      },
+      {
+        "time": 38.87,
+        "type": "singer",
+        "ko": "한다면 반칙",
+        "translation": "那就犯規了",
+        "phonetic": "韓搭棉 班七克",
+        "romanization": "handamyeon banchik"
+      },
+      {
+        "time": 41.37,
+        "type": "singer",
+        "ko": "Big ocean, emotion",
+        "translation": "像海洋般遼闊的情感",
+        "phonetic": "Big ocean, emotion",
+        "romanization": "Big ocean, emotion"
+      },
+      {
+        "time": 43.63,
+        "type": "singer",
+        "ko": "나도 모르게 Drowning",
+        "translation": "我不知不覺沉溺其中",
+        "phonetic": "那豆 摸勒給 Drowning",
+        "romanization": "nado moreuge Drowning"
+      },
+      {
+        "time": 46.43,
+        "type": "singer",
+        "ko": "내 오늘의 빅뉴스",
+        "translation": "我今天的大新聞",
+        "phonetic": "內 歐奴雷 兵紐斯",
+        "romanization": "nae oneurui biknyuseu"
+      },
+      {
+        "time": 48.83,
+        "type": "singer",
+        "ko": "My only headline is you",
+        "translation": "你是我唯一的頭條",
+        "phonetic": "My only headline is you",
+        "romanization": "My only headline is you",
+        "end": 51.18
+      },
+      {
+        "time": 51.49,
+        "type": "singer",
+        "ko": "It fits, it fits, it fits perfect",
+        "translation": "好契合，好契合，完美契合",
+        "phonetic": "It fits, it fits, it fits perfect",
+        "romanization": "It fits, it fits, it fits perfect"
+      },
+      {
+        "time": 56.05,
+        "type": "singer",
+        "ko": "It fits perfect",
+        "translation": "完美契合",
+        "phonetic": "It fits perfect",
+        "romanization": "It fits perfect"
+      },
+      {
+        "time": 61.56,
+        "type": "singer",
+        "ko": "It fits, it fits, it fits perfect",
+        "translation": "好契合，好契合，完美契合",
+        "phonetic": "It fits, it fits, it fits perfect",
+        "romanization": "It fits, it fits, it fits perfect"
+      },
+      {
+        "time": 66.64,
+        "type": "singer",
+        "ko": "It fits perfect",
+        "translation": "完美契合",
+        "phonetic": "It fits perfect",
+        "romanization": "It fits perfect",
+        "end": 68.89
+      },
+      {
+        "time": 73.26,
+        "type": "singer",
+        "ko": "네 목에 걸어줄 클로버",
+        "translation": "要掛在你頸上的幸運草",
+        "phonetic": "尼 摸給 勾囉朱兒 可囉波",
+        "romanization": "ne moge georeojul keulrobeo"
+      },
+      {
+        "time": 75.83,
+        "type": "singer",
+        "ko": "Be my goddess for the day",
+        "translation": "今天就當我的女神吧",
+        "phonetic": "Be my goddess for the day",
+        "romanization": "Be my goddess for the day"
+      },
+      {
+        "time": 78.31,
+        "type": "singer",
+        "ko": "원하는 곳에 Pullover",
+        "translation": "在你想停的地方靠邊停下",
+        "phonetic": "我那嫩 勾誰 Pullover",
+        "romanization": "wonhaneun gose Pullover"
+      },
+      {
+        "time": 81,
+        "type": "singer",
+        "ko": "여기저기",
+        "translation": "這裡那裡",
+        "phonetic": "唷基啾基",
+        "romanization": "yeogijeogi"
+      },
+      {
+        "time": 83,
+        "type": "singer",
+        "ko": "내 흔적이 남길 원해 Bae",
+        "translation": "寶貝，我想處處留下我的痕跡",
+        "phonetic": "內 痕啾基 南基兒 我內 Bae",
+        "romanization": "nae heunjeogi namgil wonhae Bae"
+      },
+      {
+        "time": 88.71,
+        "type": "singer",
+        "ko": "더 어둡게 색칠해",
+        "translation": "再塗深一點",
+        "phonetic": "豆 歐督給 賽七雷",
+        "romanization": "deo eodupge saekchilhae"
+      },
+      {
+        "time": 92.53,
+        "type": "singer",
+        "ko": "올라와 놀라워",
+        "translation": "湧上來，真不可思議",
+        "phonetic": "歐拉哇 諾拉我",
+        "romanization": "olrawa nolrawo"
+      },
+      {
+        "time": 94.31,
+        "type": "singer",
+        "ko": "지금 이건 Magic",
+        "translation": "現在這就是魔法",
+        "phonetic": "基更 伊跟 Magic",
+        "romanization": "jigeum igeon Magic"
+      },
+      {
+        "time": 96.93,
+        "type": "singer",
+        "ko": "Please 참거나 멈추거나",
+        "translation": "拜託，要是忍住或停下",
+        "phonetic": "Please 參勾那 蒙秋勾那",
+        "romanization": "Please chamgeona meomchugeona"
+      },
+      {
+        "time": 99.54,
+        "type": "singer",
+        "ko": "한다면 반칙",
+        "translation": "那就犯規了",
+        "phonetic": "韓搭棉 班七克",
+        "romanization": "handamyeon banchik"
+      },
+      {
+        "time": 101.96,
+        "type": "singer",
+        "ko": "Big ocean, emotion",
+        "translation": "像海洋般遼闊的情感",
+        "phonetic": "Big ocean, emotion",
+        "romanization": "Big ocean, emotion"
+      },
+      {
+        "time": 104.27,
+        "type": "singer",
+        "ko": "서로를 맞대고 Drowning",
+        "translation": "彼此緊貼著沉溺其中",
+        "phonetic": "搜囉勒 馬得勾 Drowning",
+        "romanization": "seororeul matdaego Drowning"
+      },
+      {
+        "time": 106.99,
+        "type": "singer",
+        "ko": "내 오늘의 빅뉴스",
+        "translation": "我今天的大新聞",
+        "phonetic": "內 歐奴雷 兵紐斯",
+        "romanization": "nae oneurui biknyuseu"
+      },
+      {
+        "time": 109.37,
+        "type": "singer",
+        "ko": "My only headline is you",
+        "translation": "你是我唯一的頭條",
+        "phonetic": "My only headline is you",
+        "romanization": "My only headline is you"
+      },
+      {
+        "time": 112.06,
+        "type": "singer",
+        "ko": "It fits, it fits, it fits perfect",
+        "translation": "好契合，好契合，完美契合",
+        "phonetic": "It fits, it fits, it fits perfect",
+        "romanization": "It fits, it fits, it fits perfect",
+        "end": 112.94
+      },
+      {
+        "time": 117.16,
+        "type": "singer",
+        "ko": "It fits perfect",
+        "translation": "完美契合",
+        "phonetic": "It fits perfect",
+        "romanization": "It fits perfect"
+      },
+      {
+        "time": 122.17,
+        "type": "singer",
+        "ko": "It fits, it fits, it fits perfect",
+        "translation": "好契合，好契合，完美契合",
+        "phonetic": "It fits, it fits, it fits perfect",
+        "romanization": "It fits, it fits, it fits perfect"
+      },
+      {
+        "time": 127.26,
+        "type": "singer",
+        "ko": "It fits perfect",
+        "translation": "完美契合",
+        "phonetic": "It fits perfect",
+        "romanization": "It fits perfect"
+      },
+      {
+        "time": 132.29,
+        "type": "singer",
+        "ko": "It fits, it fits, it fits perfect",
+        "translation": "好契合，好契合，完美契合",
+        "phonetic": "It fits, it fits, it fits perfect",
+        "romanization": "It fits, it fits, it fits perfect"
+      },
+      {
+        "time": 137.33,
+        "type": "singer",
+        "ko": "It fits perfect",
+        "translation": "完美契合",
+        "phonetic": "It fits perfect",
+        "romanization": "It fits perfect"
+      },
+      {
+        "time": 142.39,
+        "type": "singer",
+        "ko": "It fits, it fits, it fits perfect",
+        "translation": "好契合，好契合，完美契合",
+        "phonetic": "It fits, it fits, it fits perfect",
+        "romanization": "It fits, it fits, it fits perfect"
+      },
+      {
+        "time": 147.46,
+        "type": "singer",
+        "ko": "It fits perfect",
+        "translation": "完美契合",
+        "phonetic": "It fits perfect",
+        "romanization": "It fits perfect",
+        "end": 149.78
+      }
+    ]
   },
   {
     "id": "concert-08-lost",
