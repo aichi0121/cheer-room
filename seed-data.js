@@ -8722,25 +8722,670 @@ window.CHEER_SEED=[
     "id": "concert-10-dear",
     "artist": "都敬秀 D.O.",
     "title": "Dear",
-    "album": "演唱會歌單",
+    "album": "Dopamine",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "xn-yrC2_ph8",
+        "sourceUrl": "https://www.youtube.com/watch?v=xn-yrC2_ph8",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 18.05,
+            "type": "singer",
+            "ko": "어스른 새벽에 잠이 깨어",
+            "translation": "在朦朧的黎明醒來",
+            "phonetic": "歐斯倫 賽掰給 加米 給歐",
+            "romanization": "Eoseureun saebyeoge jami kkaeeo"
+          },
+          {
+            "time": 21.45,
+            "type": "singer",
+            "ko": "잠들어 있는 널 바라보니",
+            "translation": "望著熟睡的你",
+            "phonetic": "湛得囉 印嫩 諾兒 巴拉波尼",
+            "romanization": "Jamdeureo inneun neol baraboni"
+          },
+          {
+            "time": 25.85,
+            "type": "singer",
+            "ko": "참 오랜 시간을 항상 함께한 너와 나",
+            "translation": "你和我已經相伴了這麼久",
+            "phonetic": "參 歐練 西嘎呢 杭桑 韓給韓 諾哇 那",
+            "romanization": "Cham oraen siganeul hangsang hamkke han neowa na"
+          },
+          {
+            "time": 34.45,
+            "type": "singer",
+            "ko": "우린 서로의 밤들을 위로하며",
+            "translation": "我們在夜裡彼此安慰",
+            "phonetic": "烏林 搜囉欸 邦得勒 胃囉哈謬",
+            "romanization": "Urin seoroui bamdeureul wirohamyeo"
+          },
+          {
+            "time": 38.8,
+            "type": "singer",
+            "ko": "서로의 감정을 나눴었지",
+            "translation": "也曾分享彼此的心情",
+            "phonetic": "搜囉欸 感炯額 那諾搜基",
+            "romanization": "Seoroui gamjeongeul nanwosseotji"
+          },
+          {
+            "time": 43.2,
+            "type": "singer",
+            "ko": "때로는 서투른 표현에 상처들도 있지",
+            "translation": "有時也會因為不擅表達而受傷",
+            "phonetic": "得囉嫩 搜兔倫 票賢欸 桑秋得豆 伊基",
+            "romanization": "Ttaeroneun seotureun pyohyeone sangcheodeuldo itji"
+          },
+          {
+            "time": 52.25,
+            "type": "singer",
+            "ko": "맘속의 네 이름이",
+            "translation": "藏在心裡的你的名字",
+            "phonetic": "滿搜給 尼 伊勒米",
+            "romanization": "Mamsogui ne ireumi"
+          },
+          {
+            "time": 56.3,
+            "type": "singer",
+            "ko": "이젠 나의 전부가 돼",
+            "translation": "如今成了我的全部",
+            "phonetic": "伊間 那欸 瓊布嘎 堆",
+            "romanization": "Ijen naui jeonbuga dwae"
+          },
+          {
+            "time": 60.65,
+            "type": "singer",
+            "ko": "하루의 끝에 눈 감을 땐",
+            "translation": "一天結束，閉上眼時",
+            "phonetic": "哈嚕欸 格貼 努恩 嘎麼兒 得恩",
+            "romanization": "Harui kkeute nun gameul ttaen"
+          },
+          {
+            "time": 65,
+            "type": "singer",
+            "ko": "너를 되감아 보고는 해",
+            "translation": "我總會在心裡重播你的身影",
+            "phonetic": "諾勒 堆嘎馬 波勾嫩 嘿",
+            "romanization": "Neoreul doegama bogoneun hae"
+          },
+          {
+            "time": 69.3,
+            "type": "singer",
+            "ko": "너 아니면",
+            "translation": "若不是你",
+            "phonetic": "諾 阿尼棉",
+            "romanization": "Neo animyeon"
+          },
+          {
+            "time": 71.95,
+            "type": "singer",
+            "ko": "나의 의민 없어 Lost for words",
+            "translation": "我就失去了意義，說不出話來",
+            "phonetic": "那欸 義敏 歐普搜 Lost for words",
+            "romanization": "Naui uimin eopseo Lost for words"
+          },
+          {
+            "time": 76,
+            "type": "singer",
+            "ko": "네가 숨 쉬는 순간순간이",
+            "translation": "你呼吸的每一瞬間",
+            "phonetic": "尼嘎 孫 徐嫩 孫甘孫嘎尼",
+            "romanization": "Nega sum swineun sungansungani"
+          },
+          {
+            "time": 80.85,
+            "type": "singer",
+            "ko": "내가 사는 이유가 된 것만 같은 걸",
+            "translation": "彷彿都成了我活著的理由",
+            "phonetic": "內嘎 撒嫩 伊由嘎 堆恩 跟曼 嘎吞 勾兒",
+            "romanization": "Naega saneun iyuga doen geotman gateun geol"
+          },
+          {
+            "time": 87,
+            "type": "singer",
+            "ko": "Everything's changed",
+            "translation": "一切都變了",
+            "phonetic": "Everything's changed",
+            "romanization": "Everything's changed"
+          },
+          {
+            "time": 89.1,
+            "type": "singer",
+            "ko": "빈틈없이 널 꽉 안을 때",
+            "translation": "當我把你緊緊擁進懷裡",
+            "phonetic": "賓特莫普西 諾兒 瓜克 阿呢 得",
+            "romanization": "Binteum eopsi neol kkwak an-eul ttae"
+          },
+          {
+            "time": 93.45,
+            "type": "singer",
+            "ko": "아주 고요한 평화를 느껴",
+            "translation": "我感到無比的平靜",
+            "phonetic": "阿朱 勾唷韓 平花勒 呢ㄍㄧㄜ",
+            "romanization": "Aju goyohan pyeonghwareul neukkyeo"
+          },
+          {
+            "time": 97.9,
+            "type": "singer",
+            "ko": "너를 원해",
+            "translation": "我想要你",
+            "phonetic": "諾勒 我內",
+            "romanization": "Neoreul wonhae"
+          },
+          {
+            "time": 100.15,
+            "type": "singer",
+            "ko": "영원토록 곁에 있어줘",
+            "translation": "請永遠留在我身邊",
+            "phonetic": "永溫托囉 ㄍㄧㄝ貼 伊搜啾",
+            "romanization": "Yeongwontorok gyeote isseojwo"
+          },
+          {
+            "time": 103.95,
+            "type": "singer",
+            "ko": "I'll never be the same",
+            "translation": "我再也不會和從前一樣",
+            "phonetic": "I'll never be the same",
+            "romanization": "I'll never be the same",
+            "end": 106.85
+          },
+          {
+            "time": 114.2,
+            "type": "singer",
+            "ko": "서로의 행복한 시간들로",
+            "translation": "用彼此幸福的時光",
+            "phonetic": "搜囉欸 幸波看 西甘得囉",
+            "romanization": "Seoroui haengbokhan sigandeullo"
+          },
+          {
+            "time": 118.29,
+            "type": "singer",
+            "ko": "우리의 얘기를 써 내려가",
+            "translation": "繼續寫下我們的故事",
+            "phonetic": "烏里欸 耶基勒 搜 內瘤嘎",
+            "romanization": "Uri-ui yaegireul sseo naeryeoga"
+          },
+          {
+            "time": 122.5,
+            "type": "singer",
+            "ko": "너의 미소에",
+            "translation": "看見你的笑容",
+            "phonetic": "諾欸 米搜欸",
+            "romanization": "Neoui misoe"
+          },
+          {
+            "time": 124.6,
+            "type": "singer",
+            "ko": "난 모든 걸 다 얻은 듯해",
+            "translation": "我彷彿擁有了一切",
+            "phonetic": "南 摸登 勾兒 搭 歐登 得貼",
+            "romanization": "Nan modeun geol da eodeun deuthae"
+          },
+          {
+            "time": 131.25,
+            "type": "singer",
+            "ko": "수많은 날 동안에",
+            "translation": "這麼多日子以來",
+            "phonetic": "蘇馬嫩 那兒 東安欸",
+            "romanization": "Sumaneun nal dongan-e"
+          },
+          {
+            "time": 134.84,
+            "type": "singer",
+            "ko": "오직 너 하나뿐이었어",
+            "translation": "始終只有你一個人",
+            "phonetic": "歐基克 諾 哈那布尼歐搜",
+            "romanization": "Ojik neo hanappunieosseo"
+          },
+          {
+            "time": 139.1,
+            "type": "singer",
+            "ko": "지금 나를 더 바라봐 줘",
+            "translation": "現在請多看我一會兒",
+            "phonetic": "基更 那勒 豆 巴拉爸 啾",
+            "romanization": "Jigeum nareul deo barabwa jwo"
+          },
+          {
+            "time": 143.6,
+            "type": "singer",
+            "ko": "너를 지켜줄 단 한 사람",
+            "translation": "唯一會守護你的那個人",
+            "phonetic": "諾勒 基卻朱兒 丹 韓 撒朗",
+            "romanization": "Neoreul jikyeojul dan han saram"
+          },
+          {
+            "time": 147.45,
+            "type": "singer",
+            "ko": "난 너 아니면",
+            "translation": "對我來說，若不是你",
+            "phonetic": "南 諾 阿尼棉",
+            "romanization": "Nan neo animyeon"
+          },
+          {
+            "time": 150.55,
+            "type": "singer",
+            "ko": "나의 의민 없어 Lost for words",
+            "translation": "我就失去了意義，說不出話來",
+            "phonetic": "那欸 義敏 歐普搜 Lost for words",
+            "romanization": "Naui uimin eopseo Lost for words"
+          },
+          {
+            "time": 154.55,
+            "type": "singer",
+            "ko": "네가 숨 쉬는 순간순간이",
+            "translation": "你呼吸的每一瞬間",
+            "phonetic": "尼嘎 孫 徐嫩 孫甘孫嘎尼",
+            "romanization": "Nega sum swineun sungansungani"
+          },
+          {
+            "time": 159.35,
+            "type": "singer",
+            "ko": "내가 사는 이유가 된 것만 같은 걸",
+            "translation": "彷彿都成了我活著的理由",
+            "phonetic": "內嘎 撒嫩 伊由嘎 堆恩 跟曼 嘎吞 勾兒",
+            "romanization": "Naega saneun iyuga doen geotman gateun geol"
+          },
+          {
+            "time": 165.65,
+            "type": "singer",
+            "ko": "And everything's changed",
+            "translation": "而一切都變了",
+            "phonetic": "And everything's changed",
+            "romanization": "And everything's changed"
+          },
+          {
+            "time": 167.95,
+            "type": "singer",
+            "ko": "빈틈없이 널 꽉 안을 때",
+            "translation": "當我把你緊緊擁進懷裡",
+            "phonetic": "賓特莫普西 諾兒 瓜克 阿呢 得",
+            "romanization": "Binteum eopsi neol kkwak an-eul ttae"
+          },
+          {
+            "time": 172.71,
+            "type": "singer",
+            "ko": "아주 고요한 평화를 느껴",
+            "translation": "我感到無比的平靜",
+            "phonetic": "阿朱 勾唷韓 平花勒 呢ㄍㄧㄜ",
+            "romanization": "Aju goyohan pyeonghwareul neukkyeo"
+          },
+          {
+            "time": 177,
+            "type": "singer",
+            "ko": "너를 원해",
+            "translation": "我想要你",
+            "phonetic": "諾勒 我內",
+            "romanization": "Neoreul wonhae"
+          },
+          {
+            "time": 179.15,
+            "type": "singer",
+            "ko": "영원토록 곁에 있어줘",
+            "translation": "請永遠留在我身邊",
+            "phonetic": "永溫托囉 ㄍㄧㄝ貼 伊搜啾",
+            "romanization": "Yeongwontorok gyeote isseojwo"
+          },
+          {
+            "time": 183.4,
+            "type": "singer",
+            "ko": "I'll never be the same",
+            "translation": "我再也不會和從前一樣",
+            "phonetic": "I'll never be the same",
+            "romanization": "I'll never be the same",
+            "end": 186.3
+          },
+          {
+            "time": 197.25,
+            "type": "singer",
+            "ko": "Never be",
+            "translation": "再也不會",
+            "phonetic": "Never be",
+            "romanization": "Never be"
+          },
+          {
+            "time": 199.45,
+            "type": "singer",
+            "ko": "I will never be the same",
+            "translation": "我再也不會和從前一樣",
+            "phonetic": "I will never be the same",
+            "romanization": "I will never be the same",
+            "end": 207.68
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 18.05,
+        "type": "singer",
+        "ko": "어스른 새벽에 잠이 깨어",
+        "translation": "在朦朧的黎明醒來",
+        "phonetic": "歐斯倫 賽掰給 加米 給歐",
+        "romanization": "Eoseureun saebyeoge jami kkaeeo"
+      },
+      {
+        "time": 21.45,
+        "type": "singer",
+        "ko": "잠들어 있는 널 바라보니",
+        "translation": "望著熟睡的你",
+        "phonetic": "湛得囉 印嫩 諾兒 巴拉波尼",
+        "romanization": "Jamdeureo inneun neol baraboni"
+      },
+      {
+        "time": 25.85,
+        "type": "singer",
+        "ko": "참 오랜 시간을 항상 함께한 너와 나",
+        "translation": "你和我已經相伴了這麼久",
+        "phonetic": "參 歐練 西嘎呢 杭桑 韓給韓 諾哇 那",
+        "romanization": "Cham oraen siganeul hangsang hamkke han neowa na"
+      },
+      {
+        "time": 34.45,
+        "type": "singer",
+        "ko": "우린 서로의 밤들을 위로하며",
+        "translation": "我們在夜裡彼此安慰",
+        "phonetic": "烏林 搜囉欸 邦得勒 胃囉哈謬",
+        "romanization": "Urin seoroui bamdeureul wirohamyeo"
+      },
+      {
+        "time": 38.8,
+        "type": "singer",
+        "ko": "서로의 감정을 나눴었지",
+        "translation": "也曾分享彼此的心情",
+        "phonetic": "搜囉欸 感炯額 那諾搜基",
+        "romanization": "Seoroui gamjeongeul nanwosseotji"
+      },
+      {
+        "time": 43.2,
+        "type": "singer",
+        "ko": "때로는 서투른 표현에 상처들도 있지",
+        "translation": "有時也會因為不擅表達而受傷",
+        "phonetic": "得囉嫩 搜兔倫 票賢欸 桑秋得豆 伊基",
+        "romanization": "Ttaeroneun seotureun pyohyeone sangcheodeuldo itji"
+      },
+      {
+        "time": 52.25,
+        "type": "singer",
+        "ko": "맘속의 네 이름이",
+        "translation": "藏在心裡的你的名字",
+        "phonetic": "滿搜給 尼 伊勒米",
+        "romanization": "Mamsogui ne ireumi"
+      },
+      {
+        "time": 56.3,
+        "type": "singer",
+        "ko": "이젠 나의 전부가 돼",
+        "translation": "如今成了我的全部",
+        "phonetic": "伊間 那欸 瓊布嘎 堆",
+        "romanization": "Ijen naui jeonbuga dwae"
+      },
+      {
+        "time": 60.65,
+        "type": "singer",
+        "ko": "하루의 끝에 눈 감을 땐",
+        "translation": "一天結束，閉上眼時",
+        "phonetic": "哈嚕欸 格貼 努恩 嘎麼兒 得恩",
+        "romanization": "Harui kkeute nun gameul ttaen"
+      },
+      {
+        "time": 65,
+        "type": "singer",
+        "ko": "너를 되감아 보고는 해",
+        "translation": "我總會在心裡重播你的身影",
+        "phonetic": "諾勒 堆嘎馬 波勾嫩 嘿",
+        "romanization": "Neoreul doegama bogoneun hae"
+      },
+      {
+        "time": 69.3,
+        "type": "singer",
+        "ko": "너 아니면",
+        "translation": "若不是你",
+        "phonetic": "諾 阿尼棉",
+        "romanization": "Neo animyeon"
+      },
+      {
+        "time": 71.95,
+        "type": "singer",
+        "ko": "나의 의민 없어 Lost for words",
+        "translation": "我就失去了意義，說不出話來",
+        "phonetic": "那欸 義敏 歐普搜 Lost for words",
+        "romanization": "Naui uimin eopseo Lost for words"
+      },
+      {
+        "time": 76,
+        "type": "singer",
+        "ko": "네가 숨 쉬는 순간순간이",
+        "translation": "你呼吸的每一瞬間",
+        "phonetic": "尼嘎 孫 徐嫩 孫甘孫嘎尼",
+        "romanization": "Nega sum swineun sungansungani"
+      },
+      {
+        "time": 80.85,
+        "type": "singer",
+        "ko": "내가 사는 이유가 된 것만 같은 걸",
+        "translation": "彷彿都成了我活著的理由",
+        "phonetic": "內嘎 撒嫩 伊由嘎 堆恩 跟曼 嘎吞 勾兒",
+        "romanization": "Naega saneun iyuga doen geotman gateun geol"
+      },
+      {
+        "time": 87,
+        "type": "singer",
+        "ko": "Everything's changed",
+        "translation": "一切都變了",
+        "phonetic": "Everything's changed",
+        "romanization": "Everything's changed"
+      },
+      {
+        "time": 89.1,
+        "type": "singer",
+        "ko": "빈틈없이 널 꽉 안을 때",
+        "translation": "當我把你緊緊擁進懷裡",
+        "phonetic": "賓特莫普西 諾兒 瓜克 阿呢 得",
+        "romanization": "Binteum eopsi neol kkwak an-eul ttae"
+      },
+      {
+        "time": 93.45,
+        "type": "singer",
+        "ko": "아주 고요한 평화를 느껴",
+        "translation": "我感到無比的平靜",
+        "phonetic": "阿朱 勾唷韓 平花勒 呢ㄍㄧㄜ",
+        "romanization": "Aju goyohan pyeonghwareul neukkyeo"
+      },
+      {
+        "time": 97.9,
+        "type": "singer",
+        "ko": "너를 원해",
+        "translation": "我想要你",
+        "phonetic": "諾勒 我內",
+        "romanization": "Neoreul wonhae"
+      },
+      {
+        "time": 100.15,
+        "type": "singer",
+        "ko": "영원토록 곁에 있어줘",
+        "translation": "請永遠留在我身邊",
+        "phonetic": "永溫托囉 ㄍㄧㄝ貼 伊搜啾",
+        "romanization": "Yeongwontorok gyeote isseojwo"
+      },
+      {
+        "time": 103.95,
+        "type": "singer",
+        "ko": "I'll never be the same",
+        "translation": "我再也不會和從前一樣",
+        "phonetic": "I'll never be the same",
+        "romanization": "I'll never be the same",
+        "end": 106.85
+      },
+      {
+        "time": 114.2,
+        "type": "singer",
+        "ko": "서로의 행복한 시간들로",
+        "translation": "用彼此幸福的時光",
+        "phonetic": "搜囉欸 幸波看 西甘得囉",
+        "romanization": "Seoroui haengbokhan sigandeullo"
+      },
+      {
+        "time": 118.29,
+        "type": "singer",
+        "ko": "우리의 얘기를 써 내려가",
+        "translation": "繼續寫下我們的故事",
+        "phonetic": "烏里欸 耶基勒 搜 內瘤嘎",
+        "romanization": "Uri-ui yaegireul sseo naeryeoga"
+      },
+      {
+        "time": 122.5,
+        "type": "singer",
+        "ko": "너의 미소에",
+        "translation": "看見你的笑容",
+        "phonetic": "諾欸 米搜欸",
+        "romanization": "Neoui misoe"
+      },
+      {
+        "time": 124.6,
+        "type": "singer",
+        "ko": "난 모든 걸 다 얻은 듯해",
+        "translation": "我彷彿擁有了一切",
+        "phonetic": "南 摸登 勾兒 搭 歐登 得貼",
+        "romanization": "Nan modeun geol da eodeun deuthae"
+      },
+      {
+        "time": 131.25,
+        "type": "singer",
+        "ko": "수많은 날 동안에",
+        "translation": "這麼多日子以來",
+        "phonetic": "蘇馬嫩 那兒 東安欸",
+        "romanization": "Sumaneun nal dongan-e"
+      },
+      {
+        "time": 134.84,
+        "type": "singer",
+        "ko": "오직 너 하나뿐이었어",
+        "translation": "始終只有你一個人",
+        "phonetic": "歐基克 諾 哈那布尼歐搜",
+        "romanization": "Ojik neo hanappunieosseo"
+      },
+      {
+        "time": 139.1,
+        "type": "singer",
+        "ko": "지금 나를 더 바라봐 줘",
+        "translation": "現在請多看我一會兒",
+        "phonetic": "基更 那勒 豆 巴拉爸 啾",
+        "romanization": "Jigeum nareul deo barabwa jwo"
+      },
+      {
+        "time": 143.6,
+        "type": "singer",
+        "ko": "너를 지켜줄 단 한 사람",
+        "translation": "唯一會守護你的那個人",
+        "phonetic": "諾勒 基卻朱兒 丹 韓 撒朗",
+        "romanization": "Neoreul jikyeojul dan han saram"
+      },
+      {
+        "time": 147.45,
+        "type": "singer",
+        "ko": "난 너 아니면",
+        "translation": "對我來說，若不是你",
+        "phonetic": "南 諾 阿尼棉",
+        "romanization": "Nan neo animyeon"
+      },
+      {
+        "time": 150.55,
+        "type": "singer",
+        "ko": "나의 의민 없어 Lost for words",
+        "translation": "我就失去了意義，說不出話來",
+        "phonetic": "那欸 義敏 歐普搜 Lost for words",
+        "romanization": "Naui uimin eopseo Lost for words"
+      },
+      {
+        "time": 154.55,
+        "type": "singer",
+        "ko": "네가 숨 쉬는 순간순간이",
+        "translation": "你呼吸的每一瞬間",
+        "phonetic": "尼嘎 孫 徐嫩 孫甘孫嘎尼",
+        "romanization": "Nega sum swineun sungansungani"
+      },
+      {
+        "time": 159.35,
+        "type": "singer",
+        "ko": "내가 사는 이유가 된 것만 같은 걸",
+        "translation": "彷彿都成了我活著的理由",
+        "phonetic": "內嘎 撒嫩 伊由嘎 堆恩 跟曼 嘎吞 勾兒",
+        "romanization": "Naega saneun iyuga doen geotman gateun geol"
+      },
+      {
+        "time": 165.65,
+        "type": "singer",
+        "ko": "And everything's changed",
+        "translation": "而一切都變了",
+        "phonetic": "And everything's changed",
+        "romanization": "And everything's changed"
+      },
+      {
+        "time": 167.95,
+        "type": "singer",
+        "ko": "빈틈없이 널 꽉 안을 때",
+        "translation": "當我把你緊緊擁進懷裡",
+        "phonetic": "賓特莫普西 諾兒 瓜克 阿呢 得",
+        "romanization": "Binteum eopsi neol kkwak an-eul ttae"
+      },
+      {
+        "time": 172.71,
+        "type": "singer",
+        "ko": "아주 고요한 평화를 느껴",
+        "translation": "我感到無比的平靜",
+        "phonetic": "阿朱 勾唷韓 平花勒 呢ㄍㄧㄜ",
+        "romanization": "Aju goyohan pyeonghwareul neukkyeo"
+      },
+      {
+        "time": 177,
+        "type": "singer",
+        "ko": "너를 원해",
+        "translation": "我想要你",
+        "phonetic": "諾勒 我內",
+        "romanization": "Neoreul wonhae"
+      },
+      {
+        "time": 179.15,
+        "type": "singer",
+        "ko": "영원토록 곁에 있어줘",
+        "translation": "請永遠留在我身邊",
+        "phonetic": "永溫托囉 ㄍㄧㄝ貼 伊搜啾",
+        "romanization": "Yeongwontorok gyeote isseojwo"
+      },
+      {
+        "time": 183.4,
+        "type": "singer",
+        "ko": "I'll never be the same",
+        "translation": "我再也不會和從前一樣",
+        "phonetic": "I'll never be the same",
+        "romanization": "I'll never be the same",
+        "end": 186.3
+      },
+      {
+        "time": 197.25,
+        "type": "singer",
+        "ko": "Never be",
+        "translation": "再也不會",
+        "phonetic": "Never be",
+        "romanization": "Never be"
+      },
+      {
+        "time": 199.45,
+        "type": "singer",
+        "ko": "I will never be the same",
+        "translation": "我再也不會和從前一樣",
+        "phonetic": "I will never be the same",
+        "romanization": "I will never be the same",
+        "end": 207.68
+      }
+    ]
   },
   {
     "id": "concert-11-darling-english-ver",
