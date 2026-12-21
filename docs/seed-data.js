@@ -9391,25 +9391,704 @@ window.CHEER_SEED=[
     "id": "concert-11-darling-english-ver",
     "artist": "都敬秀 D.O.",
     "title": "Darling (English Ver.)",
-    "album": "演唱會歌單",
+    "album": "Darling",
     "color": "#f18ab2",
-    "dataStatus": "missing-source",
-    "missing": [
-      "lrc-or-lyrics",
-      "fan-chant-and-phonetic",
-      "tutorial-video"
-    ],
+    "noChant": true,
     "sources": [
       {
-        "id": "pending",
-        "name": "待提供資料",
-        "kind": "unknown",
-        "youtube": "",
-        "lines": []
+        "id": "original",
+        "kind": "original",
+        "name": "D.O. 官方音源",
+        "youtube": "-Lw_ZtPUkuA",
+        "sourceUrl": "https://www.youtube.com/watch?v=-Lw_ZtPUkuA",
+        "offset": 0,
+        "lines": [
+          {
+            "time": 18.45,
+            "type": "singer",
+            "ko": "Darling I'm dreamin' 'bout you and your starry eyes",
+            "translation": "親愛的，我夢見了你和你那雙星光閃爍的眼睛",
+            "phonetic": "達令 艾姆 追敏 包丘 恩優 斯搭瑞 愛茲",
+            "romanization": "Darling I'm dreamin' 'bout you and your starry eyes"
+          },
+          {
+            "time": 25.45,
+            "type": "singer",
+            "ko": "You take the whole world off my mind",
+            "translation": "你讓我忘了整個世界",
+            "phonetic": "優 貼克 德 厚爾 沃爾德 奧夫 買 麥恩德",
+            "romanization": "You take the whole world off my mind"
+          },
+          {
+            "time": 29.95,
+            "type": "singer",
+            "ko": "Smile that I'd fall for a thousand times",
+            "translation": "那個笑容，能讓我心動一千次",
+            "phonetic": "斯麥爾 戴艾德 佛爾 佛呃 紹怎 泰姆茲",
+            "romanization": "Smile that I'd fall for a thousand times"
+          },
+          {
+            "time": 36.75,
+            "type": "singer",
+            "ko": "And how could I",
+            "translation": "而我怎麼能",
+            "phonetic": "恩 豪 庫黛",
+            "romanization": "And how could I"
+          },
+          {
+            "time": 39.2,
+            "type": "singer",
+            "ko": "How could I want it to be all mine",
+            "translation": "怎麼能奢望這一切只屬於我",
+            "phonetic": "豪 庫黛 旺依 特比 歐 麥恩",
+            "romanization": "How could I want it to be all mine"
+          },
+          {
+            "time": 43.9,
+            "type": "singer",
+            "ko": "Nothing could change how I feel inside",
+            "translation": "什麼也改變不了我心裡的感受",
+            "phonetic": "納星 庫德 倩吉 豪艾 菲爾 因賽德",
+            "romanization": "Nothing could change how I feel inside"
+          },
+          {
+            "time": 48.45,
+            "type": "singer",
+            "ko": "Give you my word and a thousand lives",
+            "translation": "我願許下承諾，把千生千世都給你",
+            "phonetic": "給夫優 買 沃德 恩呃 紹怎 賴夫茲",
+            "romanization": "Give you my word and a thousand lives"
+          },
+          {
+            "time": 55.35,
+            "type": "singer",
+            "ko": "So I'm gonna stay right here",
+            "translation": "所以我會留在這裡",
+            "phonetic": "搜 艾姆 剛那 斯得 瑞特 希爾",
+            "romanization": "So I'm gonna stay right here",
+            "end": 61.1
+          },
+          {
+            "time": 64.6,
+            "type": "singer",
+            "ko": "Seasons will circle and find us again",
+            "translation": "四季流轉，會再次與我們相遇",
+            "phonetic": "西怎茲 威爾 瑟口 恩 發恩達斯 呃根",
+            "romanization": "Seasons will circle and find us again"
+          },
+          {
+            "time": 69.1,
+            "type": "singer",
+            "ko": "Forever my heart will remain",
+            "translation": "我的心永遠不變",
+            "phonetic": "佛瑞佛 買 哈特 威爾 瑞妹恩",
+            "romanization": "Forever my heart will remain"
+          },
+          {
+            "time": 72.65,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 77.25,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 83.15,
+            "type": "singer",
+            "ko": "Nothing to ask for, got nothing to claim",
+            "translation": "我別無所求，也不求擁有什麼",
+            "phonetic": "納星 圖 艾斯克 佛 嘎特 納星 圖 克雷姆",
+            "romanization": "Nothing to ask for, got nothing to claim"
+          },
+          {
+            "time": 87.65,
+            "type": "singer",
+            "ko": "I'm home in the light of your face",
+            "translation": "你臉上的光，讓我有了回家的感覺",
+            "phonetic": "艾姆 厚姆 因德 賴特 呃夫優 飛斯",
+            "romanization": "I'm home in the light of your face"
+          },
+          {
+            "time": 91.15,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 95.8,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 102.65,
+            "type": "singer",
+            "ko": "Soft and slow",
+            "translation": "輕輕地，慢慢地",
+            "phonetic": "搜夫特 恩 斯樓",
+            "romanization": "Soft and slow"
+          },
+          {
+            "time": 104.95,
+            "type": "singer",
+            "ko": "Day by day, you're pulling me close",
+            "translation": "一天又一天，你讓我越靠越近",
+            "phonetic": "得 拜 得 優爾 普林 米 克漏斯",
+            "romanization": "Day by day, you're pulling me close"
+          },
+          {
+            "time": 109.6,
+            "type": "singer",
+            "ko": "Part of my night is already yours",
+            "translation": "我的夜晚已有一部分屬於你",
+            "phonetic": "帕特 呃夫買 奈特 伊茲 歐瑞迪 優爾茲",
+            "romanization": "Part of my night is already yours"
+          },
+          {
+            "time": 114.15,
+            "type": "singer",
+            "ko": "You give me feelings I've never known",
+            "translation": "你讓我體會到從未有過的感受",
+            "phonetic": "優 給夫 米 菲林茲 艾夫 內佛 諾恩",
+            "romanization": "You give me feelings I've never known"
+          },
+          {
+            "time": 121.1,
+            "type": "singer",
+            "ko": "Now I see",
+            "translation": "如今我看見了",
+            "phonetic": "鬧 艾 西",
+            "romanization": "Now I see"
+          },
+          {
+            "time": 123.4,
+            "type": "singer",
+            "ko": "Part of you in pieces of me",
+            "translation": "在我的點點滴滴裡，都有你的影子",
+            "phonetic": "帕特 呃夫優 因 皮西茲 呃夫米",
+            "romanization": "Part of you in pieces of me"
+          },
+          {
+            "time": 127.95,
+            "type": "singer",
+            "ko": "I'm not alone like I used to be",
+            "translation": "我不再像從前那樣孤單",
+            "phonetic": "艾姆 納特 呃隆 賴克艾 優斯特 比",
+            "romanization": "I'm not alone like I used to be"
+          },
+          {
+            "time": 132.55,
+            "type": "singer",
+            "ko": "Right by your side's where I'm meant to be",
+            "translation": "你的身旁，就是我的歸屬",
+            "phonetic": "瑞特 拜優 賽茲 威爾艾姆 門特 圖比",
+            "romanization": "Right by your side's where I'm meant to be"
+          },
+          {
+            "time": 139.5,
+            "type": "singer",
+            "ko": "So I'm gonna lay right here",
+            "translation": "所以我會在這裡躺下",
+            "phonetic": "搜 艾姆 剛那 蕾 瑞特 希爾",
+            "romanization": "So I'm gonna lay right here"
+          },
+          {
+            "time": 148.65,
+            "type": "singer",
+            "ko": "Seasons will circle and find us again",
+            "translation": "四季流轉，會再次與我們相遇",
+            "phonetic": "西怎茲 威爾 瑟口 恩 發恩達斯 呃根",
+            "romanization": "Seasons will circle and find us again"
+          },
+          {
+            "time": 153.15,
+            "type": "singer",
+            "ko": "Forever my heart will remain",
+            "translation": "我的心永遠不變",
+            "phonetic": "佛瑞佛 買 哈特 威爾 瑞妹恩",
+            "romanization": "Forever my heart will remain"
+          },
+          {
+            "time": 156.65,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 161.25,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 167.1,
+            "type": "singer",
+            "ko": "Nothing to ask for, got nothing to claim",
+            "translation": "我別無所求，也不求擁有什麼",
+            "phonetic": "納星 圖 艾斯克 佛 嘎特 納星 圖 克雷姆",
+            "romanization": "Nothing to ask for, got nothing to claim"
+          },
+          {
+            "time": 171.65,
+            "type": "singer",
+            "ko": "I'm home in the light of your face",
+            "translation": "你臉上的光，讓我有了回家的感覺",
+            "phonetic": "艾姆 厚姆 因德 賴特 呃夫優 飛斯",
+            "romanization": "I'm home in the light of your face"
+          },
+          {
+            "time": 175.1,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 179.7,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling",
+            "end": 185.7
+          },
+          {
+            "time": 193.55,
+            "type": "singer",
+            "ko": "My darling",
+            "translation": "我親愛的",
+            "phonetic": "買 達令",
+            "romanization": "My darling"
+          },
+          {
+            "time": 198.05,
+            "type": "singer",
+            "ko": "My darling, you",
+            "translation": "我親愛的你",
+            "phonetic": "買 達令 優",
+            "romanization": "My darling, you"
+          },
+          {
+            "time": 203.9,
+            "type": "singer",
+            "ko": "Moments will pass by and memories will fade",
+            "translation": "時光會流逝，記憶會淡去",
+            "phonetic": "摸門茲 威爾 派斯 拜 恩 梅默瑞茲 威爾 飛德",
+            "romanization": "Moments will pass by and memories will fade"
+          },
+          {
+            "time": 208.5,
+            "type": "singer",
+            "ko": "Forever my heart will remain",
+            "translation": "我的心永遠不變",
+            "phonetic": "佛瑞佛 買 哈特 威爾 瑞妹恩",
+            "romanization": "Forever my heart will remain"
+          },
+          {
+            "time": 212,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling"
+          },
+          {
+            "time": 216.6,
+            "type": "singer",
+            "ko": "Ooh darling",
+            "translation": "噢，親愛的",
+            "phonetic": "嗚 達令",
+            "romanization": "Ooh darling",
+            "end": 221.2
+          },
+          {
+            "time": 225.8,
+            "type": "singer",
+            "ko": "Darling I'm dreamin' 'bout you and your starry eyes",
+            "translation": "親愛的，我夢見了你和你那雙星光閃爍的眼睛",
+            "phonetic": "達令 艾姆 追敏 包丘 恩優 斯搭瑞 愛茲",
+            "romanization": "Darling I'm dreamin' 'bout you and your starry eyes"
+          },
+          {
+            "time": 232.45,
+            "type": "singer",
+            "ko": "You take the whole world off my mind",
+            "translation": "你讓我忘了整個世界",
+            "phonetic": "優 貼克 德 厚爾 沃爾德 奧夫 買 麥恩德",
+            "romanization": "You take the whole world off my mind"
+          },
+          {
+            "time": 236.95,
+            "type": "singer",
+            "ko": "Shinin' so bright every single time",
+            "translation": "每一次都閃耀著那麼明亮的光芒",
+            "phonetic": "曬寧 搜 布賴特 艾芙瑞 辛格爾 泰姆",
+            "romanization": "Shinin' so bright every single time",
+            "end": 241.8
+          }
+        ]
       }
     ],
-    "activeSource": "pending",
-    "lines": []
+    "activeSource": "original",
+    "lines": [
+      {
+        "time": 18.45,
+        "type": "singer",
+        "ko": "Darling I'm dreamin' 'bout you and your starry eyes",
+        "translation": "親愛的，我夢見了你和你那雙星光閃爍的眼睛",
+        "phonetic": "達令 艾姆 追敏 包丘 恩優 斯搭瑞 愛茲",
+        "romanization": "Darling I'm dreamin' 'bout you and your starry eyes"
+      },
+      {
+        "time": 25.45,
+        "type": "singer",
+        "ko": "You take the whole world off my mind",
+        "translation": "你讓我忘了整個世界",
+        "phonetic": "優 貼克 德 厚爾 沃爾德 奧夫 買 麥恩德",
+        "romanization": "You take the whole world off my mind"
+      },
+      {
+        "time": 29.95,
+        "type": "singer",
+        "ko": "Smile that I'd fall for a thousand times",
+        "translation": "那個笑容，能讓我心動一千次",
+        "phonetic": "斯麥爾 戴艾德 佛爾 佛呃 紹怎 泰姆茲",
+        "romanization": "Smile that I'd fall for a thousand times"
+      },
+      {
+        "time": 36.75,
+        "type": "singer",
+        "ko": "And how could I",
+        "translation": "而我怎麼能",
+        "phonetic": "恩 豪 庫黛",
+        "romanization": "And how could I"
+      },
+      {
+        "time": 39.2,
+        "type": "singer",
+        "ko": "How could I want it to be all mine",
+        "translation": "怎麼能奢望這一切只屬於我",
+        "phonetic": "豪 庫黛 旺依 特比 歐 麥恩",
+        "romanization": "How could I want it to be all mine"
+      },
+      {
+        "time": 43.9,
+        "type": "singer",
+        "ko": "Nothing could change how I feel inside",
+        "translation": "什麼也改變不了我心裡的感受",
+        "phonetic": "納星 庫德 倩吉 豪艾 菲爾 因賽德",
+        "romanization": "Nothing could change how I feel inside"
+      },
+      {
+        "time": 48.45,
+        "type": "singer",
+        "ko": "Give you my word and a thousand lives",
+        "translation": "我願許下承諾，把千生千世都給你",
+        "phonetic": "給夫優 買 沃德 恩呃 紹怎 賴夫茲",
+        "romanization": "Give you my word and a thousand lives"
+      },
+      {
+        "time": 55.35,
+        "type": "singer",
+        "ko": "So I'm gonna stay right here",
+        "translation": "所以我會留在這裡",
+        "phonetic": "搜 艾姆 剛那 斯得 瑞特 希爾",
+        "romanization": "So I'm gonna stay right here",
+        "end": 61.1
+      },
+      {
+        "time": 64.6,
+        "type": "singer",
+        "ko": "Seasons will circle and find us again",
+        "translation": "四季流轉，會再次與我們相遇",
+        "phonetic": "西怎茲 威爾 瑟口 恩 發恩達斯 呃根",
+        "romanization": "Seasons will circle and find us again"
+      },
+      {
+        "time": 69.1,
+        "type": "singer",
+        "ko": "Forever my heart will remain",
+        "translation": "我的心永遠不變",
+        "phonetic": "佛瑞佛 買 哈特 威爾 瑞妹恩",
+        "romanization": "Forever my heart will remain"
+      },
+      {
+        "time": 72.65,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 77.25,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 83.15,
+        "type": "singer",
+        "ko": "Nothing to ask for, got nothing to claim",
+        "translation": "我別無所求，也不求擁有什麼",
+        "phonetic": "納星 圖 艾斯克 佛 嘎特 納星 圖 克雷姆",
+        "romanization": "Nothing to ask for, got nothing to claim"
+      },
+      {
+        "time": 87.65,
+        "type": "singer",
+        "ko": "I'm home in the light of your face",
+        "translation": "你臉上的光，讓我有了回家的感覺",
+        "phonetic": "艾姆 厚姆 因德 賴特 呃夫優 飛斯",
+        "romanization": "I'm home in the light of your face"
+      },
+      {
+        "time": 91.15,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 95.8,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 102.65,
+        "type": "singer",
+        "ko": "Soft and slow",
+        "translation": "輕輕地，慢慢地",
+        "phonetic": "搜夫特 恩 斯樓",
+        "romanization": "Soft and slow"
+      },
+      {
+        "time": 104.95,
+        "type": "singer",
+        "ko": "Day by day, you're pulling me close",
+        "translation": "一天又一天，你讓我越靠越近",
+        "phonetic": "得 拜 得 優爾 普林 米 克漏斯",
+        "romanization": "Day by day, you're pulling me close"
+      },
+      {
+        "time": 109.6,
+        "type": "singer",
+        "ko": "Part of my night is already yours",
+        "translation": "我的夜晚已有一部分屬於你",
+        "phonetic": "帕特 呃夫買 奈特 伊茲 歐瑞迪 優爾茲",
+        "romanization": "Part of my night is already yours"
+      },
+      {
+        "time": 114.15,
+        "type": "singer",
+        "ko": "You give me feelings I've never known",
+        "translation": "你讓我體會到從未有過的感受",
+        "phonetic": "優 給夫 米 菲林茲 艾夫 內佛 諾恩",
+        "romanization": "You give me feelings I've never known"
+      },
+      {
+        "time": 121.1,
+        "type": "singer",
+        "ko": "Now I see",
+        "translation": "如今我看見了",
+        "phonetic": "鬧 艾 西",
+        "romanization": "Now I see"
+      },
+      {
+        "time": 123.4,
+        "type": "singer",
+        "ko": "Part of you in pieces of me",
+        "translation": "在我的點點滴滴裡，都有你的影子",
+        "phonetic": "帕特 呃夫優 因 皮西茲 呃夫米",
+        "romanization": "Part of you in pieces of me"
+      },
+      {
+        "time": 127.95,
+        "type": "singer",
+        "ko": "I'm not alone like I used to be",
+        "translation": "我不再像從前那樣孤單",
+        "phonetic": "艾姆 納特 呃隆 賴克艾 優斯特 比",
+        "romanization": "I'm not alone like I used to be"
+      },
+      {
+        "time": 132.55,
+        "type": "singer",
+        "ko": "Right by your side's where I'm meant to be",
+        "translation": "你的身旁，就是我的歸屬",
+        "phonetic": "瑞特 拜優 賽茲 威爾艾姆 門特 圖比",
+        "romanization": "Right by your side's where I'm meant to be"
+      },
+      {
+        "time": 139.5,
+        "type": "singer",
+        "ko": "So I'm gonna lay right here",
+        "translation": "所以我會在這裡躺下",
+        "phonetic": "搜 艾姆 剛那 蕾 瑞特 希爾",
+        "romanization": "So I'm gonna lay right here"
+      },
+      {
+        "time": 148.65,
+        "type": "singer",
+        "ko": "Seasons will circle and find us again",
+        "translation": "四季流轉，會再次與我們相遇",
+        "phonetic": "西怎茲 威爾 瑟口 恩 發恩達斯 呃根",
+        "romanization": "Seasons will circle and find us again"
+      },
+      {
+        "time": 153.15,
+        "type": "singer",
+        "ko": "Forever my heart will remain",
+        "translation": "我的心永遠不變",
+        "phonetic": "佛瑞佛 買 哈特 威爾 瑞妹恩",
+        "romanization": "Forever my heart will remain"
+      },
+      {
+        "time": 156.65,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 161.25,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 167.1,
+        "type": "singer",
+        "ko": "Nothing to ask for, got nothing to claim",
+        "translation": "我別無所求，也不求擁有什麼",
+        "phonetic": "納星 圖 艾斯克 佛 嘎特 納星 圖 克雷姆",
+        "romanization": "Nothing to ask for, got nothing to claim"
+      },
+      {
+        "time": 171.65,
+        "type": "singer",
+        "ko": "I'm home in the light of your face",
+        "translation": "你臉上的光，讓我有了回家的感覺",
+        "phonetic": "艾姆 厚姆 因德 賴特 呃夫優 飛斯",
+        "romanization": "I'm home in the light of your face"
+      },
+      {
+        "time": 175.1,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 179.7,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling",
+        "end": 185.7
+      },
+      {
+        "time": 193.55,
+        "type": "singer",
+        "ko": "My darling",
+        "translation": "我親愛的",
+        "phonetic": "買 達令",
+        "romanization": "My darling"
+      },
+      {
+        "time": 198.05,
+        "type": "singer",
+        "ko": "My darling, you",
+        "translation": "我親愛的你",
+        "phonetic": "買 達令 優",
+        "romanization": "My darling, you"
+      },
+      {
+        "time": 203.9,
+        "type": "singer",
+        "ko": "Moments will pass by and memories will fade",
+        "translation": "時光會流逝，記憶會淡去",
+        "phonetic": "摸門茲 威爾 派斯 拜 恩 梅默瑞茲 威爾 飛德",
+        "romanization": "Moments will pass by and memories will fade"
+      },
+      {
+        "time": 208.5,
+        "type": "singer",
+        "ko": "Forever my heart will remain",
+        "translation": "我的心永遠不變",
+        "phonetic": "佛瑞佛 買 哈特 威爾 瑞妹恩",
+        "romanization": "Forever my heart will remain"
+      },
+      {
+        "time": 212,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling"
+      },
+      {
+        "time": 216.6,
+        "type": "singer",
+        "ko": "Ooh darling",
+        "translation": "噢，親愛的",
+        "phonetic": "嗚 達令",
+        "romanization": "Ooh darling",
+        "end": 221.2
+      },
+      {
+        "time": 225.8,
+        "type": "singer",
+        "ko": "Darling I'm dreamin' 'bout you and your starry eyes",
+        "translation": "親愛的，我夢見了你和你那雙星光閃爍的眼睛",
+        "phonetic": "達令 艾姆 追敏 包丘 恩優 斯搭瑞 愛茲",
+        "romanization": "Darling I'm dreamin' 'bout you and your starry eyes"
+      },
+      {
+        "time": 232.45,
+        "type": "singer",
+        "ko": "You take the whole world off my mind",
+        "translation": "你讓我忘了整個世界",
+        "phonetic": "優 貼克 德 厚爾 沃爾德 奧夫 買 麥恩德",
+        "romanization": "You take the whole world off my mind"
+      },
+      {
+        "time": 236.95,
+        "type": "singer",
+        "ko": "Shinin' so bright every single time",
+        "translation": "每一次都閃耀著那麼明亮的光芒",
+        "phonetic": "曬寧 搜 布賴特 艾芙瑞 辛格爾 泰姆",
+        "romanization": "Shinin' so bright every single time",
+        "end": 241.8
+      }
+    ]
   },
   {
     "id": "concert-12-it-s-love",
